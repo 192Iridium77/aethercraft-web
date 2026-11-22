@@ -25,3 +25,67 @@ body {
   color: var(--foreground);
   font-family: var(--font-cinzel), ui-serif, Georgia, serif;
 }
+
+@keyframes hud-gauge-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes hud-gauge-dash {
+  to {
+    stroke-dashoffset: -120;
+  }
+}
+
+@keyframes hud-gauge-pulse {
+  0%,
+  100% {
+    box-shadow: inset 0 0 22px rgba(30, 182, 212, 0.28), 0 0 18px rgba(30, 182, 212, 0.18);
+  }
+  50% {
+    box-shadow: inset 0 0 28px rgba(30, 182, 212, 0.42), 0 0 26px rgba(30, 182, 212, 0.28);
+  }
+}
+
+@keyframes hud-gauge-twinkle {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+.hud-gauge-spin {
+  animation: hud-gauge-spin 14s linear infinite;
+}
+
+.hud-gauge-spin-slow {
+  animation: hud-gauge-spin 28s linear infinite;
+}
+
+.hud-gauge-dash {
+  animation: hud-gauge-dash 6s linear infinite;
+}
+
+.hud-gauge-pulse {
+  animation: hud-gauge-pulse 3.2s ease-in-out infinite;
+}
+
+.hud-gauge-twinkle {
+  animation: hud-gauge-twinkle 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hud-gauge-spin,
+  .hud-gauge-spin-slow,
+  .hud-gauge-dash,
+  .hud-gauge-pulse,
+  .hud-gauge-twinkle {
+    animation: none;
+  }
+}

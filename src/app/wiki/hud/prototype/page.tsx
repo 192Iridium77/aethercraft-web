@@ -1,8 +1,8 @@
 import {
   HudLayoutRef,
-  HudPrototype,
   HudRefGallery,
 } from "@/components/wiki/HudPrototype";
+import { HudPrototypeLive } from "@/components/wiki/HudPrototypeLive";
 import { Prose } from "@/components/wiki/Prose";
 import { WikiShell } from "@/components/wiki/WikiShell";
 
@@ -13,14 +13,14 @@ export default function HudPrototypePage() {
     <WikiShell title="HUD prototype" eyebrow="INTERFACE">
       <Prose>
         <p>
-          Live HTML/CSS prototype in the consciousness layout. Crops below are
-          reference only — the assembled view is real markup.
+          Live HTML/CSS prototype. Pick a gauge technique below — each uses
+          layering and motion instead of a flat Leonardo plate.
         </p>
       </Prose>
 
       <section className="mt-10">
         <h2 className="mb-4 text-2xl md:text-3xl">Assembled view</h2>
-        <HudPrototype />
+        <HudPrototypeLive />
       </section>
 
       <section className="mt-14">

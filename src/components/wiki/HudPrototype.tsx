@@ -1,5 +1,9 @@
 import Image from "next/image";
 import type { CSSProperties } from "react";
+import {
+  AetherGauge,
+  type GaugeApproach,
+} from "@/components/wiki/AetherGauge";
 
 const p = {
   void: "#12141c",
@@ -123,7 +127,11 @@ function Vital({
 }
 
 /** HTML/CSS HUD prototype — consciousness layout, Split crystal materials. */
-export function HudPrototype() {
+export function HudPrototype({
+  gaugeApproach = "orbital",
+}: {
+  gaugeApproach?: GaugeApproach;
+}) {
   return (
     <div className="overflow-hidden border border-accent/30 bg-black">
       <div
@@ -186,34 +194,9 @@ export function HudPrototype() {
           </div>
         </div>
 
-        {/* Aether stockpile — CSS circular gauge */}
-        <div className="absolute top-3 right-5 flex flex-col items-center">
-          <div
-            className="relative flex h-[88px] w-[88px] items-center justify-center rounded-full md:h-[104px] md:w-[104px]"
-            style={{
-              background: `radial-gradient(circle, rgba(12,14,24,0.75) 42%, transparent 43%), conic-gradient(from -90deg, ${p.aether} 0 72%, ${p.sapphire} 72% 100%)`,
-              boxShadow: `0 0 28px ${p.aether}44, inset 0 0 20px rgba(0,0,0,0.5)`,
-            }}
-          >
-            <div
-              className="absolute inset-[7px] rounded-full"
-              style={{
-                border: `1px solid ${p.aether}55`,
-                background: "rgba(8,10,16,0.82)",
-              }}
-            />
-            <div className="relative z-10 text-center">
-              <p
-                className="font-sans text-xl font-semibold md:text-2xl"
-                style={{ color: p.aetherBright, textShadow: `0 0 14px ${p.aether}` }}
-              >
-                842
-              </p>
-              <p className="text-[8px] tracking-[0.14em] uppercase" style={{ color: p.muted }}>
-                Aether
-              </p>
-            </div>
-          </div>
+        {/* Aether stockpile — layered HTML/CSS gauge */}
+        <div className="absolute top-2 right-3 md:right-5">
+          <AetherGauge approach={gaugeApproach} size={118} />
         </div>
 
         {/*
