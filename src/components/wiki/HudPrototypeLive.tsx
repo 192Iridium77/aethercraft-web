@@ -8,17 +8,20 @@ import {
 import { HudPrototype } from "@/components/wiki/HudPrototype";
 
 export function HudPrototypeLive() {
-  const [gauge, setGauge] = useState<GaugeApproach>("orbital");
+  const [gauge, setGauge] = useState<GaugeApproach>("liquid-nebula");
 
   return (
     <div className="flex flex-col gap-10">
       <HudPrototype gaugeApproach={gauge} />
 
       <div>
-        <h2 className="mb-2 text-2xl md:text-3xl">Aether gauge · three approaches</h2>
+        <h2 className="mb-2 text-2xl md:text-3xl">
+          Aether gauge · SVG liquid experiments
+        </h2>
         <p className="font-reading mb-6 text-sm text-white/60">
-          Click one to drop it into the assembled HUD above. All HTML/CSS — layered
-          rings, SVG liquid stroke, or hybrid plasma bloom.
+          SVG liquid is locked. Three pushes toward the generated crop — thick
+          nebula tube, volumetric flares, segmented plasma. Click to preview in
+          the HUD.
         </p>
         <AetherGaugeApproaches active={gauge} onPick={setGauge} />
       </div>

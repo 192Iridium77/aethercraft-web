@@ -128,7 +128,7 @@ function Vital({
 
 /** HTML/CSS HUD prototype — consciousness layout, Split crystal materials. */
 export function HudPrototype({
-  gaugeApproach = "orbital",
+  gaugeApproach = "liquid-nebula",
 }: {
   gaugeApproach?: GaugeApproach;
 }) {

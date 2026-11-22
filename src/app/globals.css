@@ -72,6 +72,14 @@ body {
   animation: hud-gauge-dash 6s linear infinite;
 }
 
+.hud-gauge-dash-slow {
+  animation: hud-gauge-dash 11s linear infinite;
+}
+
+.hud-gauge-dash-rev {
+  animation: hud-gauge-dash 7.5s linear infinite reverse;
+}
+
 .hud-gauge-pulse {
   animation: hud-gauge-pulse 3.2s ease-in-out infinite;
 }
@@ -84,6 +92,8 @@ body {
   .hud-gauge-spin,
   .hud-gauge-spin-slow,
   .hud-gauge-dash,
+  .hud-gauge-dash-slow,
+  .hud-gauge-dash-rev,
   .hud-gauge-pulse,
   .hud-gauge-twinkle {
     animation: none;
