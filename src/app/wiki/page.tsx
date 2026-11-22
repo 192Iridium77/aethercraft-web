@@ -24,6 +24,11 @@ const sections = [
     body: "Aether, density, harvest, and how a match plays.",
   },
   {
+    href: "/wiki/hud",
+    label: "HUD",
+    body: "Mission chrome experiments — SC2 layout grammar, Legion materials.",
+  },
+  {
     href: "/wiki/demos",
     label: "Demos",
     body: "Animation, sound, and VFX boards for look-and-feel iteration.",

@@ -7,6 +7,8 @@ const nav = [
   { href: "/wiki/units", label: "Units" },
   { href: "/wiki/buildings", label: "Buildings" },
   { href: "/wiki/lore", label: "Lore" },
+  { href: "/wiki/hud", label: "HUD" },
+  { href: "/wiki/hud/prototype", label: "HUD proto" },
   { href: "/wiki/demos", label: "Demos" },
 ];
 
