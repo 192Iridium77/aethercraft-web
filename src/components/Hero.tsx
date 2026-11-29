@@ -5,7 +5,7 @@ export function Hero() {
   return (
     <section className="relative flex min-h-dvh w-full flex-col items-center justify-center overflow-hidden">
       <Image
-        src="/AetherCraft/HeroBackground.jpg"
+        src="/AetherCraft/HeroBackground-palette.jpg"
         alt=""
         fill
         priority

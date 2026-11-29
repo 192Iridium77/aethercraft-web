@@ -28,8 +28,7 @@ const features = [
 
 const races = [
   {
-    background:
-      "/Astrals/Lucid_Realism_Epic_RTS_race_splash_background_ornate_rococofut_5_97ff81e9-e4db-40ed-a830-f8f4d4622e2c.jpg",
+    background: "/Astrals/astrals-splash-palette.jpg",
     backgroundAlt: "Astrals Background",
     portrait: "/AstralMage.png",
     portraitAlt: "Astral Mage",
@@ -39,8 +38,7 @@ const races = [
     body: "CELESTIAL WINGED PEOPLE, CHANNELING STAR MAGIC THROUGH MUSIC.",
   },
   {
-    background:
-      "/Covenant/Lucid_Realism_Ultra_high_quality_panoramic_race_splash_artwork_1_19eb26ac-fe58-454a-86eb-7afd90bdfb7c.jpg",
+    background: "/Covenant/covenant-splash-palette.jpg",
     backgroundAlt: "Covenant Background",
     portrait: "/CovenantDemon.png",
     portraitAlt: "Covenant Demon",
@@ -50,8 +48,7 @@ const races = [
     body: "A FUTURISTIC WARRING NATION BOUND BY A DIVINE CONTRACT, SIN TURNS THEM INTO DEMONS, VIRTUE INTO ANGELS.",
   },
   {
-    background:
-      "/Ascendants/Lucid_Realism_Vast_moonlit_battlefield_viewed_from_an_elevated_3_e80d9e9e-5a38-47e8-9c13-312b425620e6.jpg",
+    background: "/Ascendants/ascendants-splash-palette.jpg",
     backgroundAlt: "Ascendants Background",
     portrait: "/LotusPriestess.png",
     portraitAlt: "Lotus Priestess",
@@ -285,7 +282,7 @@ export default function Home() {
 
       <section className="relative flex min-h-screen w-full flex-col items-center justify-center overflow-hidden">
         <Image
-          src="/AetherCraft/AetherCraftCinematic.jpg"
+          src="/AetherCraft/AetherCraftCinematic-palette.jpg"
           alt=""
           fill
           loading="lazy"

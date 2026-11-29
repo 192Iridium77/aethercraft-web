@@ -45,3 +45,6 @@ next-env.d.ts
 
 # Static export / local Go build output
 /dist/
+
+# Ungraded originals kept so the Split-crystal palette pull can be reverted
+/.palette-originals/
