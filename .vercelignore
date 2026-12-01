@@ -1,0 +1,10 @@
+# Keep CLI deploys small — local drafts and backups stay off the upload
+.agents/
+.palette-originals/
+.pipeline/
+art/
+comic/
+dist/
+node_modules/
+.next/
+*.tsbuildinfo

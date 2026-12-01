@@ -18,6 +18,7 @@ export type Race = {
   subraces?: { name: string; body: string }[];
   sections?: { title: string; body: string[] }[];
   gallery?: { src: string; alt: string; caption?: string }[];
+  heroOptions?: { src: string; alt: string; caption?: string }[];
   unitSlugs?: string[];
 };
 
@@ -82,16 +83,43 @@ export const races: Race[] = [
         ],
       },
     ],
-    gallery: [
+    heroOptions: [
       {
-        src: "/wiki/blender/units/mauler-alert.png",
-        alt: "Mauler studio render",
-        caption: "Mauler — Blender studio",
+        src: "/wiki/images/covenant/angels/heroes/seraphim-hero-male-1.jpg",
+        alt: "Seraphim hero option, male, heavy plate and azure shield",
+        caption: "Male 1 — plate, broad wings, azure shield",
       },
       {
-        src: "/wiki/screenshots/legion-buildings-placed.png",
-        alt: "Legion buildings placed on Mission1",
-        caption: "Legion camp on Mission1",
+        src: "/wiki/images/covenant/angels/heroes/seraphim-hero-male-2.jpg",
+        alt: "Seraphim hero option, male, glass wings and open hands",
+        caption: "Male 2 — vestments, glass wings, chant",
+      },
+      {
+        src: "/wiki/images/covenant/angels/heroes/seraphim-hero-male-3.jpg",
+        alt: "Seraphim hero option, male, spear and short wings",
+        caption: "Male 3 — half-plate, spear, short wings",
+      },
+      {
+        src: "/wiki/images/covenant/angels/heroes/seraphim-hero-female-1.jpg",
+        alt: "Seraphim hero option, female, tall plate and a blade of light",
+        caption: "Female 1 — tall plate, light blade",
+      },
+      {
+        src: "/wiki/images/covenant/angels/heroes/seraphim-hero-female-2.jpg",
+        alt: "Seraphim hero option, female, white robes and six small wings",
+        caption: "Female 2 — robes, six glass wings",
+      },
+      {
+        src: "/wiki/images/covenant/angels/heroes/seraphim-hero-female-3.jpg",
+        alt: "Seraphim hero option, female, light mail and a spear",
+        caption: "Female 3 — mail, folded wings, spear",
+      },
+    ],
+    gallery: [
+      {
+        src: "/wiki/units/mauler-alert.png",
+        alt: "Mauler",
+        caption: "Mauler",
       },
       {
         src: "/wiki/images/covenant/demons/buildings/oath-forge-bastion.jpg",
@@ -104,7 +132,15 @@ export const races: Race[] = [
         caption: "Legion Drill Hall (neutral concept)",
       },
     ],
-    unitSlugs: ["militia", "artisan", "mauler", "harpy"],
+    unitSlugs: [
+      "militia",
+      "artisan",
+      "mauler",
+      "harpy",
+      "dawnbow",
+      "aureate",
+      "silverwing",
+    ],
   },
   {
     slug: "ascendants",

@@ -1,8 +1,12 @@
+const ITCH_URL = "https://aethercraft.itch.io/aethercraft";
+
 export function ComingSoonButton({ className = "" }: { className?: string }) {
   return (
-    <button
-      type="button"
-      className={`relative grid w-[min(100%,20rem)] place-items-center border-0 bg-transparent p-0 text-[0.95rem] font-semibold md:w-[26rem] md:text-[1.2rem] ${className}`}
+    <a
+      href={ITCH_URL}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={`relative grid w-[min(100%,20rem)] place-items-center border-0 bg-transparent p-0 text-[0.95rem] font-semibold no-underline md:w-[26rem] md:text-[1.2rem] ${className}`}
     >
       <img
         src="/AetherCraft/button.webp"
@@ -14,6 +18,6 @@ export function ComingSoonButton({ className = "" }: { className?: string }) {
       <span className="col-start-1 row-start-1 translate-y-[0.2em] text-white">
         Coming Soon
       </span>
-    </button>
+    </a>
   );
 }

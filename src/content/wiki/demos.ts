@@ -16,8 +16,8 @@ export const demos: DemoEntry[] = [
     kind: "animations",
     title: "Artisan — idle",
     status: "still",
-    body: "Worker idle pose reference from Mission1. Replace with a looping clip when cut.",
-    mediaSrc: "/wiki/screenshots/mat145-idle-artisan0.png",
+    body: "Idle pose. Replace with a looping clip when cut.",
+    mediaSrc: "/wiki/units/artisan-idle.png",
     mediaAlt: "Artisan idle still",
   },
   {
@@ -26,7 +26,7 @@ export const demos: DemoEntry[] = [
     title: "Artisan — walk",
     status: "still",
     body: "Walk cycle still. Target: side-by-side clip with foot plant readability.",
-    mediaSrc: "/wiki/screenshots/mat145-walk.png",
+    mediaSrc: "/wiki/units/artisan-walk.png",
     mediaAlt: "Artisan walk still",
   },
   {
@@ -35,7 +35,7 @@ export const demos: DemoEntry[] = [
     title: "Artisan — harvest",
     status: "still",
     body: "Harvest strike into an aether node. Hammer timing is the feel target.",
-    mediaSrc: "/wiki/screenshots/mat145-harvest-artisan2.png",
+    mediaSrc: "/wiki/units/artisan-harvest.png",
     mediaAlt: "Artisan harvest still",
   },
   {
@@ -43,9 +43,9 @@ export const demos: DemoEntry[] = [
     kind: "animations",
     title: "Mauler — alert / ready",
     status: "still",
-    body: "Blender studio still from the Alert withSkin FBX. Replace with a Reckoning sweep clip when cut.",
-    mediaSrc: "/wiki/blender/units/mauler-alert.png",
-    mediaAlt: "Mauler alert studio render",
+    body: "Alert pose. Replace with a Reckoning sweep clip when cut.",
+    mediaSrc: "/wiki/units/mauler-alert.png",
+    mediaAlt: "Mauler alert pose",
   },
   {
     id: "mauler-reckoning",

@@ -33,6 +33,13 @@ export const units: Unit[] = [
       { label: "Role", value: "Light melee infantry" },
       { label: "Train", value: "Barracks / Legion Drill Hall" },
     ],
+    gallery: [
+      {
+        src: "/wiki/units/militia.png",
+        alt: "Militia",
+        caption: "Idle",
+      },
+    ],
   },
   {
     slug: "artisan",
@@ -54,17 +61,17 @@ export const units: Unit[] = [
     ],
     gallery: [
       {
-        src: "/wiki/screenshots/mat145-idle-artisan0.png",
+        src: "/wiki/units/artisan-idle.png",
         alt: "Artisan idle",
         caption: "Idle",
       },
       {
-        src: "/wiki/screenshots/mat145-walk.png",
+        src: "/wiki/units/artisan-walk.png",
         alt: "Artisan walk",
         caption: "Walk",
       },
       {
-        src: "/wiki/screenshots/mat145-harvest-artisan2.png",
+        src: "/wiki/units/artisan-harvest.png",
         alt: "Artisan harvest",
         caption: "Harvest",
       },
@@ -86,9 +93,9 @@ export const units: Unit[] = [
       "Slow demonic heavy — Reckoning turns absorbed damage into a sweeping arc.",
     gallery: [
       {
-        src: "/wiki/blender/units/mauler-alert.png",
-        alt: "Mauler studio render",
-        caption: "Blender studio — Alert clip",
+        src: "/wiki/units/mauler-alert.png",
+        alt: "Mauler",
+        caption: "Alert pose",
       },
     ],
     howItWorks: [
@@ -114,6 +121,13 @@ export const units: Unit[] = [
     alignment: "Demons",
     status: "live",
     tagline: "Crimson horned flyer — spear, wings, and thorn-hook tail.",
+    gallery: [
+      {
+        src: "/wiki/units/harpy.png",
+        alt: "Harpy",
+        caption: "Combat stance",
+      },
+    ],
     howItWorks: [
       "Demonic Covenant flyer using Crimson Horned Valkyr clips with Crimson Thorn Spear, Infernal Wings, and Thornfang Hook tail.",
       "Patrol-chase AI acquires hostiles and leashes home; player orders ignore the leash.",
@@ -125,7 +139,104 @@ export const units: Unit[] = [
       { label: "AI", value: "Patrol chase + leash" },
     ],
   },
+  {
+    slug: "dawnbow",
+    name: "Dawnbow",
+    race: "covenant",
+    slot: "Angel archer",
+    alignment: "Angels",
+    status: "stub",
+    tagline: "Covenant angel archer.",
+    howItWorks: [
+      "The bow and the wings are separate pieces mounted on the body.",
+    ],
+    gallery: [
+      {
+        src: "/wiki/units/dawnbow.png",
+        alt: "Dawnbow",
+        caption: "Aim",
+      },
+    ],
+  },
+  {
+    slug: "aureate",
+    name: "Aureate Warden",
+    race: "covenant",
+    slot: "Angel warden",
+    alignment: "Angels",
+    status: "stub",
+    tagline: "Covenant angel warden.",
+    howItWorks: [
+      "The shield and the wings are separate pieces mounted on the body.",
+    ],
+    gallery: [
+      {
+        src: "/wiki/units/aureate.png",
+        alt: "Aureate Warden",
+        caption: "Idle",
+      },
+    ],
+  },
+  {
+    slug: "silverwing",
+    name: "Silverwing",
+    race: "covenant",
+    slot: "Legion flyer",
+    alignment: "Legion",
+    status: "stub",
+    tagline: "Legion flyer.",
+    howItWorks: ["Part of the Covenant model set."],
+    gallery: [
+      {
+        src: "/wiki/units/silverwing.png",
+        alt: "Silverwing",
+        caption: "Silverwing",
+      },
+    ],
+  },
 ];
+
+const roster: { slug: string; name: string; alignment: "Angels" | "Demons"; slot: string }[] = [
+  { slug: "arclight", name: "Arclight", alignment: "Angels", slot: "Angel" },
+  { slug: "fang", name: "Fang", alignment: "Angels", slot: "Angel" },
+  { slug: "harrier", name: "Harrier", alignment: "Angels", slot: "Angel" },
+  { slug: "lifebringer", name: "Lifebringer", alignment: "Angels", slot: "Angel" },
+  { slug: "oracle", name: "Oracle", alignment: "Angels", slot: "Angel" },
+  { slug: "siege", name: "Siege", alignment: "Angels", slot: "Angel" },
+  { slug: "sentinel", name: "Sentinel", alignment: "Angels", slot: "Angel" },
+  { slug: "seraph", name: "Seraph", alignment: "Angels", slot: "Angel" },
+  { slug: "sovereign", name: "Sovereign", alignment: "Angels", slot: "Angel" },
+  { slug: "throne", name: "Throne", alignment: "Angels", slot: "Angel" },
+  { slug: "veilwalker", name: "Veilwalker", alignment: "Angels", slot: "Angel" },
+  { slug: "blightbearer", name: "Blightbearer", alignment: "Demons", slot: "Demon" },
+  { slug: "dawnblight", name: "Dawnblight", alignment: "Demons", slot: "Demon" },
+  { slug: "harbinger", name: "Harbinger", alignment: "Demons", slot: "Demon" },
+  { slug: "hellforge-engine", name: "Hellforge Engine", alignment: "Demons", slot: "Demon" },
+  { slug: "overlord", name: "Overlord", alignment: "Demons", slot: "Demon" },
+  { slug: "skyterror", name: "Skyterror", alignment: "Demons", slot: "Demon" },
+  { slug: "soul-crucible", name: "Soul Crucible", alignment: "Demons", slot: "Demon" },
+  { slug: "soulflayer", name: "Soulflayer", alignment: "Demons", slot: "Demon" },
+];
+
+for (const entry of roster) {
+  units.push({
+    slug: entry.slug,
+    name: entry.name,
+    race: "covenant",
+    slot: entry.slot,
+    alignment: entry.alignment,
+    status: "stub",
+    tagline: entry.alignment === "Angels" ? "Covenant angel." : "Covenant demon.",
+    howItWorks: ["Part of the Covenant model set."],
+    gallery: [
+      {
+        src: `/wiki/units/${entry.slug}.png`,
+        alt: entry.name,
+        caption: entry.name,
+      },
+    ],
+  });
+}
 
 export function getUnit(slug: string): Unit | undefined {
   return units.find((u) => u.slug === slug);

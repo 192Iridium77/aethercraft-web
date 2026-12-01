@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1410" height="2250" viewBox="0 0 1410 2250">
+  <defs>
+    <style type="text/css"><![CDATA[
+      @font-face {
+        font-family: "Cinzel";
+        src: url("../../fonts/Cinzel-Regular.ttf") format("truetype");
+        font-weight: 400;
+        font-style: normal;
+      }
+    ]]></style>
+  </defs>
+  <rect id="page-black" inkscape:label="Page black" width="1410" height="2250" fill="#000"/>
+  <image id="panel-ask" inkscape:label="Ask" href="01-ask.jpg" x="125" y="48" width="1160" height="773" preserveAspectRatio="xMidYMid slice"/>
+  <image id="panel-answer" inkscape:label="Answer" href="02-answer.jpg" x="125" y="839" width="571" height="571" preserveAspectRatio="xMidYMid slice"/>
+  <image id="panel-adam" inkscape:label="Adam" href="03-adam.jpg" x="714" y="839" width="571" height="571" preserveAspectRatio="xMidYMid slice"/>
+  <image id="panel-obey" inkscape:label="Obey" href="04-obey.jpg" x="125" y="1428" width="1160" height="773" preserveAspectRatio="xMidYMid slice"/>
+
+  <rect id="bubble-want-box" inkscape:label="Want box" x="150" y="58" width="560" height="118" rx="22" fill="#ffffff"/>
+  <polygon id="bubble-want-tail" inkscape:label="Want tail" points="360,176 430,176 480,280" fill="#ffffff"/>
+  <text id="bubble-want-line-1" inkscape:label="Want line 1" x="430" y="104" font-family="Cinzel, serif" font-size="30" font-weight="400" fill="#111111" text-anchor="middle">FATHER. I WANT</text>
+  <text id="bubble-want-line-2" inkscape:label="Want line 2" x="430" y="144" font-family="Cinzel, serif" font-size="30" font-weight="400" fill="#111111" text-anchor="middle">MY MOTHER BACK.</text>
+
+  <rect id="bubble-remember-box" inkscape:label="Remember box" x="620" y="200" width="640" height="118" rx="22" fill="#ffffff"/>
+  <polygon id="bubble-remember-tail" inkscape:label="Remember tail" points="760,318 840,318 560,420" fill="#ffffff"/>
+  <text id="bubble-remember-line-1" inkscape:label="Remember line 1" x="940" y="246" font-family="Cinzel, serif" font-size="30" font-weight="400" fill="#111111" text-anchor="middle">I CAN'T REMEMBER HER.</text>
+  <text id="bubble-remember-line-2" inkscape:label="Remember line 2" x="940" y="286" font-family="Cinzel, serif" font-size="30" font-weight="400" fill="#111111" text-anchor="middle">THEY TOOK HER OUT OF MY HEAD.</text>
+
+  <rect id="bubble-chase-box" inkscape:label="Chase box" x="145" y="855" width="420" height="110" rx="22" fill="#ffffff"/>
+  <polygon id="bubble-chase-tail" inkscape:label="Chase tail" points="250,965 320,965 220,1080" fill="#ffffff"/>
+  <text id="bubble-chase-line-1" inkscape:label="Chase line 1" x="355" y="898" font-family="Cinzel, serif" font-size="30" font-weight="400" fill="#111111" text-anchor="middle">DO NOT CHASE</text>
+  <text id="bubble-chase-line-2" inkscape:label="Chase line 2" x="355" y="938" font-family="Cinzel, serif" font-size="30" font-weight="400" fill="#111111" text-anchor="middle">WHAT THEY STOLE.</text>
+
+  <rect id="bubble-kneel-box" inkscape:label="Kneel box" x="145" y="990" width="460" height="110" rx="22" fill="#ffffff"/>
+  <polygon id="bubble-kneel-tail" inkscape:label="Kneel tail" points="280,1100 350,1100 240,1200" fill="#ffffff"/>
+  <text id="bubble-kneel-line-1" inkscape:label="Kneel line 1" x="375" y="1033" font-family="Cinzel, serif" font-size="30" font-weight="400" fill="#111111" text-anchor="middle">KNEEL. I WILL PUT</text>
+  <text id="bubble-kneel-line-2" inkscape:label="Kneel line 2" x="375" y="1073" font-family="Cinzel, serif" font-size="30" font-weight="400" fill="#111111" text-anchor="middle">YOUR MOTHER BACK.</text>
+
+  <rect id="bubble-carry-box" inkscape:label="Carry box" x="155" y="1120" width="420" height="78" rx="22" fill="#ffffff"/>
+  <polygon id="bubble-carry-tail" inkscape:label="Carry tail" points="300,1120 370,1120 260,1040" fill="#ffffff"/>
+  <text id="bubble-carry-words" inkscape:label="Carry words" x="365" y="1170" font-family="Cinzel, serif" font-size="30" font-weight="400" fill="#111111" text-anchor="middle">LET ME CARRY HER.</text>
+
+  <rect id="bubble-talk-box" inkscape:label="Talk box" x="740" y="1088" width="460" height="110" rx="22" fill="#ffffff"/>
+  <polygon id="bubble-talk-tail" inkscape:label="Talk tail" points="860,1088 940,1088 820,1000" fill="#ffffff"/>
+  <text id="bubble-talk-line-1" inkscape:label="Talk line 1" x="970" y="1131" font-family="Cinzel, serif" font-size="30" font-weight="400" fill="#111111" text-anchor="middle">SHE'LL TALK.</text>
+  <text id="bubble-talk-line-2" inkscape:label="Talk line 2" x="970" y="1171" font-family="Cinzel, serif" font-size="30" font-weight="400" fill="#111111" text-anchor="middle">SHE WON'T BE YOURS.</text>
+
+  <rect id="bubble-out-box" inkscape:label="Out box" x="750" y="1220" width="480" height="150" rx="22" fill="#ffffff"/>
+  <polygon id="bubble-out-tail" inkscape:label="Out tail" points="880,1220 960,1220 840,1120" fill="#ffffff"/>
+  <text id="bubble-out-line-1" inkscape:label="Out line 1" x="990" y="1266" font-family="Cinzel, serif" font-size="30" font-weight="400" fill="#111111" text-anchor="middle">WHAT THEY TOOK IS</text>
+  <text id="bubble-out-line-2" inkscape:label="Out line 2" x="990" y="1306" font-family="Cinzel, serif" font-size="30" font-weight="400" fill="#111111" text-anchor="middle">STILL OUT THERE.</text>
+  <text id="bubble-out-line-3" inkscape:label="Out line 3" x="990" y="1346" font-family="Cinzel, serif" font-size="30" font-weight="400" fill="#111111" text-anchor="middle">I'LL GO GET IT.</text>
+
+  <rect id="bubble-dont-box" inkscape:label="Dont box" x="1088" y="900" width="180" height="72" rx="20" fill="#ffffff"/>
+  <polygon id="bubble-dont-tail" inkscape:label="Dont tail" points="1120,972 1180,972 1080,1080" fill="#ffffff"/>
+  <text id="bubble-dont-words" inkscape:label="Dont words" x="1178" y="946" font-family="Cinzel, serif" font-size="30" font-weight="400" fill="#111111" text-anchor="middle">DON'T.</text>
+
+  <rect id="bubble-give-box" inkscape:label="Give box" x="180" y="1680" width="520" height="78" rx="22" fill="#ffffff"/>
+  <polygon id="bubble-give-tail" inkscape:label="Give tail" points="360,1680 440,1680 400,1580" fill="#ffffff"/>
+  <text id="bubble-give-words" inkscape:label="Give words" x="440" y="1730" font-family="Cinzel, serif" font-size="30" font-weight="400" fill="#111111" text-anchor="middle">FATHER. GIVE HER BACK.</text>
+
+  <rect id="bubble-obey-box" inkscape:label="Obey box" x="980" y="1500" width="280" height="78" rx="22" fill="#ffffff"/>
+  <polygon id="bubble-obey-tail" inkscape:label="Obey tail" points="1040,1578 1120,1578 1180,1700" fill="#ffffff"/>
+  <text id="bubble-obey-words" inkscape:label="Obey words" x="1120" y="1550" font-family="Cinzel, serif" font-size="30" font-weight="400" fill="#111111" text-anchor="middle">THEN OBEY.</text>
+
+  <rect id="bubble-house-box" inkscape:label="House box" x="150" y="1980" width="420" height="78" rx="22" fill="#ffffff"/>
+  <polygon id="bubble-house-tail" inkscape:label="House tail" points="280,1980 360,1980 260,1880" fill="#ffffff"/>
+  <text id="bubble-house-words" inkscape:label="House words" x="360" y="2030" font-family="Cinzel, serif" font-size="30" font-weight="400" fill="#111111" text-anchor="middle">NOT IN MY HOUSE.</text>
+</svg>

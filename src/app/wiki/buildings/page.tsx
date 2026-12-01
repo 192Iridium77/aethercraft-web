@@ -12,18 +12,7 @@ export default function BuildingsPage() {
         <p>{buildingVariantsNote}</p>
       </Prose>
 
-      <div className="relative mt-10 mb-14 aspect-[16/9] w-full overflow-hidden border border-white/10">
-        <Image
-          src="/wiki/screenshots/legion-buildings-placed.png"
-          alt="Legion buildings on Mission1"
-          fill
-          className="object-cover"
-          sizes="100vw"
-          priority
-        />
-      </div>
-
-      <div className="flex flex-col gap-16">
+      <div className="mt-10 flex flex-col gap-16">
         {buildings.map((b) => (
           <article key={b.slug} id={b.slug} className="scroll-mt-8">
             <p className="mb-1 text-[10px] tracking-wide text-accent uppercase">

@@ -7,8 +7,8 @@ const nav = [
   { href: "/wiki/units", label: "Units" },
   { href: "/wiki/buildings", label: "Buildings" },
   { href: "/wiki/lore", label: "Lore" },
-  { href: "/wiki/hud", label: "HUD" },
-  { href: "/wiki/hud/prototype", label: "HUD proto" },
+  { href: "/wiki/interface", label: "Interface" },
+  { href: "/wiki/maps", label: "Maps" },
   { href: "/wiki/demos", label: "Demos" },
 ];
 
@@ -33,7 +33,7 @@ export function WikiShell({
               AETHERCRAFT WIKI
             </Link>
             <p className="mt-1 text-[10px] tracking-wide text-white/40">
-              INTERNAL · NOINDEX
+              INTERNAL
             </p>
           </div>
           <nav className="flex flex-wrap gap-3 md:flex-col md:gap-2">

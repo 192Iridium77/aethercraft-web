@@ -97,6 +97,22 @@ export default async function RacePage({ params }: Props) {
         </section>
       ))}
 
+      {race.heroOptions && race.heroOptions.length > 0 && (
+        <section className="mt-14">
+          <h2 className="mb-4 text-2xl md:text-4xl">Seraphim hero options</h2>
+          <p className="mb-6 max-w-2xl font-reading text-sm leading-relaxed text-white/60">
+            Six body studies for the Seraphim hero. Three male, three female.
+            None of these is locked.
+          </p>
+          <ArtGallery
+            items={race.heroOptions}
+            columns={3}
+            frame="16/9"
+            fit="contain"
+          />
+        </section>
+      )}
+
       {race.gallery && race.gallery.length > 0 && (
         <section className="mt-14">
           <h2 className="mb-6 text-2xl md:text-4xl">Art</h2>

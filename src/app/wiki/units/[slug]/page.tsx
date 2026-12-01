@@ -45,6 +45,13 @@ export default async function UnitPage({ params }: Props) {
         {unit.tagline}
       </p>
 
+      {unit.gallery && unit.gallery.length > 0 && (
+        <section className="mb-12">
+          <h2 className="mb-4 text-2xl md:text-3xl">Art & stills</h2>
+          <ArtGallery items={unit.gallery} columns={unit.gallery.length > 1 ? 3 : 2} />
+        </section>
+      )}
+
       {unit.stats && (
         <section className="mb-12">
           <h2 className="mb-4 text-2xl md:text-3xl">Stats</h2>
@@ -60,13 +67,6 @@ export default async function UnitPage({ params }: Props) {
           ))}
         </Prose>
       </section>
-
-      {unit.gallery && unit.gallery.length > 0 && (
-        <section className="mb-12">
-          <h2 className="mb-4 text-2xl md:text-3xl">Art & stills</h2>
-          <ArtGallery items={unit.gallery} columns={3} />
-        </section>
-      )}
 
       {unit.animationNotes && unit.animationNotes.length > 0 && (
         <section className="mb-12">

@@ -24,9 +24,14 @@ const sections = [
     body: "Aether, density, harvest, and how a match plays.",
   },
   {
-    href: "/wiki/hud",
-    label: "HUD",
-    body: "Mission chrome experiments — SC2 layout grammar, Legion materials.",
+    href: "/wiki/interface",
+    label: "Interface",
+    body: "Title screen shells, match HUD, build tray, and chrome refs.",
+  },
+  {
+    href: "/wiki/maps",
+    label: "Maps",
+    body: "Campaign maps. The Covenant opens into its lands.",
   },
   {
     href: "/wiki/demos",

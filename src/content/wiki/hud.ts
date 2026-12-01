@@ -147,6 +147,98 @@ export type HudConcept = {
   body: string;
 };
 
+/** Locked title shell — Matt chose Leonardo sigil-rail C1 + website BigLogo / button.webp. */
+export const titleShellLocked: HudConcept = {
+  id: "title-shell-locked",
+  title: "Locked · sigil rail + real chrome",
+  src: "/wiki/hud/title-shell-locked-composited.jpg",
+  body: "Sigil-rail over the website HeroBackground.jpg — chrome edge, center aether filament under BigLogo.png and button.webp (Campaign / Quit). Leonardo title plates stay parked for contrast.",
+};
+
+/**
+ * Title screen forks — Flare 16:9 ×2 each. C1 locked; others parked for contrast.
+ * Prompts: aethercraft-web/art/hud-prompts/leo-title-*.txt
+ */
+export const titleInterfaceConcepts: HudConcept[] = [
+  titleShellLocked,
+  {
+    id: "title-shell-source",
+    title: "Source · sigil rail C1",
+    src: "/wiki/hud/title-shell-locked.jpg",
+    body: "Raw Leonardo plate Matt downloaded. Fake PLAY / SETTINGS are art only.",
+  },
+  {
+    id: "leo-title-c-sigil-rail-0",
+    title: "Parked · sigil rail C0",
+    src: "/wiki/hud/leo-title-c-sigil-rail-0.jpg",
+    body: "Not chosen. Same layout fork, other roll.",
+  },
+  {
+    id: "leo-title-a-crest-float-0",
+    title: "Parked · crest float A0",
+    src: "/wiki/hud/leo-title-a-crest-float-0.jpg",
+    body: "Not chosen.",
+  },
+  {
+    id: "leo-title-a-crest-float-1",
+    title: "Parked · crest float A1",
+    src: "/wiki/hud/leo-title-a-crest-float-1.jpg",
+    body: "Not chosen.",
+  },
+  {
+    id: "leo-title-b-horizon-dock-0",
+    title: "Parked · horizon dock B0",
+    src: "/wiki/hud/leo-title-b-horizon-dock-0.jpg",
+    body: "Not chosen.",
+  },
+  {
+    id: "leo-title-b-horizon-dock-1",
+    title: "Parked · horizon dock B1",
+    src: "/wiki/hud/leo-title-b-horizon-dock-1.jpg",
+    body: "Not chosen.",
+  },
+];
+
+/** Locked build HUD — Matt chose Leonardo option C (command tray). */
+export const buildInterfaceLocked: HudConcept = {
+  id: "build-tray-locked",
+  title: "Locked · command tray",
+  src: "/wiki/hud/build-tray-locked.png",
+  body: "MAT-171. Chrome frame, category rail, diamond building tiles. Barracks and home base stay the only live kinds; Leonardo roster names are art only.",
+};
+
+/** Locked placement preview — cyan wireframe hologram crop from the same plate. */
+export const buildHologramLocked: HudConcept = {
+  id: "build-hologram-locked",
+  title: "Locked · placement hologram",
+  src: "/wiki/hud/build-hologram-locked.png",
+  body: "MAT-172. Cyan wireframe building ghost on a faint ground grid while placement is armed. Separate from the tray HUD.",
+};
+
+/** Build-mode forks — C locked; A/B kept for contrast. */
+export const buildInterfaceConcepts: HudConcept[] = [
+  buildInterfaceLocked,
+  buildHologramLocked,
+  {
+    id: "leo-build-c-command-tray",
+    title: "Source · command tray plate",
+    src: "/wiki/hud/leo-build-c-command-tray.jpg",
+    body: "Full Leonardo plate that produced the locked tray and hologram crops.",
+  },
+  {
+    id: "leo-build-a-seal-grid",
+    title: "Parked · seal grid",
+    src: "/wiki/hud/leo-build-a-seal-grid.jpg",
+    body: "Not chosen. Double-diamond seals for building choices.",
+  },
+  {
+    id: "leo-build-b-card-dock",
+    title: "Parked · card dock",
+    src: "/wiki/hud/leo-build-b-card-dock.jpg",
+    body: "Not chosen. Square crystal build cards in the selection dock.",
+  },
+];
+
 export const hudConcepts: HudConcept[] = [
   {
     id: "leo-04-unique-hud",

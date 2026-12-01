@@ -16,7 +16,15 @@ export function SiteFooter() {
             className="h-auto w-48 object-contain md:w-[300px]"
           />
         </div>
-        <div className="flex items-center justify-center md:justify-end">
+        <div className="flex flex-col items-center gap-2 md:items-end">
+          <a
+            href="https://aethercraft.itch.io/aethercraft"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm md:text-base"
+          >
+            ITCH.IO
+          </a>
           <a
             href="mailto:dev@hyperlexai.com"
             className="text-sm md:text-base"
