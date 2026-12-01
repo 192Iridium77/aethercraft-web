@@ -59,11 +59,13 @@ export default function InterfacePage() {
       <section className="mt-14" id="cursors">
         <h2 className="mb-2 text-2xl md:text-3xl">Cursors (MAT-173)</h2>
         <p className="font-reading mb-6 text-sm text-white/60">
-          Three candidate sets. Each file is a 256×256 transparent PNG, and
-          the pointer hotspot is the tip. Full frames sit on the void plate.
-          The strips under them are the same files at 32px and 48px, on void
-          and on grass into lava. Hover or focus a small cursor to open the
-          full frame.
+          Locked: Attempt A, Silver & Cyan Aether Shard (MAT-173), on
+          2026-12-01. Matt: best readability and alignment with the locked
+          chrome/cyan HUD. Attempts B and C stay below as archived, rejected
+          candidates. Each file is a 256×256 transparent PNG, and the pointer
+          hotspot is the tip. Full frames sit on the void plate. The strips
+          under them are the same files at 32px and 48px, on void and on grass
+          into lava. Hover or focus a small cursor to open the full frame.
         </p>
         <CursorAttempts />
       </section>
