@@ -215,6 +215,86 @@ export const buildHologramLocked: HudConcept = {
   body: "MAT-172. Cyan wireframe building ghost on a faint ground grid while placement is armed. Separate from the tray HUD.",
 };
 
+export type CursorAttemptStatus = "candidate" | "locked";
+
+export const cursorGlyphs = [
+  { id: "pointer", label: "Pointer", file: "pointer.png" },
+  { id: "pan-up", label: "Pan Up", file: "pan-up.png" },
+  { id: "pan-down", label: "Pan Down", file: "pan-down.png" },
+  { id: "pan-left", label: "Pan Left", file: "pan-left.png" },
+  { id: "pan-right", label: "Pan Right", file: "pan-right.png" },
+] as const;
+
+export type CursorGlyph = (typeof cursorGlyphs)[number];
+
+export type CursorAttempt = {
+  id: string;
+  ticket: "MAT-173";
+  label: string;
+  title: string;
+  status: CursorAttemptStatus;
+  rationale: string;
+  /** Public directory for the 256×256 transparent PNGs. No trailing slash. */
+  directory: string;
+  sheet: string;
+};
+
+/**
+ * MAT-173 cursor sets. All three stay candidates until Matt locks one.
+ * Hotspot for the pointer is the tip (top-left of the glyph).
+ */
+export const cursorAttempts: readonly CursorAttempt[] = [
+  {
+    id: "attempt-a",
+    ticket: "MAT-173",
+    label: "Attempt A",
+    title: "Silver & Cyan Aether Shard",
+    status: "candidate",
+    rationale:
+      "Polished silver-chrome filigree bezel cradling a glowing cyan aether crystal blade, matching the locked MAT-171 command-tray chrome (#d0d4de structure, #1eb6d4 / #d4f4fa energy).",
+    directory: "/wiki/cursors/attempt-a",
+    sheet: "/wiki/cursors/attempt-a/sheet.png",
+  },
+  {
+    id: "attempt-b",
+    ticket: "MAT-173",
+    label: "Attempt B",
+    title: "Split-Crystal Relic",
+    status: "candidate",
+    rationale:
+      "Brushed dark steel and antique-gold housing with a dual-polarity core (pale cyan-white ice on one facet, warm crimson-amber on the other), echoing the Covenant split-crystal HUD.",
+    directory: "/wiki/cursors/attempt-b",
+    sheet: "/wiki/cursors/attempt-b/sheet.png",
+  },
+  {
+    id: "attempt-c",
+    ticket: "MAT-173",
+    label: "Attempt C",
+    title: "Minimalist Arcane Glass",
+    status: "candidate",
+    rationale:
+      "Faceted cyan-ice glass with a sharp dark-navy rim and minimal ornament, built for instant readability over busy grass or lava at 32px / 48px.",
+    directory: "/wiki/cursors/attempt-c",
+    sheet: "/wiki/cursors/attempt-c/sheet.png",
+  },
+];
+
+/** Empty lock slot. Same role as the MAT-171 tray and MAT-172 hologram locks. */
+export const cursorSetLocked = {
+  id: "cursors-locked",
+  ticket: "MAT-173" as const,
+  title: "Locked set: pending selection",
+  status: "pending" as const,
+  body: "MAT-173. This slot stays empty until one candidate is chosen. Review silhouette at 32px and 48px, on void and on grass / lava.",
+};
+
+export function cursorGlyphSrc(
+  attempt: CursorAttempt,
+  file: CursorGlyph["file"],
+) {
+  return `${attempt.directory}/${file}`;
+}
+
 /** Build-mode forks — C locked; A/B kept for contrast. */
 export const buildInterfaceConcepts: HudConcept[] = [
   buildInterfaceLocked,

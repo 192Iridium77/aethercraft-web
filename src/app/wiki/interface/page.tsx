@@ -1,3 +1,4 @@
+import { CursorAttempts } from "@/components/wiki/CursorAttempts";
 import {
   HudLayoutRef,
   HudRefGallery,
@@ -53,6 +54,18 @@ export default function InterfacePage() {
             <HudConceptCard key={concept.id} concept={concept} />
           ))}
         </div>
+      </section>
+
+      <section className="mt-14" id="cursors">
+        <h2 className="mb-2 text-2xl md:text-3xl">Cursors (MAT-173)</h2>
+        <p className="font-reading mb-6 text-sm text-white/60">
+          Three candidate sets. Each file is a 256×256 transparent PNG, and
+          the pointer hotspot is the tip. Full frames sit on the void plate.
+          The strips under them are the same files at 32px and 48px, on void
+          and on grass into lava. Hover or focus a small cursor to open the
+          full frame.
+        </p>
+        <CursorAttempts />
       </section>
 
       <section className="mt-14">
