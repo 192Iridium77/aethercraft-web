@@ -1,15 +1,19 @@
+import { astralUnits, cepharionUnits, luminarchUnits } from "./rosters";
+
 export type Unit = {
   slug: string;
   name: string;
   race: string;
   slot: string;
+  ladder?: number;
   alignment?: string;
-  status: "live" | "stub";
+  status: "live" | "stub" | "design";
   aetherCost?: number;
   tagline: string;
   howItWorks: string[];
   stats?: { label: string; value: string }[];
   gallery?: { src: string; alt: string; caption?: string }[];
+  artSlots?: { label: string; note?: string }[];
   animationNotes?: string[];
 };
 
@@ -99,18 +103,31 @@ export const units: Unit[] = [
       },
     ],
     howItWorks: [
-      "Tier 5 heavy ground infantry. High HP and armour, high melee damage, short range, slow move.",
-      "Reckoning fills as the Mauler takes damage. At threshold it is Primed; the next melee becomes a directional ~120° sweep, then Reckoning resets. No manual cast — enemies help decide when AoE is ready.",
-      "Sweep: full damage to primary, reduced to secondaries in the arc. On the current profile (28 base), primary is ×4 and secondaries ×3.6 — enough to clear clustered Militia.",
-      "Weak to kite and spread ranged. Strong into melee blobs that stand in front of it.",
+      "Tier 5 heavy ground infantry on the mid-sized ground-monster slot. Slow ground movement, large footprint, high HP and armour, high melee damage, short range. The job is to anchor a frontline and break infantry formations. It is imposing, and it is not fast or magical.",
+      "Reckoning fills as the Mauler takes damage. At threshold it is Primed; the next melee becomes a directional ~120° sweep, then Reckoning resets. No manual cast. Enemies help decide when the arc is ready. The intended loop is attack, attack, absorb, absorb, then a massive sweep.",
+      "Sweep: full damage to the primary, reduced damage to secondaries standing in the arc. On the current profile (28 base), primary is ×4 (112) and secondaries ×3.6 (~100.8). Both kill a 100 HP Militia. The arc is positional, in front of the Mauler, not an invisible radius.",
+      "The swing spends no aether. Three Militia in the arc remove 150 aether. Five remove 250, the Mauler's whole purchase price. One Militia is a poor use of Primed. Basic melee stays 28, so a duel still takes four swings and never cashes the arc.",
+      "Melee blobs are the ideal target. Concentrated ranged, kiting, and spreading out make it much weaker: slow, short range, no cluster, no aether removed. Against one large body it is competent heavy melee, and Reckoning matters less. A 400 HP body survives the sweep.",
+      "New players attack-move it and get a satisfying arc from natural absorb. Intermediate play positions for multi-hit sweeps. Advanced play manages Primed timing, refuses to waste the sweep on a single soldier, and picks the engage.",
+      "The meter, the Primed state, and the swing have to read for the owner and the opponent. The opponent should be able to see that this Mauler is about to swing.",
+      "The theme is accumulated debt answered, not rage. Preferred name: Reckoning. Related lexicon: Claim, Breach, Forfeit, Sentence, Witness, Fulfilment, Judgement. Exact thresholds are balance parameters. Tuning passed on 2026-10-11.",
     ],
     stats: [
       { label: "Aether", value: "250" },
+      { label: "Movement", value: "Ground, slow" },
+      { label: "Survivability", value: "High HP, high armour" },
       { label: "Base melee", value: "28" },
       { label: "Sweep primary", value: "×4 (112)" },
       { label: "Sweep secondary", value: "×3.6 (~100.8)" },
-      { label: "Sweep arc", value: "~120°" },
+      { label: "Sweep arc", value: "~120°, directional" },
+      { label: "Sweep spend", value: "0 aether" },
       { label: "Identity", value: "Basic attack + Reckoning passive" },
+      { label: "Counters", value: "Ranged, kite, spread" },
+      { label: "Tuning", value: "Passed 2026-10-11" },
+    ],
+    animationNotes: [
+      "The alert still is the pose reference.",
+      "The Reckoning sweep clip is live on the animation demos board, with the Militia attack-move that walks them into the arc.",
     ],
   },
   {
@@ -237,6 +254,8 @@ for (const entry of roster) {
     ],
   });
 }
+
+units.push(...astralUnits, ...cepharionUnits, ...luminarchUnits);
 
 export function getUnit(slug: string): Unit | undefined {
   return units.find((u) => u.slug === slug);

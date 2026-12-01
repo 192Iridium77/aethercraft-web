@@ -6,22 +6,27 @@ const sections = [
   {
     href: "/wiki/races",
     label: "Races",
-    body: "Six peoples. Covenant is deep; the rest are stubs ready to fill.",
+    body: "Six peoples. Covenant, Astrals, Cepharion, and Luminarchs are filled. Ascendant and Zephyr rosters are still open.",
   },
   {
     href: "/wiki/units",
     label: "Units",
-    body: "Militia, Artisan, Mauler, Harpy — stats, how they work, art.",
+    body: "Covenant models, plus the Astral, Cepharion, and Luminarch ladders. Empty art slots mark missing stills.",
+  },
+  {
+    href: "/wiki/heroes",
+    label: "Heroes",
+    body: "Hero races, five stats, and the class list. A later ideation pass is marked as not in code.",
   },
   {
     href: "/wiki/buildings",
     label: "Buildings",
-    body: "Covenant Legion and Demonic concept galleries.",
+    body: "The shared eleven-slot ladder, then the Covenant Legion and Demonic galleries.",
   },
   {
     href: "/wiki/lore",
     label: "Lore",
-    body: "Aether, density, harvest, and how a match plays.",
+    body: "Aether, density, why the peoples fight, and how a match plays.",
   },
   {
     href: "/wiki/interface",

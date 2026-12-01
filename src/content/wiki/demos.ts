@@ -1,5 +1,12 @@
 export type DemoKind = "animations" | "sounds" | "vfx";
 
+export type DemoClip = {
+  src: string;
+  poster?: string;
+  title: string;
+  caption?: string;
+};
+
 export type DemoEntry = {
   id: string;
   kind: DemoKind;
@@ -8,6 +15,7 @@ export type DemoEntry = {
   body: string;
   mediaSrc?: string;
   mediaAlt?: string;
+  clips?: DemoClip[];
 };
 
 export const demos: DemoEntry[] = [
@@ -43,7 +51,7 @@ export const demos: DemoEntry[] = [
     kind: "animations",
     title: "Mauler — alert / ready",
     status: "still",
-    body: "Alert pose. Replace with a Reckoning sweep clip when cut.",
+    body: "Alert pose. The sweep is the next board, live from the marketing clips.",
     mediaSrc: "/wiki/units/mauler-alert.png",
     mediaAlt: "Mauler alert pose",
   },
@@ -51,8 +59,24 @@ export const demos: DemoEntry[] = [
     id: "mauler-reckoning",
     kind: "animations",
     title: "Mauler — Reckoning sweep",
-    status: "placeholder",
-    body: "Slot for the Reckoning arc clip (see marketing /blog/mauler). Wire a local wiki copy when iterating on timing.",
+    status: "clip",
+    body: "Live clips from the marketing post. The queued Militia walk is the approach. Reckoning is the chop that answers them. Harpy flight, sounds, and VFX on the other boards stay empty until their own media lands.",
+    clips: [
+      {
+        src: "/blog/mauler-orders.mp4",
+        poster: "/blog/mauler-orders.jpg",
+        title: "Eight Militia on a queued move",
+        caption:
+          "Eight Militia, selected, on a queued path, then attack-move. This is the approach, not the sweep.",
+      },
+      {
+        src: "/blog/mauler-reckoning.mp4",
+        poster: "/blog/mauler-reckoning.jpg",
+        title: "A Mauler clears eight Militia with Reckoning",
+        caption:
+          "Reckoning fills while the Mauler is hit. The next swing clears the arc, and the meter resets.",
+      },
+    ],
   },
   {
     id: "harpy-flight",
