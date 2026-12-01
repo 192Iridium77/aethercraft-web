@@ -31,7 +31,7 @@ const sections = [
   {
     href: "/wiki/interface",
     label: "Interface",
-    body: "Title screen shells, match HUD, build tray, and chrome refs.",
+    body: "Title screen shells, match HUD, build tray, cursor attempts, and chrome refs.",
   },
   {
     href: "/wiki/maps",
