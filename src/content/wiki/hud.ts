@@ -215,7 +215,7 @@ export const buildHologramLocked: HudConcept = {
   body: "MAT-172. Cyan wireframe building ghost on a faint ground grid while placement is armed. Separate from the tray HUD.",
 };
 
-export type CursorAttemptStatus = "candidate" | "locked";
+export type CursorAttemptStatus = "candidate" | "locked" | "archived";
 
 export const cursorGlyphs = [
   { id: "pointer", label: "Pointer", file: "pointer.png" },
@@ -240,7 +240,7 @@ export type CursorAttempt = {
 };
 
 /**
- * MAT-173 cursor sets. All three stay candidates until Matt locks one.
+ * MAT-173 cursor sets. Attempt A is locked; B and C stay archived.
  * Hotspot for the pointer is the tip (top-left of the glyph).
  */
 export const cursorAttempts: readonly CursorAttempt[] = [
@@ -249,7 +249,7 @@ export const cursorAttempts: readonly CursorAttempt[] = [
     ticket: "MAT-173",
     label: "Attempt A",
     title: "Silver & Cyan Aether Shard",
-    status: "candidate",
+    status: "locked",
     rationale:
       "Polished silver-chrome filigree bezel cradling a glowing cyan aether crystal blade, matching the locked MAT-171 command-tray chrome (#d0d4de structure, #1eb6d4 / #d4f4fa energy).",
     directory: "/wiki/cursors/attempt-a",
@@ -260,9 +260,9 @@ export const cursorAttempts: readonly CursorAttempt[] = [
     ticket: "MAT-173",
     label: "Attempt B",
     title: "Split-Crystal Relic",
-    status: "candidate",
+    status: "archived",
     rationale:
-      "Brushed dark steel and antique-gold housing with a dual-polarity core (pale cyan-white ice on one facet, warm crimson-amber on the other), echoing the Covenant split-crystal HUD.",
+      "Not chosen. Brushed dark steel and antique-gold housing with a dual-polarity core (pale cyan-white ice on one facet, warm crimson-amber on the other), echoing the Covenant split-crystal HUD.",
     directory: "/wiki/cursors/attempt-b",
     sheet: "/wiki/cursors/attempt-b/sheet.png",
   },
@@ -271,21 +271,25 @@ export const cursorAttempts: readonly CursorAttempt[] = [
     ticket: "MAT-173",
     label: "Attempt C",
     title: "Minimalist Arcane Glass",
-    status: "candidate",
+    status: "archived",
     rationale:
-      "Faceted cyan-ice glass with a sharp dark-navy rim and minimal ornament, built for instant readability over busy grass or lava at 32px / 48px.",
+      "Not chosen. Faceted cyan-ice glass with a sharp dark-navy rim and minimal ornament, built for instant readability over busy grass or lava at 32px / 48px.",
     directory: "/wiki/cursors/attempt-c",
     sheet: "/wiki/cursors/attempt-c/sheet.png",
   },
 ];
 
-/** Empty lock slot. Same role as the MAT-171 tray and MAT-172 hologram locks. */
+/**
+ * Locked cursor set — same role as the MAT-171 tray and MAT-172 hologram locks.
+ * Matt locked Attempt A on 2026-12-01.
+ */
 export const cursorSetLocked = {
   id: "cursors-locked",
   ticket: "MAT-173" as const,
-  title: "Locked set: pending selection",
-  status: "pending" as const,
-  body: "MAT-173. This slot stays empty until one candidate is chosen. Review silhouette at 32px and 48px, on void and on grass / lava.",
+  attemptId: "attempt-a",
+  title: "Locked · Attempt A — Silver & Cyan Aether Shard",
+  status: "locked" as const,
+  body: "MAT-173. Locked 2026-12-01. Matt: best readability and alignment with the locked chrome/cyan HUD.",
 };
 
 export function cursorGlyphSrc(

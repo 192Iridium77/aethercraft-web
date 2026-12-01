@@ -157,25 +157,48 @@ function GlyphCell({
   );
 }
 
+function attemptHeading(attempt: CursorAttempt) {
+  const name = `${attempt.label} — ${attempt.title}`;
+  if (attempt.status === "locked") return `Locked · ${name}`;
+  if (attempt.status === "archived") return `Archived · ${name}`;
+  return `${attempt.label} · ${attempt.title}`;
+}
+
 function LockSlot() {
   const lock = cursorSetLocked;
+  const attempt = cursorAttempts.find((item) => item.id === lock.attemptId);
   return (
     <article className="border border-white/10 bg-black/30">
       <div
         className="flex aspect-video w-full flex-col items-center justify-center gap-4"
         style={{ background: p.voidBg }}
       >
-        <div
-          className="h-24 w-24"
-          style={{
-            background: p.plate,
-            border: `1px dashed ${p.edge}`,
-          }}
-          aria-hidden
-        />
-        <p className="font-reading text-sm" style={{ color: p.muted }}>
-          No cursor set in this slot
-        </p>
+        {lock.status === "locked" && attempt ? (
+          <div className="relative h-28 w-28">
+            <Image
+              src={cursorGlyphSrc(attempt, "pointer.png")}
+              alt={`${lock.title} pointer`}
+              fill
+              unoptimized
+              sizes="112px"
+              className="object-contain"
+            />
+          </div>
+        ) : (
+          <>
+            <div
+              className="h-24 w-24"
+              style={{
+                background: p.plate,
+                border: `1px dashed ${p.edge}`,
+              }}
+              aria-hidden
+            />
+            <p className="font-reading text-sm" style={{ color: p.muted }}>
+              No cursor set in this slot
+            </p>
+          </>
+        )}
       </div>
       <div className="flex flex-col gap-2 border-t border-white/10 p-4">
         <div className="flex flex-wrap items-center gap-2">
@@ -195,9 +218,7 @@ function AttemptCard({ attempt }: { attempt: CursorAttempt }) {
     <article className="border border-white/10 bg-black/30">
       <div className="flex flex-col gap-2 border-b border-white/10 p-4">
         <div className="flex flex-wrap items-center gap-2">
-          <h3 className="text-lg">
-            {attempt.label} · {attempt.title}
-          </h3>
+          <h3 className="text-lg">{attemptHeading(attempt)}</h3>
           <span className="text-[10px] tracking-wide text-white/40 uppercase">
             {attempt.status}
           </span>
