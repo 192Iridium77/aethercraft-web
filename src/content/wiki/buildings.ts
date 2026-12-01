@@ -136,3 +136,85 @@ export const buildings: Building[] = [
 
 export const buildingVariantsNote =
   "One neutral mesh is the common denominator. Angelic and demonic forms are material swaps plus bolt-on details. Neutral: silver, regimented, Roman legion × brutalist. Angelic: glowing refracted light, halos, soaring lines. Demonic: cracked metal, bone and chain, fire and magma seams.";
+
+export const coreProgression: {
+  order: number;
+  slot: string;
+  trains: string;
+  upgrades: string;
+}[] = [
+  {
+    order: 1,
+    slot: "Homebase / Command Hall",
+    trains: "Builders. The home base trains Artisans in the current slice.",
+    upgrades:
+      "Economy, race-specific passives, and tier unlocks. Five upgrades. Higher tiers unlock higher-tier buildings and units, and can mount defensive armaments.",
+  },
+  {
+    order: 2,
+    slot: "Barracks",
+    trains: "Basic infantry, the small soldier. The Barracks trains Militia in the current slice.",
+    upgrades: "Infantry armour, weapons, and formations.",
+  },
+  {
+    order: 3,
+    slot: "Aerie / Launchpad",
+    trains: "A basic flying scout, and later an epic flying unit.",
+    upgrades: "Air speed, vision, and attack.",
+  },
+  {
+    order: 4,
+    slot: "Range Hall",
+    trains: "The basic ranged unit.",
+    upgrades: "Projectiles and missiles, and range extension.",
+  },
+  {
+    order: 5,
+    slot: "Arcane Academy",
+    trains: "Spellcasters, healers, and support.",
+    upgrades: "Mana regeneration, spell damage, and healing efficiency.",
+  },
+  {
+    order: 6,
+    slot: "Sanctum of Shadows",
+    trains: "Assassins, spies, and summoners.",
+    upgrades: "Stealth detection, infiltration, summoning, and religious buffs.",
+  },
+  {
+    order: 7,
+    slot: "Beast Forge / Monstrosity Lair",
+    trains: "A mid-sized ground monster and a unique large ground monster.",
+    upgrades: "An epic ground unit, and a titan at max tier.",
+  },
+  {
+    order: 8,
+    slot: "Merchant's Hall / Trade Nexus",
+    trains: "No unit. Passive gold and resource trickle.",
+    upgrades: "Trading routes, economic boosts, and market manipulation.",
+  },
+  {
+    order: 9,
+    slot: "Workshop / Foundry",
+    trains:
+      "Siege units. Also boosts the production speed of every unit-producing building.",
+    upgrades: "Siege upgrades.",
+  },
+  {
+    order: 10,
+    slot: "Hall of Heroes",
+    trains: "No unit line.",
+    upgrades: "Hero items, resurrection, and ammunition.",
+  },
+  {
+    order: 11,
+    slot: "Defensive structures",
+    trains: "A category, not one building: race-themed turrets, walls, and traps.",
+    upgrades:
+      "The Silent Spire is the first turret of this kind armed in Mission1. Bulwark Tower is the Covenant name for the defensive structure.",
+  },
+];
+
+export const buildingsIntro = [
+  "Canon as of 2026-10-17. Eleven slots, shared by every race. Only the Covenant filling is named. Astral, Ascendant, Zephyr, Cepharion, and Luminarch buildings have no names yet, so this page does not invent them.",
+  "Off the battlefield, Covenant architecture is the gothic cathedral in the lore: baroque and high gothic, domes, flying buttresses, ornate stone. Walls were started and not finished. The meshes below are the battlefield set, not those cathedrals.",
+];

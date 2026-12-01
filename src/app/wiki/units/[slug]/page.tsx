@@ -1,9 +1,11 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArtGallery } from "@/components/wiki/ArtGallery";
+import { ArtSlot } from "@/components/wiki/ArtSlot";
 import { Prose } from "@/components/wiki/Prose";
 import { StatBlock } from "@/components/wiki/StatBlock";
 import { WikiShell } from "@/components/wiki/WikiShell";
+import { getRace } from "@/content/wiki/races";
 import { getAllUnitSlugs, getUnit } from "@/content/wiki/units";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -22,6 +24,7 @@ export default async function UnitPage({ params }: Props) {
   const { slug } = await params;
   const unit = getUnit(slug);
   if (!unit) notFound();
+  const race = getRace(unit.race);
 
   return (
     <WikiShell title={unit.name} eyebrow="UNIT">
@@ -30,7 +33,7 @@ export default async function UnitPage({ params }: Props) {
           href={`/wiki/races/${unit.race}`}
           className="text-accent hover:text-white"
         >
-          {unit.race}
+          {race?.name ?? unit.race}
         </Link>
         <span className="px-2 text-white/30">·</span>
         {unit.slot}
@@ -45,10 +48,26 @@ export default async function UnitPage({ params }: Props) {
         {unit.tagline}
       </p>
 
-      {unit.gallery && unit.gallery.length > 0 && (
+      {(unit.gallery?.length || unit.artSlots?.length) && (
         <section className="mb-12">
           <h2 className="mb-4 text-2xl md:text-3xl">Art & stills</h2>
-          <ArtGallery items={unit.gallery} columns={unit.gallery.length > 1 ? 3 : 2} />
+          {unit.gallery && unit.gallery.length > 0 ? (
+            <ArtGallery
+              items={unit.gallery}
+              columns={unit.gallery.length > 1 ? 3 : 2}
+            />
+          ) : null}
+          {unit.artSlots && unit.artSlots.length > 0 ? (
+            <div
+              className={`grid grid-cols-1 gap-4 md:grid-cols-2 ${
+                unit.gallery?.length ? "mt-4" : ""
+              }`}
+            >
+              {unit.artSlots.map((slot) => (
+                <ArtSlot key={slot.label} label={slot.label} note={slot.note} />
+              ))}
+            </div>
+          ) : null}
         </section>
       )}
 

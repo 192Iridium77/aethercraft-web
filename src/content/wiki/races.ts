@@ -11,13 +11,16 @@ export type Race = {
   name: string;
   tagline: string;
   heroList: string;
-  status: "deep" | "stub";
+  status: "deep" | "stub" | "open";
+  roster: "written" | "unwritten";
   splash?: string;
   portrait?: string;
+  portraitCaption?: string;
   summary: string[];
   subraces?: { name: string; body: string }[];
   sections?: { title: string; body: string[] }[];
   gallery?: { src: string; alt: string; caption?: string }[];
+  artSlots?: { label: string; note?: string }[];
   heroOptions?: { src: string; alt: string; caption?: string }[];
   unitSlugs?: string[];
 };
@@ -30,9 +33,11 @@ export const races: Race[] = [
       "A futuristic warring nation bound by a divine contract. Sin turns them into demons. Virtue turns them into angels.",
     heroList: "Seraphim, Fallen One",
     status: "deep",
+    roster: "written",
     splash:
       "/Covenant/Lucid_Realism_Ultra_high_quality_panoramic_race_splash_artwork_1_19eb26ac-fe58-454a-86eb-7afd90bdfb7c.jpg",
     portrait: "/CovenantDemon.png",
+    portraitCaption: "Demonic portrait study",
     summary: [
       "Units are inspired by biblical entities and Paradise Lost. The philosophies are inspired by C. S. Lewis.",
       "The split keeps them in constant internal conflict. Were they not split, they would be immensely powerful.",
@@ -56,7 +61,8 @@ export const races: Race[] = [
       {
         title: "Wants",
         body: [
-          "They want a lost unity restored — Edenic nostalgia for a time before forms hardened into angel and demon.",
+          "They want a lost unity restored. Before forms hardened into angel and demon, before contracts calcified, the race longs to be whole again. Light and dark reconciled. They do not know how dangerous that reconciliation is.",
+          "The brothers embody this desire physically. That is why they terrify institutions. Who the brothers are is not yet named.",
           "They also want control of judgement itself. They are subject to moral judgement, and they do not control it. Judgement changes their bodies permanently.",
         ],
       },
@@ -146,30 +152,112 @@ export const races: Race[] = [
     slug: "ascendants",
     name: "The Ascendants",
     tagline:
-      "Lunar-themed human-monkey hybrids with crescent magic and a giant ape transformation.",
+      "Lunar-themed human-monkey hybrids. Crescent magic, and a giant ape transformation.",
     heroList: "Ascendant",
-    status: "stub",
+    status: "open",
+    roster: "unwritten",
     splash:
       "/Ascendants/Lucid_Realism_Vast_moonlit_battlefield_viewed_from_an_elevated_3_e80d9e9e-5a38-47e8-9c13-312b425620e6.jpg",
     portrait: "/LotusPriestess.png",
+    portraitCaption:
+      "Portrait study filed with the Ascendants. Not a named roster unit.",
     summary: [
-      "Mythological Chinese influences. Four innate Lunar spells in a match, plus class spells such as Pyromancy.",
-      "They use aether to elevate consciousness — Zen practice — and to make psychic attacks.",
+      "Mythological Chinese influences. Their magic is crescent and lunar. They have a giant ape transformation.",
+      "In a match they have four innate Lunar spells, plus class spells to choose from. Pyromancy is the worked example: about eight spells in that pool.",
+      "They use aether to elevate consciousness, in the manner of Zen practice, and to make psychic attacks. On the hero list this people is the Ascendant race.",
+    ],
+    sections: [
+      {
+        title: "Aether",
+        body: [
+          "Where the Covenant spends aether on moral ends, the Ascendants spend it on mind. Elevation of consciousness, and psychic attack, are the same fuel.",
+          "The four Lunar spells are racial. They sit under the class pool the player equips on QWER. See Heroes for the class list, and Lore for how a match spends aether.",
+        ],
+      },
+      {
+        title: "Roster",
+        body: [
+          "The shared ladder has fourteen slots. None of them have Ascendant names yet. Do not invent a roster from the portrait or the moonlit splash.",
+        ],
+      },
+    ],
+    artSlots: [
+      {
+        label: "Ascendant roster art",
+        note: "Slot for the first unit concepts, once the ladder filling is written.",
+      },
     ],
   },
   {
     slug: "astrals",
     name: "The Astrals",
-    tagline:
-      "Celestial winged people, channeling star magic through music.",
+    tagline: "Star-themed winged people. They channel star magic through music.",
     heroList: "—",
-    status: "stub",
+    status: "deep",
+    roster: "written",
     splash:
       "/Astrals/Lucid_Realism_Epic_RTS_race_splash_background_ornate_rococofut_5_97ff81e9-e4db-40ed-a830-f8f4d4622e2c.jpg",
     portrait: "/AstralMage.png",
+    portraitCaption:
+      "Winged mage study on disk. Not locked to the Aeolian Oracle.",
     summary: [
-      "Egyptian myth kept subtle; the look is not Egyptian. Technologists whose work is indistinguishable from magic.",
-      "An ancient AI, thought long extinct, is the source of their power. They call aether by song and use it to control machines.",
+      "The inspiration is Egyptian mythology, kept subtle. The look is not Egyptian.",
+      "They are technologists, and what they do is indistinguishable from magic. They call aether by song and use it to control machines.",
+      "An ancient AI, thought long extinct, is the source of their power. It uses aether to subtly influence the universe.",
+    ],
+    sections: [
+      {
+        title: "Hero list",
+        body: [
+          "Astrals are one of the six base races. They are not one of the six hero races yet. Seraphim, Fallen One, Ascendant, Luminarch, Cepharion, and Zepharite are the hero list. Astrals are absent from it.",
+        ],
+      },
+      {
+        title: "Aether",
+        body: [
+          "Song is how they call aether down. Machines are what they spend it on. The extinct AI is not a separate faction. It is the source of this people's power, and it spends aether to influence the universe.",
+        ],
+      },
+      {
+        title: "Roster",
+        body: [
+          "Fourteen units fill the shared ladder, from Luminar Blades to Maestro's Apex. The Fugue Codex is the Aeolian Oracle's levitating tome, not its own numbered unit.",
+          "Harmonia Prime, below, is an on-disk conductor study. It is not locked as Maestro's Apex.",
+        ],
+      },
+    ],
+    gallery: [
+      {
+        src: "/Astrals/astrals-splash-palette.jpg",
+        alt: "Astral city of glass domes above a cloud sea, with winged figures in flight",
+        caption: "City of glass domes. Splash study on disk.",
+      },
+      {
+        src: "/Astrals/HarmoniaPrime.jpg",
+        alt: "Harmonia Prime, a winged conductor in gold and black on a floating dais",
+        caption: "Harmonia Prime. Not locked to a roster slot.",
+      },
+      {
+        src: "/Astrals/HarmonicDevourer.jpg",
+        alt: "Harmonic Devourer concept, a crowned resonant construct",
+        caption: "Harmonic Devourer concept",
+      },
+    ],
+    unitSlugs: [
+      "luminar-blades",
+      "harmonic-artisan",
+      "nebula-sprite",
+      "resonant-fusilier",
+      "cadence-stalker",
+      "chordweaver",
+      "bassline-crawler",
+      "crescendo-wing",
+      "aeolian-oracle",
+      "overture-gate",
+      "silent-note",
+      "octave-serpent",
+      "harmonic-devourer",
+      "maestros-apex",
     ],
   },
   {
@@ -177,9 +265,36 @@ export const races: Race[] = [
     name: "The Zephyr",
     tagline: "Weather-themed, bird-like sky people.",
     heroList: "Zepharite",
-    status: "stub",
+    status: "open",
+    roster: "unwritten",
     summary: [
-      "Subtle Aboriginal dot-painting aesthetic. Greek-inspired name. Roster and buildings not filled on the wiki yet.",
+      "The aesthetic is a subtle Aboriginal dot-painting pattern. The name is Greek in inspiration.",
+      "On the hero list this people is the Zepharite race. Zephyr is the people. Zepharite is the spelling on that list.",
+      "No splash, portrait, unit roster, or building filling is on disk yet.",
+    ],
+    sections: [
+      {
+        title: "What is written",
+        body: [
+          "Weather, bird-like bodies, a sky people, a dot-painting pattern kept subtle, and a Greek-inspired name. That is the canon identity. Do not extend it with a roster, a homeland, or a spell list that was never written.",
+        ],
+      },
+      {
+        title: "Roster",
+        body: [
+          "The shared ladder has fourteen slots. None of them have Zephyr names yet.",
+        ],
+      },
+    ],
+    artSlots: [
+      {
+        label: "Zephyr portrait",
+        note: "No portrait study is on disk. Drop one in public/ and set portrait.",
+      },
+      {
+        label: "Zephyr roster art",
+        note: "Slot for the first unit concepts, once the ladder filling is written.",
+      },
     ],
   },
   {
@@ -187,19 +302,114 @@ export const races: Race[] = [
     name: "The Cepharion",
     tagline: "Deep-sea, abyssal, squid-inspired people.",
     heroList: "Cepharion",
-    status: "stub",
+    status: "deep",
+    roster: "written",
     summary: [
-      "They once swam too deep, and ancient dark Greek myth corrupted them. Full roster lives in the AI docs as Cepharim fillings.",
+      "They once swam too deep, and ancient dark Greek myth corrupted them.",
+      "On the hero list this people is the Cepharion race. The unit roster that fills their ladder was filed under the earlier title Cepharim. That title is the filling, not a second people.",
+    ],
+    sections: [
+      {
+        title: "Name",
+        body: [
+          "Say Cepharion for the people and for the hero race. Say Cepharim only when pointing at the unit-roster filling. The fourteen units below — Abyssknight Whelp through Poseidon's Betrayer — are that filling.",
+        ],
+      },
+      {
+        title: "Aether",
+        body: [
+          "They fight over the same leaks as the other five peoples. The corruption is the story of how they became what they are. It is not a separate resource.",
+        ],
+      },
+      {
+        title: "Roster",
+        body: [
+          "The ladder is filled, from the barnacle-bronze whelp to Poseidon's Betrayer. The Skykraken painting on disk reads larger than the hatchling slot it sits beside. The hatchling still needs its own image.",
+        ],
+      },
+    ],
+    gallery: [
+      {
+        src: "/Cepharim/SkyKraken.jpg",
+        alt: "Sky kraken concept over a lightning storm and a drowned coast",
+        caption: "Skykraken concept. The roster slot is the hatchling.",
+      },
+    ],
+    artSlots: [
+      {
+        label: "Cepharion portrait",
+        note: "No portrait study is on disk. The sky kraken is a unit concept, not a race portrait.",
+      },
+    ],
+    unitSlugs: [
+      "abyssknight-whelp",
+      "pearlspinner",
+      "jetfin-scout",
+      "nerite-boltspitter",
+      "charybdis-spawn",
+      "brine-sibyl",
+      "bathysphere-ram",
+      "skykraken-hatchling",
+      "cyclotent",
+      "drowned-choir",
+      "shadowcurrent",
+      "atlas-abyssborn",
+      "aetherosquid",
+      "poseidons-betrayer",
     ],
   },
   {
     slug: "luminarchs",
     name: "The Luminarchs",
-    tagline: "Dark, elegant light stealers — elven in look.",
+    tagline: "Dark, elegant light stealers. Elven in look.",
     heroList: "Luminarch",
-    status: "stub",
+    status: "deep",
+    roster: "written",
     summary: [
-      "They drain light and weaponize it. They believe they are inside a simulation, and they are — aether is the substance of that simulation, and the way through the wall.",
+      "They drain light and weaponize it.",
+      "They want out. They believe they are inside a simulation, and they are. Aether is the substance of that simulation, so it is also the way through the wall. They gather it to escape reality.",
+    ],
+    sections: [
+      {
+        title: "Race and class",
+        body: [
+          "The hero race is Luminarch. The hero class also named Luminarch is a different entry: necrotic, light-vampire flavour, and undead summoning. Do not fold the class into this people.",
+        ],
+      },
+      {
+        title: "Aether",
+        body: [
+          "Light is what they steal on the battlefield. Aether is what they stockpile to leave. An entity cut off from aether becomes mundane, less conscious, and slower. For this people, that cutoff is the wall they are trying to pass.",
+        ],
+      },
+      {
+        title: "Roster",
+        body: [
+          "Fourteen units fill the shared ladder, from the Gloomblade Initiate to the Umbral Hierophant. Builders plant obsidian mirrors that drink the light until a structure forms. No Luminarch stills are on disk yet.",
+        ],
+      },
+    ],
+    artSlots: [
+      {
+        label: "Luminarch portrait",
+        note: "No portrait study is on disk. Drop one in public/ and set portrait.",
+      },
+    ],
+    unitSlugs: [
+      "gloomblade-initiate",
+      "mirrorwright",
+      "starved-harrier",
+      "shardcaster",
+      "chiaroscuro-behemoth",
+      "reliquary-bearer",
+      "obsidian-colossus",
+      "cindermoth",
+      "glass-seer",
+      "eidolon-binder",
+      "shade-stalker",
+      "ereshkigals-warden",
+      "night-eclipse-dragon",
+      "umbral-hierophant",
     ],
   },
 ];

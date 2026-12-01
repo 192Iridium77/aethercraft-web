@@ -5,6 +5,7 @@ const nav = [
   { href: "/wiki", label: "Home" },
   { href: "/wiki/races", label: "Races" },
   { href: "/wiki/units", label: "Units" },
+  { href: "/wiki/heroes", label: "Heroes" },
   { href: "/wiki/buildings", label: "Buildings" },
   { href: "/wiki/lore", label: "Lore" },
   { href: "/wiki/interface", label: "Interface" },

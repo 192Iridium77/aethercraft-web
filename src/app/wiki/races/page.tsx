@@ -1,13 +1,24 @@
 import Image from "next/image";
 import Link from "next/link";
+import { ArtSlot } from "@/components/wiki/ArtSlot";
 import { WikiShell } from "@/components/wiki/WikiShell";
-import { races } from "@/content/wiki/races";
+import { races, type Race } from "@/content/wiki/races";
+
+const statusLabel: Record<Race["status"], string> = {
+  deep: "Deep",
+  stub: "Stub",
+  open: "Roster open",
+};
 
 export const metadata = { title: "Races" };
 
 export default function RacesIndexPage() {
   return (
     <WikiShell title="Races" eyebrow="WIKI">
+      <p className="font-reading mb-10 max-w-2xl text-sm leading-relaxed text-white/65">
+        Six base races. Further race ideas exist in the design notes and are
+        not canon, so they are not listed here.
+      </p>
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
         {races.map((race) => (
           <Link
@@ -32,11 +43,13 @@ export default function RacesIndexPage() {
                   className="object-contain object-bottom"
                   sizes="(min-width: 768px) 40vw, 100vw"
                 />
-              ) : null}
+              ) : (
+                <ArtSlot compact label={`${race.name} splash`} />
+              )}
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
               <div className="absolute bottom-0 left-0 p-4">
                 <p className="text-[10px] tracking-wide text-accent uppercase">
-                  {race.status}
+                  {statusLabel[race.status]}
                 </p>
                 <h2 className="text-xl md:text-2xl">{race.name}</h2>
               </div>

@@ -1,16 +1,52 @@
 import Image from "next/image";
 import { Prose } from "@/components/wiki/Prose";
 import { WikiShell } from "@/components/wiki/WikiShell";
-import { buildingVariantsNote, buildings } from "@/content/wiki/buildings";
+import {
+  buildingVariantsNote,
+  buildings,
+  buildingsIntro,
+  coreProgression,
+} from "@/content/wiki/buildings";
 
 export const metadata = { title: "Buildings" };
 
 export default function BuildingsPage() {
   return (
-    <WikiShell title="Covenant buildings" eyebrow="WIKI">
+    <WikiShell title="Buildings" eyebrow="WIKI">
       <Prose>
-        <p>{buildingVariantsNote}</p>
+        {buildingsIntro.map((p) => (
+          <p key={p}>{p}</p>
+        ))}
       </Prose>
+
+      <section id="ladder" className="mt-14 scroll-mt-8">
+        <h2 className="mb-6 text-2xl md:text-4xl">Shared ladder</h2>
+        <ol className="flex flex-col gap-3">
+          {coreProgression.map((slot) => (
+            <li
+              key={slot.slot}
+              className="border border-white/10 bg-black/20 p-4"
+            >
+              <p className="text-[10px] tracking-wide text-accent uppercase">
+                {slot.order}. {slot.slot}
+              </p>
+              <p className="font-reading mt-2 text-sm leading-relaxed text-white/75">
+                {slot.trains}
+              </p>
+              <p className="font-reading mt-1 text-sm leading-relaxed text-white/50">
+                {slot.upgrades}
+              </p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section id="covenant" className="mt-16 scroll-mt-8">
+        <h2 className="mb-4 text-2xl md:text-4xl">Covenant filling</h2>
+        <Prose>
+          <p>{buildingVariantsNote}</p>
+        </Prose>
+      </section>
 
       <div className="mt-10 flex flex-col gap-16">
         {buildings.map((b) => (
