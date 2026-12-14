@@ -4,7 +4,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 
 const title = "Aether — AetherCraft";
 const description =
-  "Artisans can mine aether. The leak in the ground is the stockpile the war is fought over.";
+  "Artisans can mine aether. The ring in the top right of the new HUD is the stockpile.";
 const path = "/blog/aether";
 const published = "2026-12-15";
 const poster = "/blog/aether.jpg";
@@ -124,6 +124,22 @@ export default function AetherPostPage() {
             prayer and take the answer as God&apos;s. Demons spend it on
             torture, chaos, and deception. Everyone else is here for their own
             use of it. The leaks are what the war is about.
+          </p>
+        </section>
+
+        <section className="mt-16">
+          <h2 className="mb-4 text-xl md:text-2xl">The ring</h2>
+          <p className="font-reading text-base leading-7 text-white/80">
+            The frame around this clip is the new HUD, and the part a worker
+            changes is the ring in the top right. That ring is aether. One
+            resource, one number, the stockpile you can spend. The Artisan at
+            the node is filling it.
+          </p>
+          <p className="mt-4 font-reading text-base leading-7 text-white/80">
+            A building, a trained unit, and a hero&apos;s spell all come out of
+            the same count. Cyan is that count on purpose. The portrait, the
+            command diamonds, and the map stay quiet so the ring is the thing
+            you check.
           </p>
         </section>
       </article>

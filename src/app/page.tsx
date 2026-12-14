@@ -143,8 +143,8 @@ export default function Home() {
                 Aether
               </h3>
               <p className="text-xs text-white/70 md:text-sm">
-                Artisans can mine the leak in the ground. The stockpile is what
-                the war is fought over.
+                Artisans can mine the leak in the ground. The ring in the top
+                right is the stockpile.
               </p>
             </Link>
             <Link

@@ -120,6 +120,25 @@ export default function BlackenedCracksPostPage() {
             road is the way down.
           </p>
         </section>
+
+        <section className="mt-16">
+          <h2 className="mb-4 text-xl md:text-2xl">Q W E R</h2>
+          <p className="font-reading text-base leading-7 text-white/80">
+            The diamonds along the bottom are the ability row. Q, W, E, and R.
+            Militia do not have a Q ability yet. They will not have W, E, or R.
+            This squad attacks and walks. Those letters stay empty on them.
+          </p>
+          <p className="mt-4 font-reading text-base leading-7 text-white/80">
+            The hero is who the row is for. A hero stays with you across a
+            fight, buys gear, and comes back after dying. In a match they
+            equip four active spells, one on each letter, from a racial set
+            and a class pool. A class can hold twelve: three small, three
+            medium, three large, and three ultra. Small is a tool or a poke.
+            Ultra is the spell you build the fight around, or a transformation.
+            You bring four. The Militia never take W, E, or R, and Q on them
+            is still to come.
+          </p>
+        </section>
       </article>
 
       <SiteFooter />
