@@ -119,6 +119,22 @@ export default function DrawingAggroPostPage() {
             stepped onto their ground.
           </p>
         </section>
+
+        <section className="mt-16">
+          <h2 className="mb-4 text-xl md:text-2xl">The lens</h2>
+          <p className="font-reading text-base leading-7 text-white/80">
+            The circle in the bottom right is the new minimap. It is a glass
+            lens, not a square pasted in the corner. The wedge inside it is
+            the camera. Your squad is a cyan mark. A demon is violet, and only
+            while you can see them.
+          </p>
+          <p className="mt-4 font-reading text-base leading-7 text-white/80">
+            On this plain the camera is a long way from the bridge. The lens
+            is how that distance stays readable: the fight is a few marks on
+            the lava, and the rest of the map is still there when you glance
+            down. Click the glass and the camera goes to that ground.
+          </p>
+        </section>
       </article>
 
       <SiteFooter />
