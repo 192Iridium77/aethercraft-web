@@ -5,6 +5,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: `${base}/`, changeFrequency: "monthly", priority: 1 },
     {
+      url: `${base}/blog/aether`,
+      lastModified: "2026-12-15",
+      changeFrequency: "yearly",
+      priority: 0.8,
+    },
+    {
+      url: `${base}/blog/blackened-cracks`,
+      lastModified: "2026-12-15",
+      changeFrequency: "yearly",
+      priority: 0.8,
+    },
+    {
+      url: `${base}/blog/drawing-aggro`,
+      lastModified: "2026-12-15",
+      changeFrequency: "yearly",
+      priority: 0.8,
+    },
+    {
       url: `${base}/blog/mauler`,
       lastModified: "2026-10-25",
       changeFrequency: "yearly",

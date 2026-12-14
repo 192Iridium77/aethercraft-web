@@ -106,6 +106,132 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
             <Link
+              href="/blog/aether"
+              className="group flex flex-col transition-opacity hover:opacity-90"
+            >
+              <div className="relative mb-4 aspect-[16/9] w-full overflow-hidden rounded-sm">
+                <Image
+                  src="/blog/aether.jpg"
+                  alt="An Artisan mining a cyan aether node"
+                  fill
+                  className="object-cover transition-transform duration-300 group-hover:scale-105"
+                  sizes="(min-width: 768px) 33vw, 100vw"
+                />
+                <div className="absolute inset-0 flex items-center justify-center bg-black/30 opacity-0 transition-opacity group-hover:opacity-100">
+                  <div className="flex h-16 w-16 items-center justify-center rounded-full bg-white/20 backdrop-blur-sm md:h-20 md:w-20">
+                    <svg
+                      className="h-8 w-8 text-white md:h-10 md:w-10"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                      aria-hidden
+                    >
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <div className="mb-2 flex items-center gap-2">
+                <span className="text-xs font-semibold text-accent md:text-sm">
+                  BLOG
+                </span>
+                <span className="text-white/40">|</span>
+                <span className="text-xs text-white/60 md:text-sm">
+                  15/12/2026
+                </span>
+              </div>
+              <h3 className="mb-2 text-base font-bold text-white transition-colors group-hover:text-accent md:text-xl">
+                Aether
+              </h3>
+              <p className="text-xs text-white/70 md:text-sm">
+                Artisans can mine the leak in the ground. The stockpile is what
+                the war is fought over.
+              </p>
+            </Link>
+            <Link
+              href="/blog/blackened-cracks"
+              className="group flex flex-col transition-opacity hover:opacity-90"
+            >
+              <div className="relative mb-4 aspect-[16/9] w-full overflow-hidden rounded-sm">
+                <Image
+                  src="/blog/blackened-cracks.jpg"
+                  alt="Militia walking past a fallen stone wing"
+                  fill
+                  className="object-cover transition-transform duration-300 group-hover:scale-105"
+                  sizes="(min-width: 768px) 33vw, 100vw"
+                />
+                <div className="absolute inset-0 flex items-center justify-center bg-black/30 opacity-0 transition-opacity group-hover:opacity-100">
+                  <div className="flex h-16 w-16 items-center justify-center rounded-full bg-white/20 backdrop-blur-sm md:h-20 md:w-20">
+                    <svg
+                      className="h-8 w-8 text-white md:h-10 md:w-10"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                      aria-hidden
+                    >
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <div className="mb-2 flex items-center gap-2">
+                <span className="text-xs font-semibold text-accent md:text-sm">
+                  BLOG
+                </span>
+                <span className="text-white/40">|</span>
+                <span className="text-xs text-white/60 md:text-sm">
+                  15/12/2026
+                </span>
+              </div>
+              <h3 className="mb-2 text-base font-bold text-white transition-colors group-hover:text-accent md:text-xl">
+                The Blackened Cracks
+              </h3>
+              <p className="text-xs text-white/70 md:text-sm">
+                Four Militia walk the shelf road, past the broken statues, and
+                down the path.
+              </p>
+            </Link>
+            <Link
+              href="/blog/drawing-aggro"
+              className="group flex flex-col transition-opacity hover:opacity-90"
+            >
+              <div className="relative mb-4 aspect-[16/9] w-full overflow-hidden rounded-sm">
+                <Image
+                  src="/blog/drawing-aggro.jpg"
+                  alt="Militia drawing aggro on a lava plain"
+                  fill
+                  className="object-cover transition-transform duration-300 group-hover:scale-105"
+                  sizes="(min-width: 768px) 33vw, 100vw"
+                />
+                <div className="absolute inset-0 flex items-center justify-center bg-black/30 opacity-0 transition-opacity group-hover:opacity-100">
+                  <div className="flex h-16 w-16 items-center justify-center rounded-full bg-white/20 backdrop-blur-sm md:h-20 md:w-20">
+                    <svg
+                      className="h-8 w-8 text-white md:h-10 md:w-10"
+                      fill="currentColor"
+                      viewBox="0 0 24 24"
+                      aria-hidden
+                    >
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <div className="mb-2 flex items-center gap-2">
+                <span className="text-xs font-semibold text-accent md:text-sm">
+                  BLOG
+                </span>
+                <span className="text-white/40">|</span>
+                <span className="text-xs text-white/60 md:text-sm">
+                  15/12/2026
+                </span>
+              </div>
+              <h3 className="mb-2 text-base font-bold text-white transition-colors group-hover:text-accent md:text-xl">
+                Drawing aggro
+              </h3>
+              <p className="text-xs text-white/70 md:text-sm">
+                On the lava plain past the bridge, an attack-move is enough to
+                bring the demons in.
+              </p>
+            </Link>
+            <Link
               href="/blog/mauler"
               className="group flex flex-col transition-opacity hover:opacity-90"
             >
