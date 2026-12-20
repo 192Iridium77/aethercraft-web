@@ -4,7 +4,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 
 const title = "Mauler — AetherCraft";
 const description =
-  "Eight Militia attack-move in. Reckoning answers them in one swing — a short AetherCraft combat clip.";
+  "I recorded eight Militia attack-moving onto a Mauler. Reckoning fills as he is hit, and the next swing clears the arc.";
 const path = "/blog/mauler";
 const published = "2026-10-25";
 const ordersPoster = "/blog/mauler-orders.jpg";
@@ -99,8 +99,8 @@ export default function MaulerPostPage() {
         </p>
         <h1 className="mb-6 text-4xl md:text-6xl">Mauler</h1>
         <p className="mb-12 font-reading text-lg leading-relaxed text-white/80 md:text-xl">
-          Eight Militia take a queued path across the sand. Reckoning is what
-          happens when they arrive together.
+          I wanted to show what happens when eight Militia arrive on a Mauler
+          together. The first clip is the order. The second clip is Reckoning.
         </p>
 
         <section className="mb-16">
@@ -121,9 +121,14 @@ export default function MaulerPostPage() {
             </figcaption>
           </figure>
           <p className="mt-6 font-reading text-base leading-7 text-white/80">
-            One selection, a path marked in green, then attack-move. They walk
-            the discs. The first hostile on that path is where the order turns
-            into a fight.
+            I select eight Militia, mark a path in green, then attack-move.
+            They walk the discs. The first hostile on that path is where the
+            order turns into a fight.
+          </p>
+          <p className="mt-4 font-reading text-base leading-7 text-white/80">
+            That is the whole point of attack-move. You are not clicking each
+            enemy. You send the squad along a path, and the first hostile they
+            meet is the fight.
           </p>
         </section>
 
@@ -145,14 +150,18 @@ export default function MaulerPostPage() {
             </figcaption>
           </figure>
           <p className="mt-6 font-reading text-base leading-7 text-white/80">
-            Reckoning fills while the Mauler is hit. At the top of the meter
+            Reckoning fills while the Mauler is hit. When the meter is full,
             his next axe swing becomes a chop in front of him. The Militia
             standing in that arc die, and the meter clears.
           </p>
           <p className="mt-4 font-reading text-base leading-7 text-white/80">
-            That is the Mauler’s job. He is slow, he hits hard, and a melee
-            group that packs onto him is the target. Soldiers who keep their
-            spacing, and anyone behind him, stand outside the chop.
+            I think this is the clearest way to see the ability. A packed
+            melee group is exactly the shape the chop is for.
+          </p>
+          <p className="mt-4 font-reading text-base leading-7 text-white/80">
+            That is the Mauler&apos;s job. He is slow, he hits hard, and a
+            melee group that packs onto him is the target. Soldiers who keep
+            their spacing, and anyone behind him, stand outside the chop.
           </p>
         </section>
       </article>

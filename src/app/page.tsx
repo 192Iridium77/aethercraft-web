@@ -143,8 +143,8 @@ export default function Home() {
                 Building
               </h3>
               <p className="text-xs text-white/70 md:text-sm">
-                An Artisan can raise a Barracks. The tray opens, the grid goes
-                down, and the hall comes up.
+                An Artisan can raise a Barracks. I recorded the tray, the grid,
+                and the hall coming up.
               </p>
             </Link>
             <Link
@@ -185,8 +185,8 @@ export default function Home() {
                 Aether
               </h3>
               <p className="text-xs text-white/70 md:text-sm">
-                Artisans can mine the leak in the ground. The ring in the top
-                right is the stockpile.
+                Artisans can mine aether now. The ring in the top right is the
+                stockpile.
               </p>
             </Link>
             <Link
@@ -227,8 +227,8 @@ export default function Home() {
                 The Blackened Cracks
               </h3>
               <p className="text-xs text-white/70 md:text-sm">
-                Four Militia walk the shelf road, past the broken statues, and
-                down the path.
+                I sent four Militia down the shelf road, past the broken
+                statues, and into the Blackened Cracks.
               </p>
             </Link>
             <Link
@@ -269,8 +269,8 @@ export default function Home() {
                 Drawing aggro
               </h3>
               <p className="text-xs text-white/70 md:text-sm">
-                On the lava plain past the bridge, an attack-move is enough to
-                bring the demons in.
+                I recorded an attack-move onto the lava plain. The demons
+                already there turn and close.
               </p>
             </Link>
             <Link
@@ -311,8 +311,8 @@ export default function Home() {
                 Mauler
               </h3>
               <p className="text-xs text-white/70 md:text-sm">
-                Eight Militia attack-move in. Reckoning answers them in one
-                swing.
+                I recorded eight Militia attack-moving onto a Mauler. Reckoning
+                clears the arc.
               </p>
             </Link>
             <Link

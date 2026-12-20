@@ -4,7 +4,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 
 const title = "The Blackened Cracks — AetherCraft";
 const description =
-  "Four Militia walk the shelf road past the broken statues and down into the Blackened Cracks.";
+  "I sent four Militia down the shelf road, past the broken statues, and into the Blackened Cracks.";
 const path = "/blog/blackened-cracks";
 const published = "2026-12-15";
 const poster = "/blog/blackened-cracks.jpg";
@@ -87,8 +87,9 @@ export default function BlackenedCracksPostPage() {
         </p>
         <h1 className="mb-6 text-4xl md:text-6xl">The Blackened Cracks</h1>
         <p className="mb-12 font-reading text-lg leading-relaxed text-white/80 md:text-xl">
-          Four Militia take the shelf road, past what the angels left standing,
-          and down the path.
+          I sent four Militia down the shelf road so you can see the Blackened
+          Cracks as they actually play. They pass what the angels left
+          standing, and then they take the path down.
         </p>
 
         <section>
@@ -115,9 +116,9 @@ export default function BlackenedCracksPostPage() {
             stays on one side. The path drops away on the other.
           </p>
           <p className="mt-4 font-reading text-base leading-7 text-white/80">
-            This is the Blackened Cracks. The high shelf is old stone and
-            broken light. Below it the ground has already gone dark, and the
-            road is the way down.
+            This is the Blackened Cracks. I wanted the high shelf to read as
+            old stone and broken light. Below it the ground has already gone
+            dark, and the road is the way down.
           </p>
         </section>
 

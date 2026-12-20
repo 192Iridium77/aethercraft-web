@@ -87,8 +87,8 @@ export default function AetherPostPage() {
         </p>
         <h1 className="mb-6 text-4xl md:text-6xl">Aether</h1>
         <p className="mb-12 font-reading text-lg leading-relaxed text-white/80 md:text-xl">
-          You can mine it. An Artisan takes a stand at the glass in the rock,
-          and the stockpile in the corner starts to climb.
+          You can mine aether now. I recorded an Artisan working a glass node
+          beside the camp, and the stockpile in the corner starts to climb.
         </p>
 
         <section>
@@ -110,6 +110,10 @@ export default function AetherPostPage() {
             </figcaption>
           </figure>
           <p className="mt-6 font-reading text-base leading-7 text-white/80">
+            I want to be clear about what aether is, because the clip only
+            shows the mining.
+          </p>
+          <p className="mt-4 font-reading text-base leading-7 text-white/80">
             Aether is already in the air. A mind spends it to collapse a
             possibility into a fact: a spell, a machine, the next moment of a
             life that still has the energy to continue. A map is not evenly
@@ -130,16 +134,16 @@ export default function AetherPostPage() {
         <section className="mt-16">
           <h2 className="mb-4 text-xl md:text-2xl">The ring</h2>
           <p className="font-reading text-base leading-7 text-white/80">
-            The frame around this clip is the new HUD, and the part a worker
+            The frame around this clip is the new HUD. The part a worker
             changes is the ring in the top right. That ring is aether. One
             resource, one number, the stockpile you can spend. The Artisan at
             the node is filling it.
           </p>
           <p className="mt-4 font-reading text-base leading-7 text-white/80">
             A building, a trained unit, and a hero&apos;s spell all come out of
-            the same count. Cyan is that count on purpose. The portrait, the
-            command diamonds, and the map stay quiet so the ring is the thing
-            you check.
+            the same count. I kept cyan for that count on purpose. The
+            portrait, the command diamonds, and the map stay quiet so the ring
+            is the thing you check.
           </p>
         </section>
       </article>

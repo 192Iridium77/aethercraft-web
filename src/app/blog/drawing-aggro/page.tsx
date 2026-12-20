@@ -4,7 +4,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 
 const title = "Drawing aggro — AetherCraft";
 const description =
-  "Militia attack-move onto the lava plain. The demons already there turn and close.";
+  "I recorded Militia attack-moving onto the lava plain. The demons already there turn and close.";
 const path = "/blog/drawing-aggro";
 const published = "2026-12-15";
 const poster = "/blog/drawing-aggro.jpg";
@@ -87,8 +87,8 @@ export default function DrawingAggroPostPage() {
         </p>
         <h1 className="mb-6 text-4xl md:text-6xl">Drawing aggro</h1>
         <p className="mb-12 font-reading text-lg leading-relaxed text-white/80 md:text-xl">
-          Past the bridge the ground belongs to the demons. Walking onto it is
-          the fight.
+          Past the bridge the ground belongs to the demons. I recorded an
+          attack-move onto that plain, because walking onto it is the fight.
         </p>
 
         <section>
@@ -118,15 +118,20 @@ export default function DrawingAggroPostPage() {
             in range turn and close, and the fight starts because the Militia
             stepped onto their ground.
           </p>
+          <p className="mt-4 font-reading text-base leading-7 text-white/80">
+            I think that is the useful part of the clip. You do not have to
+            click each demon. You send the squad onto their ground, and the
+            ones in range come to you.
+          </p>
         </section>
 
         <section className="mt-16">
           <h2 className="mb-4 text-xl md:text-2xl">The lens</h2>
           <p className="font-reading text-base leading-7 text-white/80">
-            The circle in the bottom right is the new minimap. It is a glass
-            lens, not a square pasted in the corner. The wedge inside it is
-            the camera. Your squad is a cyan mark. A demon is violet, and only
-            while you can see them.
+            The circle in the bottom right is the new minimap. I wanted it to
+            read as a glass lens, not a square pasted in the corner. The wedge
+            inside it is the camera. Your squad is a cyan mark. A demon is
+            violet, and only while you can see them.
           </p>
           <p className="mt-4 font-reading text-base leading-7 text-white/80">
             On this plain the camera is a long way from the bridge. The lens

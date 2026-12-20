@@ -4,7 +4,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 
 const title = "Building — AetherCraft";
 const description =
-  "An Artisan can raise a Barracks. The build tray opens, a blue grid marks the paving, and the hall comes up.";
+  "An Artisan can raise a Barracks. I recorded the build tray, the blue grid on the paving, and the hall coming up.";
 const path = "/blog/building";
 const published = "2026-12-20";
 const poster = "/blog/building.jpg";
@@ -87,8 +87,8 @@ export default function BuildingPostPage() {
         </p>
         <h1 className="mb-6 text-4xl md:text-6xl">Building</h1>
         <p className="mb-12 font-reading text-lg leading-relaxed text-white/80 md:text-xl">
-          An Artisan can raise a hall. The tray opens, a blue grid sits on the
-          paving, and a second Barracks comes up beside the camp.
+          An Artisan can raise a hall now. I recorded the tray opening, a blue
+          grid on the paving, and a second Barracks coming up beside the camp.
         </p>
 
         <section>
@@ -109,8 +109,8 @@ export default function BuildingPostPage() {
             </figcaption>
           </figure>
           <p className="mt-6 font-reading text-base leading-7 text-white/80">
-            An Artisan is selected. The last diamond on the command row reads
-            B, BUILD. The tray comes up over the dock. Barracks is two hundred.
+            I select an Artisan. The last diamond on the command row reads B,
+            BUILD. The tray comes up over the dock. Barracks is two hundred.
             Home base is four hundred. The other tiles stay dark.
           </p>
           <p className="mt-4 font-reading text-base leading-7 text-white/80">
@@ -129,8 +129,8 @@ export default function BuildingPostPage() {
             paving, silver, with a statue at the gate.
           </p>
           <p className="mt-4 font-reading text-base leading-7 text-white/80">
-            Mine the leak. Spend the stockpile. Put another Barracks on the
-            ground.
+            That is the loop I wanted this clip to show. Mine the leak, spend
+            the stockpile, and put another Barracks on the ground.
           </p>
         </section>
 
