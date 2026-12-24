@@ -4,7 +4,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 
 const title = "Mauler — AetherCraft";
 const description =
-  "I recorded eight Militia attack-moving onto a Mauler. Reckoning fills as he is hit, and the next swing clears the arc.";
+  "Eight Militia attack-move onto one Mauler and lose. Reckoning fills as he is hit, and the next swing chops the arc in front of him.";
 const path = "/blog/mauler";
 const published = "2026-10-25";
 const ordersPoster = "/blog/mauler-orders.jpg";
@@ -99,12 +99,13 @@ export default function MaulerPostPage() {
         </p>
         <h1 className="mb-6 text-4xl md:text-6xl">Mauler</h1>
         <p className="mb-12 font-reading text-lg leading-relaxed text-white/80 md:text-xl">
-          I wanted to show what happens when eight Militia arrive on a Mauler
-          together. The first clip is the order. The second clip is Reckoning.
+          Eight soldiers against one looks like a fight the eight should win.
+          I recorded it because they lose, and because the reason they lose is
+          the whole design of the Mauler.
         </p>
 
-        <section className="mb-16">
-          <h2 className="mb-4 text-xl md:text-2xl">Attack-move</h2>
+        <section>
+          <h2 className="mb-4 text-xl md:text-2xl">Attack-move hands over the target</h2>
           <figure>
             <video
               className="aspect-video w-full bg-black"
@@ -122,18 +123,22 @@ export default function MaulerPostPage() {
           </figure>
           <p className="mt-6 font-reading text-base leading-7 text-white/80">
             I select eight Militia, mark a path in green, then attack-move.
-            They walk the discs. The first hostile on that path is where the
-            order turns into a fight.
+            They walk the discs in order. The first hostile they meet on that
+            path is where the order turns into a fight.
           </p>
           <p className="mt-4 font-reading text-base leading-7 text-white/80">
-            That is the whole point of attack-move. You are not clicking each
-            enemy. You send the squad along a path, and the first hostile they
-            meet is the fight.
+            Attack-move gives the squad the choice of target. I do not have to
+            click each enemy. The choice of fight stays with me: the path, the
+            moment, and the shape the squad is in when it arrives.
+          </p>
+          <p className="mt-4 font-reading text-base leading-7 text-white/80">
+            Here I send them in as a pack. That is the mistake the second clip
+            is about.
           </p>
         </section>
 
-        <section>
-          <h2 className="mb-4 text-xl md:text-2xl">Reckoning</h2>
+        <section className="mt-16">
+          <h2 className="mb-4 text-xl md:text-2xl">The attackers fill Reckoning</h2>
           <figure>
             <video
               className="aspect-video w-full bg-black"
@@ -150,18 +155,55 @@ export default function MaulerPostPage() {
             </figcaption>
           </figure>
           <p className="mt-6 font-reading text-base leading-7 text-white/80">
-            Reckoning fills while the Mauler is hit. When the meter is full,
-            his next axe swing becomes a chop in front of him. The Militia
-            standing in that arc die, and the meter clears.
+            The Militia reach the Mauler and crowd him. Reckoning fills while
+            he is hit. When the meter is full, his next axe swing becomes a
+            chop across the arc in front of him. The Militia standing in that
+            arc die, and the meter clears.
           </p>
           <p className="mt-4 font-reading text-base leading-7 text-white/80">
-            I think this is the clearest way to see the ability. A packed
-            melee group is exactly the shape the chop is for.
+            There is no button for this. The player who owns the Mauler never
+            casts Reckoning. The soldiers hitting him charge it, and the swing
+            he was already going to make delivers it.
+          </p>
+        </section>
+
+        <section className="mt-16">
+          <h2 className="mb-4 text-xl md:text-2xl">The fight he wants</h2>
+          <p className="font-reading text-base leading-7 text-white/80">
+            The Mauler is slow and he hits hard. His job is to stand at the
+            front and break infantry that commits to him in melee. A packed
+            group is exactly the shape the chop is for.
           </p>
           <p className="mt-4 font-reading text-base leading-7 text-white/80">
-            That is the Mauler&apos;s job. He is slow, he hits hard, and a
-            melee group that packs onto him is the target. Soldiers who keep
-            their spacing, and anyone behind him, stand outside the chop.
+            I wanted the danger to come from the attacker&apos;s own decision.
+            One soldier in front of him is a poor use of a full meter. Eight
+            soldiers in front of him is the best swing he will get.
+          </p>
+        </section>
+
+        <section className="mt-16">
+          <h2 className="mb-4 text-xl md:text-2xl">The chop has an edge</h2>
+          <p className="font-reading text-base leading-7 text-white/80">
+            The chop is an arc, and an arc has an outside. Soldiers who keep
+            their spacing stand outside it. So does anyone behind him.
+          </p>
+          <p className="mt-4 font-reading text-base leading-7 text-white/80">
+            He is also slow. A squad that sees the meter filling can step
+            away, and he will struggle to follow.
+          </p>
+        </section>
+
+        <section className="mt-16">
+          <h2 className="mb-4 text-xl md:text-2xl">The approach is yours</h2>
+          <p className="font-reading text-base leading-7 text-white/80">
+            It would be easy to watch the second clip and conclude that the
+            Mauler beats Militia. I think that is the wrong lesson. He beats
+            eight Militia who arrive together, stand in front of him, and stay
+            there.
+          </p>
+          <p className="mt-4 font-reading text-base leading-7 text-white/80">
+            The order did what it was told. Whoever gives it still decides how
+            the squad arrives.
           </p>
         </section>
       </article>

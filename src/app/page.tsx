@@ -143,8 +143,8 @@ export default function Home() {
                 Building
               </h3>
               <p className="text-xs text-white/70 md:text-sm">
-                An Artisan can raise a Barracks. I recorded the tray, the grid,
-                and the hall coming up.
+                An Artisan can raise a Barracks now. The labour is theirs. What
+                goes on the ground, and where, is yours.
               </p>
             </Link>
             <Link
@@ -185,8 +185,8 @@ export default function Home() {
                 Aether
               </h3>
               <p className="text-xs text-white/70 md:text-sm">
-                Artisans can mine aether now. The ring in the top right is the
-                stockpile.
+                Artisans can mine aether now. One stockpile pays for buildings,
+                units, and hero spells, and you decide which.
               </p>
             </Link>
             <Link
@@ -227,8 +227,8 @@ export default function Home() {
                 The Blackened Cracks
               </h3>
               <p className="text-xs text-white/70 md:text-sm">
-                I sent four Militia down the shelf road, past the broken
-                statues, and into the Blackened Cracks.
+                I sent four Militia down the shelf road, past a fallen wing.
+                The ability row beneath them is waiting for a hero.
               </p>
             </Link>
             <Link
@@ -269,8 +269,8 @@ export default function Home() {
                 Drawing aggro
               </h3>
               <p className="text-xs text-white/70 md:text-sm">
-                I recorded an attack-move onto the lava plain. The demons
-                already there turn and close.
+                The demons on the lava plain turn and close. I think the fight
+                started when I gave the order to leave the bridge.
               </p>
             </Link>
             <Link
@@ -311,8 +311,8 @@ export default function Home() {
                 Mauler
               </h3>
               <p className="text-xs text-white/70 md:text-sm">
-                I recorded eight Militia attack-moving onto a Mauler. Reckoning
-                clears the arc.
+                Eight Militia attack-move onto one Mauler and lose. Their own
+                hits fill Reckoning, and his next swing chops the arc.
               </p>
             </Link>
             <Link
