@@ -1,3 +1,5 @@
+import { GlassPanel } from "@/components/ui/GlassPanel";
+
 export function ArtSlot({
   label,
   note,
@@ -13,9 +15,9 @@ export function ArtSlot({
     return (
       <div
         title={label}
-        className="absolute inset-0 flex items-center justify-center border border-dashed border-white/20 bg-[#0a1012] px-2"
+        className="absolute inset-0 flex items-center justify-center border border-dashed border-[rgba(208,212,222,0.28)] bg-plate px-2"
       >
-        <p className="text-center text-[10px] tracking-[0.16em] text-accent uppercase">
+        <p className="text-center font-reading text-[10px] tracking-[0.16em] text-aether uppercase">
           Art slot
         </p>
       </div>
@@ -26,16 +28,17 @@ export function ArtSlot({
 
   return (
     <figure className="flex flex-col gap-2">
-      <div
-        className={`relative flex ${aspect} w-full items-center justify-center overflow-hidden border border-dashed border-white/20 bg-[#0a1012] px-4`}
+      <GlassPanel
+        dashed
+        className={`relative flex ${aspect} w-full items-center justify-center overflow-hidden bg-plate px-4`}
       >
         <div className="text-center">
-          <p className="text-[10px] tracking-[0.18em] text-accent uppercase">
+          <p className="font-reading text-[10px] tracking-[0.18em] text-aether uppercase">
             Art slot
           </p>
           <p className="mt-2 font-reading text-sm text-white/55">{label}</p>
         </div>
-      </div>
+      </GlassPanel>
       {note ? (
         <figcaption className="font-reading text-xs leading-relaxed text-white/45">
           {note}

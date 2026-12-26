@@ -1,6 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { GlassPanel } from "@/components/ui/GlassPanel";
+import { WikiBadge } from "@/components/ui/WikiBadge";
 import { ArtGallery } from "@/components/wiki/ArtGallery";
 import { ArtSlot } from "@/components/wiki/ArtSlot";
 import { Prose } from "@/components/wiki/Prose";
@@ -41,14 +43,13 @@ export default async function RacePage({ params }: Props) {
       <p className="mb-8 max-w-2xl text-sm text-white/70 md:text-base">
         {race.tagline}
       </p>
-      <p className="mb-8 text-xs tracking-wide text-white/40">
-        HERO LIST · {race.heroList}
-        <span className="px-2">·</span>
-        {statusLabel[race.status].toUpperCase()}
+      <p className="mb-8 flex flex-wrap items-center gap-2 text-xs tracking-wide text-white/40">
+        <span>HERO LIST · {race.heroList}</span>
+        <WikiBadge tone="chrome">{statusLabel[race.status]}</WikiBadge>
       </p>
 
       {race.splash ? (
-        <div className="relative mb-12 aspect-[21/9] w-full overflow-hidden bg-black/40">
+        <GlassPanel className="relative mb-12 aspect-[21/9] w-full overflow-hidden bg-plate">
           <Image
             src={race.splash}
             alt=""
@@ -57,8 +58,8 @@ export default async function RacePage({ params }: Props) {
             sizes="100vw"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#151e21] via-transparent to-transparent" />
-        </div>
+          <div className="absolute inset-0 bg-gradient-to-t from-[#12141c] via-transparent to-transparent" />
+        </GlassPanel>
       ) : (
         <div className="mb-12">
           <ArtSlot
@@ -80,15 +81,12 @@ export default async function RacePage({ params }: Props) {
           <h2 className="mb-6 text-2xl md:text-4xl">Subraces</h2>
           <div className="grid grid-cols-1 gap-4">
             {race.subraces.map((s) => (
-              <div
-                key={s.name}
-                className="border border-white/10 bg-black/20 p-5"
-              >
+              <GlassPanel key={s.name} className="p-5">
                 <h3 className="mb-2 text-lg">{s.name}</h3>
                 <p className="font-reading text-sm leading-relaxed text-white/70">
                   {s.body}
                 </p>
-              </div>
+              </GlassPanel>
             ))}
           </div>
         </section>
@@ -126,7 +124,7 @@ export default async function RacePage({ params }: Props) {
           <h2 className="mb-6 text-2xl md:text-4xl">Art</h2>
           {race.portrait ? (
             <figure className="mb-6 max-w-xs">
-              <div className="relative aspect-[3/4] w-full overflow-hidden bg-black/40">
+              <GlassPanel className="relative aspect-[3/4] w-full overflow-hidden bg-plate">
                 <Image
                   src={race.portrait}
                   alt={race.portraitCaption ?? `${race.name} portrait study`}
@@ -134,7 +132,7 @@ export default async function RacePage({ params }: Props) {
                   className="object-contain"
                   sizes="320px"
                 />
-              </div>
+              </GlassPanel>
               <figcaption className="font-reading mt-2 text-xs text-white/50">
                 {race.portraitCaption ?? "Portrait study"}
               </figcaption>
@@ -156,23 +154,23 @@ export default async function RacePage({ params }: Props) {
       <section className="mt-14">
         <h2 className="mb-6 text-2xl md:text-4xl">Units</h2>
         {race.roster === "unwritten" ? (
-          <div className="border border-dashed border-white/20 bg-[#0a1012] p-5">
-            <p className="text-[10px] tracking-[0.18em] text-accent uppercase">
-              Roster still to be written
+          <GlassPanel dashed className="p-5">
+            <p className="mb-2">
+              <WikiBadge>Roster still to be written</WikiBadge>
             </p>
             <p className="font-reading mt-3 text-sm leading-relaxed text-white/70">
               The shared fourteen-slot ladder has no {race.name} names yet.
               Unit pages for this people are not listed, so nothing here can be
               mistaken for canon.
             </p>
-          </div>
+          </GlassPanel>
         ) : (
           <ul className="flex flex-col gap-2">
             {units.map((u) => (
               <li key={u.slug}>
                 <Link
                   href={`/wiki/units/${u.slug}`}
-                  className="text-accent transition-colors hover:text-white"
+                  className="text-aether transition-colors hover:text-white"
                 >
                   {u.ladder ? `${u.ladder}. ` : ""}
                   {u.name}

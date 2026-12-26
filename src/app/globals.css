@@ -10,6 +10,11 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-accent: var(--accent);
+  --color-void: #12141c;
+  --color-plate: #0c0e18;
+  --color-chrome: #d0d4de;
+  --color-aether: #1eb6d4;
+  --color-violet: #7a6ab0;
   --font-sans: var(--font-cinzel);
   --font-serif: var(--font-cinzel);
   --font-reading: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
@@ -163,6 +168,153 @@ body {
   animation: hud-density-sparkle 1.9s ease-in-out infinite;
   transform-origin: center;
   transform-box: fill-box;
+}
+
+/* Locked AetherCraft chrome — wiki and shared UI primitives. */
+.wiki-chrome {
+  --void: #12141c;
+  --plate: #0c0e18;
+  --chrome: #d0d4de;
+  --aether: #1eb6d4;
+  --violet: #7a6ab0;
+  --copy: #e8ecf4;
+  --muted: rgba(186, 190, 214, 0.72);
+  --background: var(--void);
+  --foreground: var(--copy);
+  --accent: var(--aether);
+  color: var(--copy);
+  font-family: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
+  background:
+    radial-gradient(ellipse at 12% -8%, rgba(30, 182, 212, 0.1), transparent 42%),
+    radial-gradient(ellipse at 96% 8%, rgba(122, 106, 176, 0.1), transparent 36%),
+    var(--void);
+}
+
+.wiki-chrome h1,
+.wiki-chrome h2,
+.wiki-chrome h3,
+.wiki-chrome h4 {
+  font-family: var(--font-cinzel), ui-serif, Georgia, serif;
+  letter-spacing: 0.02em;
+}
+
+.glass-panel {
+  position: relative;
+  background: rgba(12, 14, 24, 0.78);
+  border: 1px solid rgba(208, 212, 222, 0.38);
+  box-shadow:
+    inset 0 0 0 1px rgba(30, 182, 212, 0.05),
+    0 12px 32px rgba(8, 10, 18, 0.35);
+  backdrop-filter: blur(16px);
+}
+
+.glass-panel-dashed {
+  border-style: dashed;
+  border-color: rgba(208, 212, 222, 0.28);
+}
+
+.glass-panel-lit {
+  border-color: rgba(30, 182, 212, 0.55);
+  box-shadow:
+    inset 0 0 0 1px rgba(30, 182, 212, 0.12),
+    0 0 22px rgba(30, 182, 212, 0.16);
+}
+
+.glass-diamond {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  transform: rotate(45deg);
+  background: linear-gradient(135deg, #d4f4fa 0%, #1eb6d4 48%, #7a6ab0 100%);
+  box-shadow: 0 0 8px rgba(30, 182, 212, 0.55);
+  pointer-events: none;
+}
+
+.glass-diamond-tl { top: 6px; left: 6px; }
+.glass-diamond-tr { top: 6px; right: 6px; }
+.glass-diamond-bl { bottom: 6px; left: 6px; }
+.glass-diamond-br { bottom: 6px; right: 6px; }
+
+.aether-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  border-radius: 999px;
+  border: 1px solid rgba(30, 182, 212, 0.85);
+  background: linear-gradient(
+    180deg,
+    rgba(30, 182, 212, 0.42) 0%,
+    rgba(18, 70, 88, 0.55) 100%
+  );
+  color: #e8f8fc;
+  font-family: var(--font-cinzel), ui-serif, Georgia, serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 0 18px rgba(30, 182, 212, 0.32);
+  transition: box-shadow 160ms ease, border-color 160ms ease, background 160ms ease;
+}
+
+.aether-pill:hover {
+  border-color: #d4f4fa;
+  box-shadow: 0 0 24px rgba(30, 182, 212, 0.48);
+}
+
+.aether-pill:focus-visible,
+.chrome-pill:focus-visible,
+.wiki-chrome a:focus-visible,
+.wiki-chrome button:focus-visible {
+  outline: 1px solid #1eb6d4;
+  outline-offset: 3px;
+}
+
+.chrome-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  border-radius: 999px;
+  border: 1px solid rgba(208, 212, 222, 0.55);
+  background: rgba(12, 14, 24, 0.55);
+  color: #d0d4de;
+  font-family: var(--font-cinzel), ui-serif, Georgia, serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: border-color 160ms ease, color 160ms ease;
+}
+
+.chrome-pill:hover {
+  border-color: #d0d4de;
+  color: #ffffff;
+}
+
+.wiki-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  border: 1px solid rgba(208, 212, 222, 0.35);
+  padding: 0.15rem 0.55rem;
+  font-family: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.wiki-badge-aether {
+  border-color: rgba(30, 182, 212, 0.55);
+  color: #1eb6d4;
+  background: rgba(30, 182, 212, 0.1);
+}
+
+.wiki-badge-violet {
+  border-color: rgba(122, 106, 176, 0.6);
+  color: #c4b8ea;
+  background: rgba(122, 106, 176, 0.14);
+}
+
+.wiki-badge-chrome {
+  color: #d0d4de;
+  background: rgba(208, 212, 222, 0.08);
 }
 
 @media (prefers-reduced-motion: reduce) {

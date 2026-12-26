@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { GlassPanel } from "@/components/ui/GlassPanel";
 import { AetherGauge } from "@/components/wiki/AetherGauge";
 import { CommandSeals } from "@/components/wiki/CommandSeals";
 import { FieldUnits } from "@/components/wiki/FieldUnits";
@@ -91,7 +92,7 @@ export function HudPrototype({
   playfieldSrc = playfieldOptions.find((o) => o.id === defaultPlayfieldId)!.src,
 }: HudPrototypeProps) {
   return (
-    <div className="overflow-hidden border border-accent/30 bg-black">
+    <GlassPanel lit className="overflow-hidden bg-black">
       <div
         className="relative aspect-video w-full overflow-hidden font-reading"
         style={{ background: p.void, color: p.copy }}
@@ -134,19 +135,19 @@ export function HudPrototype({
         </div>
       </div>
 
-      <div className="border-t border-white/10 px-4 py-3">
+      <div className="border-t border-[rgba(208,212,222,0.22)] px-4 py-3">
         <p className="font-reading text-sm text-white/65">
           Selection chips with unit avatars · field units show HP bars and
           selection circles · commands center · lens minimap right.
         </p>
       </div>
-    </div>
+    </GlassPanel>
   );
 }
 
 export function HudLayoutRef() {
   return (
-    <div className="overflow-hidden border border-white/10 bg-black/40">
+    <GlassPanel className="overflow-hidden">
       <div className="relative aspect-video w-full bg-black">
         <Image
           src="/wiki/hud/layout-ref.png"
@@ -157,10 +158,10 @@ export function HudLayoutRef() {
           unoptimized
         />
       </div>
-      <p className="font-reading border-t border-white/10 px-4 py-3 text-sm text-white/55">
+      <p className="font-reading border-t border-[rgba(208,212,222,0.22)] px-4 py-3 text-sm text-white/55">
         Layout reference for silhouette only.
       </p>
-    </div>
+    </GlassPanel>
   );
 }
 
@@ -236,11 +237,8 @@ export function HudRefGallery() {
   return (
     <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {hudRefParts.map((part) => (
-        <li
-          key={part.id}
-          className="flex flex-col border border-white/10 bg-black/30"
-        >
-          <div className="relative flex aspect-[4/3] items-center justify-center bg-[#0a0e14] p-3">
+        <GlassPanel as="li" key={part.id} className="flex flex-col overflow-hidden">
+          <div className="relative flex aspect-[4/3] items-center justify-center bg-plate p-3">
             <Image
               src={part.src}
               alt={part.label}
@@ -250,11 +248,11 @@ export function HudRefGallery() {
               unoptimized
             />
           </div>
-          <div className="border-t border-white/10 p-3">
+          <div className="border-t border-[rgba(208,212,222,0.22)] p-3">
             <h3 className="text-sm md:text-base">{part.label}</h3>
             <p className="font-reading mt-1 text-xs text-white/55">{part.note}</p>
           </div>
-        </li>
+        </GlassPanel>
       ))}
     </ul>
   );

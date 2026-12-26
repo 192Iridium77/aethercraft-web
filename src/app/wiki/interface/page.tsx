@@ -9,6 +9,7 @@ import { Prose } from "@/components/wiki/Prose";
 import { WikiShell } from "@/components/wiki/WikiShell";
 import {
   buildInterfaceConcepts,
+  menuInterfaceConcepts,
   titleInterfaceConcepts,
 } from "@/content/wiki/hud";
 
@@ -22,9 +23,28 @@ export default function InterfacePage() {
           Opening title through the match screen. Split crystal materials —
           cyan aether, violet special only, silver chrome, void plate.
         </p>
+        <p>
+          Character Creation and Campaigns List share that chrome: translucent
+          dark slate glass, silver hairline borders, cyan and violet crystal
+          diamonds, serif titles, and glowing cyan pill buttons.
+        </p>
       </Prose>
 
       <section className="mt-10">
+        <h2 className="mb-2 text-2xl md:text-3xl">Menu screens</h2>
+        <p className="font-reading mb-6 max-w-2xl text-sm text-white/60">
+          Locked: Character Creation Option A, with a centered 3D hero dais and
+          split slate-glass panels. Locked: Campaigns List, with four campaign
+          cards and a right-hand detail panel.
+        </p>
+        <div className="flex flex-col gap-6">
+          {menuInterfaceConcepts.map((concept) => (
+            <HudConceptCard key={concept.id} concept={concept} />
+          ))}
+        </div>
+      </section>
+
+      <section className="mt-16">
         <h2 className="mb-2 text-2xl md:text-3xl">Title screen</h2>
         <p className="font-reading mb-6 max-w-2xl text-sm text-white/60">
           Build index 0. Locked: sigil-rail C1 scenic plate with the website

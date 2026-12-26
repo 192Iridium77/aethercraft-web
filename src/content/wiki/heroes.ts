@@ -35,6 +35,12 @@ export const heroIntro = [
   "In a match the hero buys gear and equips four active spells on QWER, drawn from racial and class pools. That match layer is on the lore page.",
 ];
 
+export const heroCustomizationNote = [
+  "Character Creation is locked as Option A. The screen is titled Hero Customization. A 3D hero stands on a centered dais between two slate-glass panels.",
+  "The left panel holds Hero Name, Race, Gender, Class, and Level. The right panel holds Strength, Dexterity, Constitution, Intelligence, Charisma, and Total Stat Points. Save Hero and Back are cyan pill buttons under the dais.",
+  "Chrome is silver hairline, cyan aether glow, and violet crystal diamonds on void plate. The locked plate lives on the Interface page.",
+];
+
 export const heroStats = [
   "Strength",
   "Dexterity",

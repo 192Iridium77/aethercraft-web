@@ -1,11 +1,14 @@
 import Image from "next/image";
+import { GlassPanel } from "@/components/ui/GlassPanel";
+import { WikiBadge } from "@/components/ui/WikiBadge";
 import type { DemoEntry } from "@/content/wiki/demos";
 
 export function DemoPanel({ entry }: { entry: DemoEntry }) {
   const clips = entry.clips ?? [];
   return (
-    <article
-      className={`flex flex-col border border-white/10 bg-black/20 ${
+    <GlassPanel
+      as="article"
+      className={`flex flex-col overflow-hidden ${
         clips.length > 1 ? "md:col-span-2" : ""
       }`}
     >
@@ -32,7 +35,7 @@ export function DemoPanel({ entry }: { entry: DemoEntry }) {
           ))}
         </div>
       ) : (
-        <div className="relative aspect-video w-full bg-[#0a1012]">
+        <div className="relative aspect-video w-full bg-plate">
           {entry.mediaSrc ? (
             <Image
               src={entry.mediaSrc}
@@ -42,8 +45,8 @@ export function DemoPanel({ entry }: { entry: DemoEntry }) {
               sizes="(min-width: 768px) 40vw, 100vw"
             />
           ) : (
-            <div className="absolute inset-0 flex items-center justify-center border border-dashed border-white/15">
-              <p className="text-[10px] tracking-[0.18em] text-white/35 uppercase">
+            <div className="absolute inset-0 flex items-center justify-center border border-dashed border-[rgba(208,212,222,0.22)]">
+              <p className="font-reading text-[10px] tracking-[0.18em] text-white/35 uppercase">
                 {entry.status} slot
               </p>
             </div>
@@ -53,14 +56,12 @@ export function DemoPanel({ entry }: { entry: DemoEntry }) {
       <div className="flex flex-col gap-2 p-4">
         <div className="flex items-center gap-2">
           <h3 className="text-base md:text-lg">{entry.title}</h3>
-          <span className="text-[10px] tracking-wide text-white/40 uppercase">
-            {entry.status}
-          </span>
+          <WikiBadge tone="chrome">{entry.status}</WikiBadge>
         </div>
         <p className="font-reading text-sm leading-relaxed text-white/70">
           {entry.body}
         </p>
       </div>
-    </article>
+    </GlassPanel>
   );
 }

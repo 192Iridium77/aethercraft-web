@@ -1,7 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
+import { GlassPanel } from "@/components/ui/GlassPanel";
+import { WikiButton } from "@/components/ui/WikiButton";
+import { HudConceptCard } from "@/components/wiki/HudMockup";
 import { Prose } from "@/components/wiki/Prose";
 import { WikiShell } from "@/components/wiki/WikiShell";
+import { campaignsListLocked } from "@/content/wiki/hud";
 import { campaignMaps } from "@/content/wiki/maps";
 
 export const metadata = { title: "Maps" };
@@ -16,11 +20,32 @@ export default function MapsPage() {
         </p>
       </Prose>
 
-      <div className="mt-10 flex flex-col gap-14">
+      <section className="mt-10">
+        <h2 className="mb-2 text-2xl md:text-3xl">Campaigns List</h2>
+        <Prose>
+          <p>
+            The Campaigns List screen is locked. Four campaign cards sit in a
+            row. The selected card lights in cyan. A right-hand detail panel
+            shows that campaign&apos;s hero, race, class, and level. Create
+            Hero and Back are cyan pill buttons. The chrome matches Character
+            Creation: slate glass, silver hairlines, and crystal diamonds.
+          </p>
+        </Prose>
+        <div className="mt-6">
+          <HudConceptCard concept={campaignsListLocked} />
+        </div>
+        <p className="mt-4">
+          <WikiButton href="/wiki/interface" variant="ghost">
+            Interface notes
+          </WikiButton>
+        </p>
+      </section>
+
+      <div className="mt-14 flex flex-col gap-14">
         {campaignMaps.map((map) => {
           const figure = (
             <figure>
-              <div className="relative aspect-square w-full overflow-hidden border border-white/10 bg-[#cbb892]">
+              <GlassPanel className="relative aspect-square w-full overflow-hidden bg-[#cbb892]">
                 <Image
                   src={map.src}
                   alt={`${map.title} campaign map`}
@@ -28,14 +53,14 @@ export default function MapsPage() {
                   className="object-contain"
                   sizes="(min-width: 768px) 56rem, 100vw"
                 />
-              </div>
+              </GlassPanel>
               <figcaption className="mt-3">
                 <h2 className="text-xl md:text-2xl">{map.title}</h2>
                 <p className="font-reading mt-1 text-sm text-white/60">
                   {map.caption}
                 </p>
                 {map.href ? (
-                  <p className="mt-2 text-sm text-accent">Open the lands</p>
+                  <p className="mt-2 text-sm text-aether">Open the lands</p>
                 ) : null}
               </figcaption>
             </figure>

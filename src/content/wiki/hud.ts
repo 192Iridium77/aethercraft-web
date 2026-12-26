@@ -377,3 +377,24 @@ export const hudBrief = {
     "Desaturated chrome structure, cyan energy, violet secondary, health/danger outside brand hues.",
   logoSrc: "/AetherCraft/BigLogo.png",
 };
+
+/** Locked Character Creation — Option A, centered 3D hero dais. */
+export const characterCreationLocked: HudConcept = {
+  id: "charcreate-option-a",
+  title: "Locked · Character Creation Option A",
+  src: "/wiki/interface/charcreate-option-a.jpg",
+  body: "Hero Customization. A 3D hero stands on a centered dais. Split slate-glass panels sit left and right: identity on the left (name, race, gender, class, level) and the five stats on the right, with Total Stat Points. Cyan pill buttons Save Hero and Back sit under the dais. Silver chrome hairlines, cyan and violet crystal diamonds, void plate. No gold.",
+};
+
+/** Locked Campaigns List — four cards plus a right-hand detail panel. */
+export const campaignsListLocked: HudConcept = {
+  id: "campaigns-list-four-card",
+  title: "Locked · Campaigns List",
+  src: "/wiki/interface/campaigns-list.jpg",
+  body: "Four campaign cards in a row, selected card lit in cyan. A right-hand detail panel shows the chosen campaign’s hero, race, class, and level. Create Hero and Back are cyan pill buttons. Same slate glass, silver chrome, and crystal-diamond language as Character Creation.",
+};
+
+export const menuInterfaceConcepts: HudConcept[] = [
+  characterCreationLocked,
+  campaignsListLocked,
+];

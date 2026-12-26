@@ -1,17 +1,8 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-
-const nav = [
-  { href: "/wiki", label: "Home" },
-  { href: "/wiki/races", label: "Races" },
-  { href: "/wiki/units", label: "Units" },
-  { href: "/wiki/heroes", label: "Heroes" },
-  { href: "/wiki/buildings", label: "Buildings" },
-  { href: "/wiki/lore", label: "Lore" },
-  { href: "/wiki/interface", label: "Interface" },
-  { href: "/wiki/maps", label: "Maps" },
-  { href: "/wiki/demos", label: "Demos" },
-];
+import { DiamondMark } from "@/components/ui/DiamondMark";
+import { WikiButton } from "@/components/ui/WikiButton";
+import { WikiNav } from "@/components/wiki/WikiNav";
 
 export function WikiShell({
   children,
@@ -23,44 +14,33 @@ export function WikiShell({
   eyebrow?: string;
 }) {
   return (
-    <div className="flex min-h-dvh flex-col bg-[#151e21] md:flex-row">
-      <aside className="border-b border-white/10 md:w-56 md:shrink-0 md:border-b-0 md:border-r">
+    <div className="wiki-chrome flex min-h-dvh flex-col md:flex-row">
+      <aside className="border-b border-[rgba(208,212,222,0.28)] bg-[rgba(12,14,24,0.72)] backdrop-blur-md md:w-60 md:shrink-0 md:border-r md:border-b-0">
         <div className="sticky top-0 flex flex-col gap-6 px-4 py-5 md:px-5 md:py-8">
           <div>
             <Link
               href="/wiki"
-              className="text-sm tracking-wide text-accent transition-colors hover:text-white"
+              className="inline-flex items-center gap-2 text-sm tracking-[0.14em] text-aether transition-colors hover:text-white"
             >
+              <DiamondMark />
               AETHERCRAFT WIKI
             </Link>
-            <p className="mt-1 text-[10px] tracking-wide text-white/40">
+            <p className="mt-1 pl-4 font-reading text-[10px] tracking-[0.16em] text-white/40">
               INTERNAL
             </p>
           </div>
-          <nav className="flex flex-wrap gap-3 md:flex-col md:gap-2">
-            {nav.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                className="text-sm text-white/70 transition-colors hover:text-white"
-              >
-                {item.label}
-              </Link>
-            ))}
-          </nav>
-          <Link
-            href="/"
-            className="text-xs text-white/40 transition-colors hover:text-white/70"
-          >
-            ← Marketing site
-          </Link>
+          <WikiNav />
+          <WikiButton href="/" variant="ghost" className="self-start px-4 py-1.5">
+            Marketing site
+          </WikiButton>
         </div>
       </aside>
       <main className="min-w-0 flex-1 px-5 py-8 md:px-10 md:py-12">
         {(eyebrow || title) && (
-          <header className="mb-10 max-w-4xl">
+          <header className="mb-10 max-w-5xl">
             {eyebrow && (
-              <p className="mb-3 text-xs tracking-wide text-accent md:text-sm">
+              <p className="mb-3 inline-flex items-center gap-2 text-xs tracking-[0.16em] text-aether md:text-sm">
+                <DiamondMark />
                 {eyebrow}
               </p>
             )}
@@ -69,7 +49,7 @@ export function WikiShell({
             )}
           </header>
         )}
-        <div className="max-w-4xl">{children}</div>
+        <div className="max-w-5xl">{children}</div>
       </main>
     </div>
   );
