@@ -10,6 +10,13 @@ export type ZephariteHomelandPlate = {
   body: string;
 };
 
+export type ZephariteRosterUnit = {
+  ladder: number;
+  slug: string;
+  name: string;
+  slot: string;
+};
+
 export const zephariteLock = {
   lockedOn: "27 December 2026",
   lockedBy: "Matt Martin",
@@ -19,8 +26,24 @@ export const zephariteLock = {
     "Matt Martin locked the Zepharite homeland and unit aesthetic on 27 December 2026. The primary homeland and unit palette is Ochre Star-Sanctuary: sunlit red-ochre sandstone mesas, weathered wind-carved monoliths, luminous turquoise and cyan Aether crystal veins, and warm gold-sky accents.",
     "Star-Song Billabong and Monsoon Sky-Escarpment are secondary homeland concepts. They mark distinct regions or time-of-day states on the Zepharite homeland map. Ochre Star-Sanctuary remains the primary aesthetic and the unit colour palette.",
     "Unit and architectural direction fuses Australian Aboriginal and Dreaming-inspired mythologies with AetherCraft's ethereal celestial science-fiction fantasy. Weathered red-ochre stone, leather, and mineral tones carry glowing cyan Aether veins and wind-carved celestial motifs. Designs and glyphs stay original and respectful. Generic Western medieval armour is out.",
-    "Hero models and the fourteen-unit roster are currently in concept design. No unit names are written.",
+    "Matt Martin locked all fourteen Zepharite shared-ladder units on 27 December 2026, alongside the Ochre Star-Sanctuary homeland aesthetic. Hero models remain in concept design. No further unit descriptions, costs, or stills are written.",
   ],
+  roster: [
+    { ladder: 1, slug: "dust-devil-harebound", name: "Dust-Devil Harebound", slot: "Small soldier" },
+    { ladder: 2, slug: "vein-setter", name: "Vein-Setter", slot: "Small builder" },
+    { ladder: 3, slug: "billabong-star-moth", name: "Billabong Star-Moth", slot: "Small flying unit" },
+    { ladder: 4, slug: "returning-arc-hunter", name: "Returning Arc-Hunter", slot: "Basic ranged unit" },
+    { ladder: 5, slug: "sandstone-goanna", name: "Sandstone Goanna", slot: "Mid-sized ground monster" },
+    { ladder: 6, slug: "spring-keeper", name: "Spring-Keeper", slot: "Healer / support, pre-epic" },
+    { ladder: 7, slug: "conduit-serpent", name: "Conduit Serpent", slot: "Siege ground unit" },
+    { ladder: 8, slug: "escarpment-sky-ray", name: "Escarpment Sky-Ray", slot: "Mid-sized flying monster" },
+    { ladder: 9, slug: "sky-emu-star-seer", name: "Sky-Emu Star Seer", slot: "Spellcaster" },
+    { ladder: 10, slug: "monolith-ancestor-caller", name: "Monolith Ancestor-Caller", slot: "Summoner" },
+    { ladder: 11, slug: "heat-mirage-walker", name: "Heat-Mirage Walker", slot: "Stealth / infiltration" },
+    { ladder: 12, slug: "great-aether-serpent", name: "Great Aether Serpent", slot: "Unique large monster" },
+    { ladder: 13, slug: "monsoon-cloud-leviathan", name: "Monsoon Cloud-Leviathan", slot: "Huge flying monster" },
+    { ladder: 14, slug: "serpent-avatar", name: "Serpent Avatar", slot: "Epic unit" },
+  ] satisfies ZephariteRosterUnit[],
   palette: [
     { name: "Sunlit red-ochre sandstone", hex: "#be8458" },
     { name: "Deep terracotta", hex: "#874024" },

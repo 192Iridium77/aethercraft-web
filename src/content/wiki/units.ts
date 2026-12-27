@@ -1,4 +1,9 @@
-import { astralUnits, cepharionUnits, luminarchUnits } from "./rosters";
+import {
+  astralUnits,
+  cepharionUnits,
+  luminarchUnits,
+  zephariteUnits,
+} from "./rosters";
 
 export type Unit = {
   slug: string;
@@ -255,7 +260,7 @@ for (const entry of roster) {
   });
 }
 
-units.push(...astralUnits, ...cepharionUnits, ...luminarchUnits);
+units.push(...astralUnits, ...cepharionUnits, ...luminarchUnits, ...zephariteUnits);
 
 export function getUnit(slug: string): Unit | undefined {
   return units.find((u) => u.slug === slug);

@@ -18,10 +18,10 @@ export default function UnitsIndexPage() {
     <WikiShell title="Units" eyebrow="WIKI">
       <p className="font-reading mb-8 text-white/65">
         Covenant models already on disk stay as they are. Astrals, the
-        Cepharion, and the Luminarchs fill the shared ladder below. Ascendant
-        and Zephyr names are not written yet. The Zepharite unit palette is
-        locked as Ochre Star-Sanctuary; the fourteen slots are still in
-        concept design.
+        Zepharite, the Cepharion, and the Luminarchs fill the shared ladder
+        below. Ascendant names are not written yet. The Zepharite fourteen
+        names were locked on 27 December 2026 under the Ochre Star-Sanctuary
+        palette.
       </p>
 
       <section className="mb-14">

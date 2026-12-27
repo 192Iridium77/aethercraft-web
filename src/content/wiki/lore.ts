@@ -83,7 +83,7 @@ export const lorePage = {
         {
           href: "/wiki/races/zephyr",
           label: "The Zephyr",
-          note: "Weather-themed, bird-like sky people. Zepharite on the hero list. Homeland and unit aesthetic locked 27 December 2026 as Ochre Star-Sanctuary. Roster still to be written.",
+          note: "Weather-themed, bird-like sky people. Zepharite on the hero list. Homeland aesthetic and the fourteen-unit roster locked 27 December 2026. Ochre Star-Sanctuary is the primary palette.",
         },
       ],
     },

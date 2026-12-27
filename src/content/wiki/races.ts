@@ -269,14 +269,14 @@ export const races: Race[] = [
     tagline:
       "Weather-themed, bird-like sky people. Homeland and unit aesthetic locked as Ochre Star-Sanctuary.",
     heroList: "Zepharite",
-    status: "open",
-    roster: "unwritten",
+    status: "deep",
+    roster: "written",
     splash:
       "/wiki/images/leonardo/zephyr/00-winged-race-aboriginal-dot-painting-aesthetic-w-3.jpg",
     summary: [
       "Weather, bird-like bodies, a sky people, and a Greek-inspired name remain the written identity. On the hero list this people is the Zepharite race. Zephyr is the people. Zepharite is the spelling on that list.",
       ...zephariteLock.summary,
-      "A race splash study is on disk from the Leonardo collection. The locked homeland plates are named below. Those source files are not yet copied into public/. No portrait, unit roster, or building filling is on disk yet.",
+      "A race splash study is on disk from the Leonardo collection. The locked homeland plates are named below. Those source files are not yet copied into public/. The fourteen unit names are locked. No portrait, unit stills, or building filling is on disk yet.",
     ],
     sections: [
       {
@@ -298,13 +298,13 @@ export const races: Race[] = [
         title: "Units and architecture",
         body: [
           "Australian Aboriginal and Dreaming-inspired mythologies fused with AetherCraft's ethereal celestial science-fiction fantasy. Weathered red-ochre stone, leather, and mineral tones, accented with glowing cyan Aether veins and wind-carved celestial motifs.",
-          "No generic Western medieval armour. Designs and glyphs stay original and respectful. Hero models and the fourteen-unit roster are currently in concept design. Do not invent unit names, a spell list, or building names from this lock.",
+          "No generic Western medieval armour. Designs and glyphs stay original and respectful. The fourteen unit names are locked. Hero models remain in concept design. Do not invent a spell list, building names, costs, or unit abilities from this lock.",
         ],
       },
       {
         title: "Roster",
         body: [
-          "The shared ladder has fourteen slots. None of them have Zephyr names yet. The roster is in concept design under the locked Ochre Star-Sanctuary palette.",
+          "Matt Martin locked all fourteen shared-ladder units on 27 December 2026, with the Ochre Star-Sanctuary homeland aesthetic. Dust-Devil Harebound through Serpent Avatar fill slots 1 to 14. The names and slots are canon. Further descriptions, costs, and stills are not written.",
         ],
       },
     ],
@@ -328,9 +328,10 @@ export const races: Race[] = [
       },
       {
         label: "Zephyr roster art",
-        note: "Hero models and the fourteen-unit roster are in concept design. No unit stills are on disk yet.",
+        note: "The fourteen unit names are locked. No unit stills are on disk yet.",
       },
     ],
+    unitSlugs: zephariteLock.roster.map((unit) => unit.slug),
   },
   {
     slug: "cepharion",

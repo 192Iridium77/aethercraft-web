@@ -15,12 +15,12 @@ const sections = [
   {
     href: "/wiki/races",
     label: "Races",
-    body: "Six peoples. Covenant, Astrals, Cepharion, and Luminarchs are filled. Ascendant and Zephyr rosters are still open. The Zepharite homeland and unit aesthetic is locked as Ochre Star-Sanctuary.",
+    body: "Six peoples. Covenant, Astrals, Zephyr, Cepharion, and Luminarchs are filled. The Ascendant roster is still open. The Zepharite homeland aesthetic and fourteen-unit roster are locked.",
   },
   {
     href: "/wiki/units",
     label: "Units",
-    body: "Covenant models, plus the Astral, Cepharion, and Luminarch ladders. Empty art slots mark missing stills.",
+    body: "Covenant models, plus the Astral, Zepharite, Cepharion, and Luminarch ladders. Empty art slots mark missing stills.",
   },
   {
     href: "/wiki/heroes",
