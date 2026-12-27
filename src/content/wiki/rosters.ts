@@ -592,8 +592,10 @@ export const zephariteUnits: Unit[] = zephariteLock.roster.map((unit) =>
     race: "zephyr",
     ladder: unit.ladder,
     slot: unit.slot,
-    tagline: `Locked ${zephariteLock.lockedOn}. Fills the ${unit.slot.toLowerCase()} slot. No further description is written.`,
-    howItWorks: [
+    tagline:
+      unit.tagline ??
+      `Locked ${zephariteLock.lockedOn}. Fills the ${unit.slot.toLowerCase()} slot. No further description is written.`,
+    howItWorks: unit.howItWorks ?? [
       `Matt Martin locked this name on ${zephariteLock.lockedOn} as Zepharite ladder slot ${unit.ladder}: ${unit.slot}.`,
       "The unit uses the locked Ochre Star-Sanctuary palette and the Zepharite unit direction: weathered red-ochre stone, leather, and mineral tones, with glowing cyan Aether veins and wind-carved celestial motifs.",
       "No cost, stats, abilities, or still are written. Do not invent them from the name.",

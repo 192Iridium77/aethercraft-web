@@ -304,7 +304,7 @@ export const races: Race[] = [
       {
         title: "Roster",
         body: [
-          "Matt Martin locked all fourteen shared-ladder units on 27 December 2026, with the Ochre Star-Sanctuary homeland aesthetic. Dust-Devil Harebound through Serpent Avatar fill slots 1 to 14. The names and slots are canon. Further descriptions, costs, and stills are not written.",
+          "Matt Martin locked all fourteen shared-ladder units on 27 December 2026, with the Ochre Star-Sanctuary homeland aesthetic. Dust-Devil Harebound through Serpent Avatar fill slots 1 to 14. Slot 7 is Star-Loom Weaver. Slot 8 is Escarpment Sky-Ray, the canyon manta-leviathan. The names and slots are canon. Costs and stills are not written.",
         ],
       },
     ],
