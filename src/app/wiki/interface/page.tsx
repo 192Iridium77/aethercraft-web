@@ -5,6 +5,7 @@ import {
 } from "@/components/wiki/HudPrototype";
 import { HudPrototypeLive } from "@/components/wiki/HudPrototypeLive";
 import { HudConceptCard } from "@/components/wiki/HudMockup";
+import { LeonardoGalleries } from "@/components/wiki/LeonardoGalleries";
 import { Prose } from "@/components/wiki/Prose";
 import { WikiShell } from "@/components/wiki/WikiShell";
 import {
@@ -12,6 +13,7 @@ import {
   menuInterfaceConcepts,
   titleInterfaceConcepts,
 } from "@/content/wiki/hud";
+import { studioLeonardoSections } from "@/content/wiki/leonardo";
 
 export const metadata = { title: "Interface" };
 
@@ -101,6 +103,19 @@ export default function InterfacePage() {
           Aesthetic references for the chrome.
         </p>
         <HudRefGallery />
+      </section>
+
+      <section className="mt-16">
+        <h2 className="mb-4 text-2xl md:text-3xl">
+          Studio art — Leonardo collection
+        </h2>
+        <p className="font-reading mb-10 max-w-2xl text-sm text-white/60">
+          Logos, wordmarks, UI buttons, dividers, cursor studies, and
+          title-screen concepts from the AetherCraft collection. These are
+          parked studies. The locked title, chrome, and MAT-173 cursor stay
+          above.
+        </p>
+        <LeonardoGalleries sections={studioLeonardoSections} />
       </section>
     </WikiShell>
   );

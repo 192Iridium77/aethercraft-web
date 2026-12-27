@@ -178,13 +178,8 @@ export const races: Race[] = [
         title: "Roster",
         body: [
           "The shared ladder has fourteen slots. None of them have Ascendant names yet. Do not invent a roster from the portrait or the moonlit splash.",
+          "Leonardo collection sprites on this page are concept studies. Their file names are not a written roster.",
         ],
-      },
-    ],
-    artSlots: [
-      {
-        label: "Ascendant roster art",
-        note: "Slot for the first unit concepts, once the ladder filling is written.",
       },
     ],
   },
@@ -267,10 +262,12 @@ export const races: Race[] = [
     heroList: "Zepharite",
     status: "open",
     roster: "unwritten",
+    splash:
+      "/wiki/images/leonardo/zephyr/00-winged-race-aboriginal-dot-painting-aesthetic-w-3.jpg",
     summary: [
       "The aesthetic is a subtle Aboriginal dot-painting pattern. The name is Greek in inspiration.",
       "On the hero list this people is the Zepharite race. Zephyr is the people. Zepharite is the spelling on that list.",
-      "No splash, portrait, unit roster, or building filling is on disk yet.",
+      "A race splash study is on disk from the Leonardo collection. No portrait, unit roster, or building filling is on disk yet.",
     ],
     sections: [
       {
@@ -304,6 +301,8 @@ export const races: Race[] = [
     heroList: "Cepharion",
     status: "deep",
     roster: "written",
+    splash:
+      "/wiki/images/leonardo/cepharim/15-abyssal-inkborn-masters-of-the-voided-seas-promp-3.jpg",
     summary: [
       "They once swam too deep, and ancient dark Greek myth corrupted them.",
       "On the hero list this people is the Cepharion race. The unit roster that fills their ladder was filed under the earlier title Cepharim. That title is the filling, not a second people.",
@@ -325,6 +324,7 @@ export const races: Race[] = [
         title: "Roster",
         body: [
           "The ladder is filled, from the barnacle-bronze whelp to Poseidon's Betrayer. The Skykraken painting on disk reads larger than the hatchling slot it sits beside. The hatchling still needs its own image.",
+          "Leonardo collection sprites on this page are concept studies of that filling. Pearlspinner is not in the collection.",
         ],
       },
     ],
@@ -365,6 +365,8 @@ export const races: Race[] = [
     heroList: "Luminarch",
     status: "deep",
     roster: "written",
+    splash:
+      "/wiki/images/leonardo/luminarchs/13-epic-rts-race-splash-background-ornate-rococofut-2.jpg",
     summary: [
       "They drain light and weaponize it.",
       "They want out. They believe they are inside a simulation, and they are. Aether is the substance of that simulation, so it is also the way through the wall. They gather it to escape reality.",
@@ -385,7 +387,7 @@ export const races: Race[] = [
       {
         title: "Roster",
         body: [
-          "Fourteen units fill the shared ladder, from the Gloomblade Initiate to the Umbral Hierophant. Builders plant obsidian mirrors that drink the light until a structure forms. No Luminarch stills are on disk yet.",
+          "Fourteen units fill the shared ladder, from the Gloomblade Initiate to the Umbral Hierophant. Builders plant obsidian mirrors that drink the light until a structure forms. Leonardo collection sprites on this page are concept studies of that filling. Reliquary Bearer and Night Eclipse Dragon are not in the collection.",
         ],
       },
     ],

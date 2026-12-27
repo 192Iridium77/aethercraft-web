@@ -1,6 +1,10 @@
+import Link from "next/link";
 import { WikiCard } from "@/components/ui/WikiCard";
+import { LeonardoGalleries } from "@/components/wiki/LeonardoGalleries";
 import { WikiShell } from "@/components/wiki/WikiShell";
 import { Prose } from "@/components/wiki/Prose";
+import { studioLeonardoSections } from "@/content/wiki/leonardo";
+import { races } from "@/content/wiki/races";
 
 const sections = [
   {
@@ -70,6 +74,36 @@ export default function WikiHomePage() {
           </li>
         ))}
       </ul>
+
+      <section className="mt-16">
+        <h2 className="mb-4 text-2xl md:text-4xl">Race galleries</h2>
+        <p className="mb-6 max-w-2xl font-reading text-sm leading-relaxed text-white/60">
+          Leonardo.Ai collection art for each people lives on that race page.
+        </p>
+        <ul className="flex flex-wrap gap-x-4 gap-y-2">
+          {races.map((race) => (
+            <li key={race.slug}>
+              <Link
+                href={`/wiki/races/${race.slug}`}
+                className="text-sm text-aether transition-colors hover:text-white"
+              >
+                {race.name} →
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="mt-16">
+        <h2 className="mb-4 text-2xl md:text-4xl">
+          Studio art — Leonardo collection
+        </h2>
+        <p className="mb-10 max-w-2xl font-reading text-sm leading-relaxed text-white/60">
+          Logos, wordmarks, UI studies, and title-screen concepts from the
+          AetherCraft collection. The same set is filed on the Interface page.
+        </p>
+        <LeonardoGalleries sections={studioLeonardoSections} />
+      </section>
     </WikiShell>
   );
 }

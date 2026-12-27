@@ -3,9 +3,11 @@ import Link from "next/link";
 import { GlassPanel } from "@/components/ui/GlassPanel";
 import { WikiButton } from "@/components/ui/WikiButton";
 import { HudConceptCard } from "@/components/wiki/HudMockup";
+import { LeonardoGalleries } from "@/components/wiki/LeonardoGalleries";
 import { Prose } from "@/components/wiki/Prose";
 import { WikiShell } from "@/components/wiki/WikiShell";
 import { campaignsListLocked } from "@/content/wiki/hud";
+import { mapBiomeSections } from "@/content/wiki/leonardo";
 import { campaignMaps } from "@/content/wiki/maps";
 
 export const metadata = { title: "Maps" };
@@ -78,6 +80,17 @@ export default function MapsPage() {
           );
         })}
       </div>
+
+      <section className="mt-16">
+        <h2 className="mb-4 text-2xl md:text-3xl">
+          Biome studies — Leonardo collection
+        </h2>
+        <p className="font-reading mb-10 max-w-2xl text-sm text-white/60">
+          Landscape and biome studies from the race collections. The same
+          stills sit on the matching race pages.
+        </p>
+        <LeonardoGalleries sections={mapBiomeSections} />
+      </section>
     </WikiShell>
   );
 }
