@@ -1,9 +1,14 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ComingSoonButton } from "@/components/ComingSoonButton";
 import { Hero } from "@/components/Hero";
 import { SectionFrame } from "@/components/SectionFrame";
 import { SiteFooter } from "@/components/SiteFooter";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 const features = [
   {

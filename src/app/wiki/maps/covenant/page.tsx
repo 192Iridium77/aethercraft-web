@@ -9,7 +9,10 @@ import {
   covenantSections,
 } from "@/content/wiki/maps";
 
-export const metadata = { title: "Covenant lands" };
+export const metadata = {
+  title: "Covenant lands",
+  alternates: { canonical: "/wiki/maps/covenant" },
+};
 
 export default function CovenantLandsPage() {
   return (

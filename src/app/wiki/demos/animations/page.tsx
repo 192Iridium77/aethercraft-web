@@ -2,7 +2,10 @@ import { DemoPanel } from "@/components/wiki/DemoPanel";
 import { WikiShell } from "@/components/wiki/WikiShell";
 import { demoKindMeta, demosByKind } from "@/content/wiki/demos";
 
-export const metadata = { title: "Animation demos" };
+export const metadata = {
+  title: "Animation demos",
+  alternates: { canonical: "/wiki/demos/animations" },
+};
 
 export default function AnimationDemosPage() {
   const meta = demoKindMeta.animations;

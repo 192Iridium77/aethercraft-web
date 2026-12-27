@@ -2,7 +2,10 @@ import { DemoPanel } from "@/components/wiki/DemoPanel";
 import { WikiShell } from "@/components/wiki/WikiShell";
 import { demoKindMeta, demosByKind } from "@/content/wiki/demos";
 
-export const metadata = { title: "Sound demos" };
+export const metadata = {
+  title: "Sound demos",
+  alternates: { canonical: "/wiki/demos/sounds" },
+};
 
 export default function SoundDemosPage() {
   const meta = demoKindMeta.sounds;

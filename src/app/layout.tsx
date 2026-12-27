@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import { Cinzel, Source_Sans_3 } from "next/font/google";
 import type { ReactNode } from "react";
+import { JsonLd } from "@/components/JsonLd";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_ORIGIN, siteJsonLd } from "@/lib/seo";
 import "./globals.css";
 
 const cinzel = Cinzel({
@@ -16,32 +18,29 @@ const sourceSans = Source_Sans_3({
   display: "swap",
 });
 
-const description =
-  "An ethereal realm where heroes fight for victory — a real-time strategy game with heroes.";
-
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.aethercraft.online"),
-  title: "AetherCraft",
-  description,
+  metadataBase: new URL(SITE_ORIGIN),
+  title: SITE_NAME,
+  description: SITE_DESCRIPTION,
   openGraph: {
-    title: "AetherCraft",
-    description,
+    title: SITE_NAME,
+    description: SITE_DESCRIPTION,
     url: "/",
-    siteName: "AetherCraft",
+    siteName: SITE_NAME,
     type: "website",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "AetherCraft",
+        alt: SITE_NAME,
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "AetherCraft",
-    description,
+    title: SITE_NAME,
+    description: SITE_DESCRIPTION,
     images: ["/og-image.jpg"],
   },
 };
@@ -53,6 +52,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       className={`${cinzel.variable} ${sourceSans.variable} h-full antialiased`}
     >
       <body className="min-h-full font-serif text-white">
+        <JsonLd data={siteJsonLd} />
         {children}
         <Analytics />
       </body>

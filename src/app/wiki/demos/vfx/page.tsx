@@ -2,7 +2,10 @@ import { DemoPanel } from "@/components/wiki/DemoPanel";
 import { WikiShell } from "@/components/wiki/WikiShell";
 import { demoKindMeta, demosByKind } from "@/content/wiki/demos";
 
-export const metadata = { title: "VFX demos" };
+export const metadata = {
+  title: "VFX demos",
+  alternates: { canonical: "/wiki/demos/vfx" },
+};
 
 export default function VfxDemosPage() {
   const meta = demoKindMeta.vfx;
