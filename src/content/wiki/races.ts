@@ -1,3 +1,5 @@
+import { zephariteLock } from "./zepharite";
+
 export type RaceSlug =
   | "covenant"
   | "ascendants"
@@ -5,6 +7,11 @@ export type RaceSlug =
   | "zephyr"
   | "cepharion"
   | "luminarchs";
+
+export type RacePaletteToken = {
+  name: string;
+  hex: string;
+};
 
 export type Race = {
   slug: RaceSlug;
@@ -19,6 +26,7 @@ export type Race = {
   summary: string[];
   subraces?: { name: string; body: string }[];
   sections?: { title: string; body: string[] }[];
+  palette?: RacePaletteToken[];
   gallery?: { src: string; alt: string; caption?: string }[];
   artSlots?: { label: string; note?: string }[];
   heroOptions?: { src: string; alt: string; caption?: string }[];
@@ -258,41 +266,72 @@ export const races: Race[] = [
   {
     slug: "zephyr",
     name: "The Zephyr",
-    tagline: "Weather-themed, bird-like sky people.",
+    tagline:
+      "Weather-themed, bird-like sky people. Homeland and unit aesthetic locked as Ochre Star-Sanctuary.",
     heroList: "Zepharite",
-    status: "open",
-    roster: "unwritten",
+    status: "deep",
+    roster: "written",
     splash:
       "/wiki/images/leonardo/zephyr/00-winged-race-aboriginal-dot-painting-aesthetic-w-3.jpg",
     summary: [
-      "The aesthetic is a subtle Aboriginal dot-painting pattern. The name is Greek in inspiration.",
-      "On the hero list this people is the Zepharite race. Zephyr is the people. Zepharite is the spelling on that list.",
-      "A race splash study is on disk from the Leonardo collection. No portrait, unit roster, or building filling is on disk yet.",
+      "Weather, bird-like bodies, a sky people, and a Greek-inspired name remain the written identity. On the hero list this people is the Zepharite race. Zephyr is the people. Zepharite is the spelling on that list.",
+      ...zephariteLock.summary,
+      "A race splash study is on disk from the Leonardo collection. The locked homeland plates are named below. Those source files are not yet copied into public/. The fourteen unit names are locked. No portrait, unit stills, or building filling is on disk yet.",
     ],
     sections: [
       {
-        title: "What is written",
+        title: "Homeland lock",
         body: [
-          "Weather, bird-like bodies, a sky people, a dot-painting pattern kept subtle, and a Greek-inspired name. That is the canon identity. Do not extend it with a roster, a homeland, or a spell list that was never written.",
+          `Locked by ${zephariteLock.lockedBy} on ${zephariteLock.lockedOn}. Primary homeland and unit palette: ${zephariteLock.primaryName}. Source plate: ${zephariteLock.primarySource}.`,
+          zephariteLock.plates[0].body,
+        ],
+      },
+      {
+        title: "Regional and time-of-day biomes",
+        body: [
+          `${zephariteLock.plates[1].name} (${zephariteLock.plates[1].source}): ${zephariteLock.plates[1].body}`,
+          `${zephariteLock.plates[2].name} (${zephariteLock.plates[2].source}): ${zephariteLock.plates[2].body}`,
+          "These two plates stay secondary. They do not replace Ochre Star-Sanctuary as the primary aesthetic or the unit colour palette.",
+        ],
+      },
+      {
+        title: "Units and architecture",
+        body: [
+          "Australian Aboriginal and Dreaming-inspired mythologies fused with AetherCraft's ethereal celestial science-fiction fantasy. Weathered red-ochre stone, leather, and mineral tones, accented with glowing cyan Aether veins and wind-carved celestial motifs.",
+          "No generic Western medieval armour. Designs and glyphs stay original and respectful. The fourteen unit names are locked. Hero models remain in concept design. Do not invent a spell list, building names, costs, or unit abilities from this lock.",
         ],
       },
       {
         title: "Roster",
         body: [
-          "The shared ladder has fourteen slots. None of them have Zephyr names yet.",
+          "Matt Martin locked all fourteen shared-ladder units on 27 December 2026, with the Ochre Star-Sanctuary homeland aesthetic. Dust-Devil Harebound through Serpent Avatar fill slots 1 to 14. Slot 7 is Star-Loom Weaver. Slot 8 is Escarpment Sky-Ray, the canyon manta-leviathan. The names and slots are canon. Costs and stills are not written.",
         ],
       },
     ],
+    palette: zephariteLock.palette,
     artSlots: [
+      {
+        label: "Ochre Star-Sanctuary",
+        note: `Locked primary homeland plate. Source: ${zephariteLock.plates[0].source}. Not yet copied into public/.`,
+      },
+      {
+        label: "Star-Song Billabong",
+        note: `Secondary homeland plate. Source: ${zephariteLock.plates[1].source}. Not yet copied into public/.`,
+      },
+      {
+        label: "Monsoon Sky-Escarpment",
+        note: `Secondary homeland plate. Source: ${zephariteLock.plates[2].source}. Not yet copied into public/.`,
+      },
       {
         label: "Zephyr portrait",
         note: "No portrait study is on disk. Drop one in public/ and set portrait.",
       },
       {
         label: "Zephyr roster art",
-        note: "Slot for the first unit concepts, once the ladder filling is written.",
+        note: "The fourteen unit names are locked. No unit stills are on disk yet.",
       },
     ],
+    unitSlugs: zephariteLock.roster.map((unit) => unit.slug),
   },
   {
     slug: "cepharion",

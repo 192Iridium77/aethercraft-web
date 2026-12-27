@@ -83,7 +83,7 @@ export const lorePage = {
         {
           href: "/wiki/races/zephyr",
           label: "The Zephyr",
-          note: "Weather-themed, bird-like sky people. Zepharite on the hero list. Roster still to be written.",
+          note: "Weather-themed, bird-like sky people. Zepharite on the hero list. Homeland aesthetic and the fourteen-unit roster locked 27 December 2026. Ochre Star-Sanctuary is the primary palette.",
         },
       ],
     },
@@ -155,7 +155,7 @@ export const lorePage = {
         {
           href: "/wiki/maps",
           label: "Campaign maps",
-          note: "Covenant lands, the Astral plates, and the Ascendant moon-strait. The Campaigns List screen is locked as four campaign cards plus a right-hand detail panel.",
+          note: "Covenant lands, the Astral plates, and the Ascendant moon-strait. Zepharite homeland biomes — Ochre Star-Sanctuary, Star-Song Billabong, and Monsoon Sky-Escarpment — are on the Maps page. The Campaigns List screen is locked as four campaign cards plus a right-hand detail panel.",
         },
         {
           href: "/wiki/buildings#ladder",

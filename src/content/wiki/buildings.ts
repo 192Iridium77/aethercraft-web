@@ -216,5 +216,6 @@ export const coreProgression: {
 
 export const buildingsIntro = [
   "Canon as of 2026-10-17. Eleven slots, shared by every race. Only the Covenant filling is named. Astral, Ascendant, Zephyr, Cepharion, and Luminarch buildings have no names yet, so this page does not invent them.",
+  "Zepharite architecture follows the homeland lock of 27 December 2026: weathered red-ochre stone, leather, and mineral tones, with glowing cyan Aether veins and wind-carved celestial motifs. Building names for that filling are still unwritten.",
   "Off the battlefield, Covenant architecture is the gothic cathedral in the lore: baroque and high gothic, domes, flying buttresses, ornate stone. Walls were started and not finished. The meshes below are the battlefield set, not those cathedrals.",
 ];

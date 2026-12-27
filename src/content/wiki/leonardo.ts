@@ -1047,7 +1047,7 @@ export const raceLeonardoSections: Record<RaceSlug, LeonardoGallerySection[]> = 
   {
     id: "zep-splash",
     title: "Splash art",
-    note: "The only still in the Zephyr collection: a race splash study.",
+    note: "The only still in the Zephyr collection: a race splash study. The locked homeland aesthetic is Ochre Star-Sanctuary, filed on this race page.",
     columns: 2,
     frame: "16/9",
     fit: "cover",
@@ -1055,7 +1055,7 @@ export const raceLeonardoSections: Record<RaceSlug, LeonardoGallerySection[]> = 
       {
         src: "/wiki/images/leonardo/zephyr/00-winged-race-aboriginal-dot-painting-aesthetic-w-3.jpg",
         alt: "Sky kin of the Dreamtime",
-        caption: "Sky kin of the Dreamtime. Race splash study — winged race, Aboriginal dot-painting aesthetic and weather magic. Collection wording.",
+        caption: "Sky kin of the Dreamtime. Race splash study — winged race, Aboriginal dot-painting aesthetic and weather magic. Collection wording. Earlier study; the locked homeland palette is Ochre Star-Sanctuary.",
       },
     ],
   },

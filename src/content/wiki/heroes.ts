@@ -72,7 +72,7 @@ export const heroRaces: HeroRaceRow[] = [
     people: "The Zephyr",
     heroes: "Zepharite",
     slug: "zephyr",
-    note: "Zephyr is the people. Zepharite is the spelling on the hero list.",
+    note: "Zephyr is the people. Zepharite is the spelling on the hero list. Homeland aesthetic and the fourteen-unit roster locked 27 December 2026 as Ochre Star-Sanctuary. Hero models are still in concept design.",
   },
   {
     people: "The Cepharion",

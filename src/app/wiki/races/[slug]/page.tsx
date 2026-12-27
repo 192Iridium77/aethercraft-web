@@ -88,6 +88,38 @@ export default async function RacePage({ params }: Props) {
         ))}
       </Prose>
 
+      {race.palette && race.palette.length > 0 && (
+        <section className="mt-14">
+          <h2 className="mb-4 text-2xl md:text-4xl">Sampled palette</h2>
+          <p className="mb-6 max-w-2xl font-reading text-sm leading-relaxed text-white/60">
+            Tokens sampled from the locked Ochre Star-Sanctuary plate. These
+            colours are the primary homeland and unit palette.
+          </p>
+          <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+            {race.palette.map((token) => (
+              <li key={token.hex}>
+                <GlassPanel
+                  diamonds={false}
+                  className="flex items-center gap-3 px-3 py-3"
+                >
+                  <span
+                    className="h-10 w-10 shrink-0 rounded-sm border border-[rgba(208,212,222,0.35)]"
+                    style={{ backgroundColor: token.hex }}
+                    aria-hidden
+                  />
+                  <div>
+                    <p className="text-sm">{token.name}</p>
+                    <p className="font-reading text-xs tracking-wide text-white/50 uppercase">
+                      {token.hex}
+                    </p>
+                  </div>
+                </GlassPanel>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       {race.subraces && race.subraces.length > 0 && (
         <section className="mt-14">
           <h2 className="mb-6 text-2xl md:text-4xl">Subraces</h2>

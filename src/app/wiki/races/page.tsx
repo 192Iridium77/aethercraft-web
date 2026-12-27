@@ -22,7 +22,8 @@ export default function RacesIndexPage() {
     <WikiShell title="Races" eyebrow="WIKI">
       <p className="font-reading mb-10 max-w-2xl text-sm leading-relaxed text-white/65">
         Six base races. Further race ideas exist in the design notes and are
-        not canon, so they are not listed here.
+        not canon, so they are not listed here. The Zepharite homeland
+        aesthetic and fourteen-unit roster are locked as of 27 December 2026.
       </p>
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
         {races.map((race) => (

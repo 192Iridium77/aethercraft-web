@@ -1,4 +1,5 @@
 import type { Unit } from "./units";
+import { zephariteLock } from "./zepharite";
 
 export const unitLadder: {
   order: number;
@@ -57,11 +58,6 @@ export const unwrittenRosters: { slug: string; name: string; note: string }[] = 
     slug: "ascendants",
     name: "The Ascendants",
     note: "Identity and lunar magic are canon. The fourteen ladder slots have no unit names yet.",
-  },
-  {
-    slug: "zephyr",
-    name: "The Zephyr",
-    note: "Identity, aesthetic, and the Zepharite hero spelling are canon. The fourteen ladder slots have no unit names yet.",
   },
 ];
 
@@ -588,3 +584,21 @@ export const luminarchUnits: Unit[] = [
     ],
   }),
 ];
+
+export const zephariteUnits: Unit[] = zephariteLock.roster.map((unit) =>
+  designUnit({
+    slug: unit.slug,
+    name: unit.name,
+    race: "zephyr",
+    ladder: unit.ladder,
+    slot: unit.slot,
+    tagline:
+      unit.tagline ??
+      `Locked ${zephariteLock.lockedOn}. Fills the ${unit.slot.toLowerCase()} slot. No further description is written.`,
+    howItWorks: unit.howItWorks ?? [
+      `Matt Martin locked this name on ${zephariteLock.lockedOn} as Zepharite ladder slot ${unit.ladder}: ${unit.slot}.`,
+      "The unit uses the locked Ochre Star-Sanctuary palette and the Zepharite unit direction: weathered red-ochre stone, leather, and mineral tones, with glowing cyan Aether veins and wind-carved celestial motifs.",
+      "No cost, stats, abilities, or still are written. Do not invent them from the name.",
+    ],
+  }),
+);
