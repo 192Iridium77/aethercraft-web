@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { WikiCard } from "@/components/ui/WikiCard";
 import { LeonardoGalleries } from "@/components/wiki/LeonardoGalleries";
@@ -5,6 +6,10 @@ import { WikiShell } from "@/components/wiki/WikiShell";
 import { Prose } from "@/components/wiki/Prose";
 import { studioLeonardoSections } from "@/content/wiki/leonardo";
 import { races } from "@/content/wiki/races";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/wiki" },
+};
 
 const sections = [
   {

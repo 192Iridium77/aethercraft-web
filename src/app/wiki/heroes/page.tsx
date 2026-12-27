@@ -17,7 +17,10 @@ import {
   ideationRoster,
 } from "@/content/wiki/heroes";
 
-export const metadata = { title: "Heroes" };
+export const metadata = {
+  title: "Heroes",
+  alternates: { canonical: "/wiki/heroes" },
+};
 
 export default function HeroesPage() {
   return (

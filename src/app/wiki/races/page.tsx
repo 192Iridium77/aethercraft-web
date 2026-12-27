@@ -12,7 +12,10 @@ const statusLabel: Record<Race["status"], string> = {
   open: "Roster open",
 };
 
-export const metadata = { title: "Races" };
+export const metadata = {
+  title: "Races",
+  alternates: { canonical: "/wiki/races" },
+};
 
 export default function RacesIndexPage() {
   return (

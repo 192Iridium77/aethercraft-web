@@ -2,7 +2,10 @@ import { WikiCard } from "@/components/ui/WikiCard";
 import { WikiShell } from "@/components/wiki/WikiShell";
 import { demoKindMeta } from "@/content/wiki/demos";
 
-export const metadata = { title: "Demos" };
+export const metadata = {
+  title: "Demos",
+  alternates: { canonical: "/wiki/demos" },
+};
 
 const links = [
   { href: "/wiki/demos/animations", kind: "animations" as const },

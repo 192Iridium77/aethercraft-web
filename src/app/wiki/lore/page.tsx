@@ -5,7 +5,10 @@ import { Prose } from "@/components/wiki/Prose";
 import { WikiShell } from "@/components/wiki/WikiShell";
 import { lorePage } from "@/content/wiki/lore";
 
-export const metadata = { title: "Lore" };
+export const metadata = {
+  title: "Lore",
+  alternates: { canonical: "/wiki/lore" },
+};
 
 export default function LorePage() {
   return (

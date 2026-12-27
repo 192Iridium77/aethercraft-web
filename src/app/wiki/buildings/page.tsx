@@ -10,7 +10,10 @@ import {
   coreProgression,
 } from "@/content/wiki/buildings";
 
-export const metadata = { title: "Buildings" };
+export const metadata = {
+  title: "Buildings",
+  alternates: { canonical: "/wiki/buildings" },
+};
 
 export default function BuildingsPage() {
   return (

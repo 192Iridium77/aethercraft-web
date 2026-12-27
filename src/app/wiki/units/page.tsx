@@ -8,7 +8,10 @@ import { ladderNotes, unitLadder, unwrittenRosters } from "@/content/wiki/roster
 import { races } from "@/content/wiki/races";
 import { getUnitsForRace } from "@/content/wiki/units";
 
-export const metadata = { title: "Units" };
+export const metadata = {
+  title: "Units",
+  alternates: { canonical: "/wiki/units" },
+};
 
 export default function UnitsIndexPage() {
   return (

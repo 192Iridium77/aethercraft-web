@@ -32,7 +32,10 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const race = getRace(slug);
-  return { title: race?.name ?? "Race" };
+  return {
+    title: race?.name ?? "Race",
+    alternates: { canonical: `/wiki/races/${slug}` },
+  };
 }
 
 export default async function RacePage({ params }: Props) {

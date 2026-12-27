@@ -15,7 +15,10 @@ import {
 } from "@/content/wiki/hud";
 import { studioLeonardoSections } from "@/content/wiki/leonardo";
 
-export const metadata = { title: "Interface" };
+export const metadata = {
+  title: "Interface",
+  alternates: { canonical: "/wiki/interface" },
+};
 
 export default function InterfacePage() {
   return (

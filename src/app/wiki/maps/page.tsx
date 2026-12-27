@@ -10,7 +10,10 @@ import { campaignsListLocked } from "@/content/wiki/hud";
 import { mapBiomeSections } from "@/content/wiki/leonardo";
 import { campaignMaps } from "@/content/wiki/maps";
 
-export const metadata = { title: "Maps" };
+export const metadata = {
+  title: "Maps",
+  alternates: { canonical: "/wiki/maps" },
+};
 
 export default function MapsPage() {
   return (

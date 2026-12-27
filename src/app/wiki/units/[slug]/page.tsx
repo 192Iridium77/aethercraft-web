@@ -17,7 +17,10 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const unit = getUnit(slug);
-  return { title: unit?.name ?? "Unit" };
+  return {
+    title: unit?.name ?? "Unit",
+    alternates: { canonical: `/wiki/units/${slug}` },
+  };
 }
 
 export default async function UnitPage({ params }: Props) {
