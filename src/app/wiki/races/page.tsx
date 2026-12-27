@@ -1,5 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
+import { GlassPanel } from "@/components/ui/GlassPanel";
+import { WikiBadge } from "@/components/ui/WikiBadge";
 import { ArtSlot } from "@/components/wiki/ArtSlot";
 import { WikiShell } from "@/components/wiki/WikiShell";
 import { races, type Race } from "@/content/wiki/races";
@@ -24,39 +26,39 @@ export default function RacesIndexPage() {
           <Link
             key={race.slug}
             href={`/wiki/races/${race.slug}`}
-            className="group overflow-hidden border border-white/10 bg-black/20 transition-opacity hover:opacity-90"
+            className="group block"
           >
-            <div className="relative aspect-[16/9] w-full bg-[#0a1012]">
-              {race.splash ? (
-                <Image
-                  src={race.splash}
-                  alt=""
-                  fill
-                  className="object-cover transition-transform duration-300 group-hover:scale-105"
-                  sizes="(min-width: 768px) 40vw, 100vw"
-                />
-              ) : race.portrait ? (
-                <Image
-                  src={race.portrait}
-                  alt=""
-                  fill
-                  className="object-contain object-bottom"
-                  sizes="(min-width: 768px) 40vw, 100vw"
-                />
-              ) : (
-                <ArtSlot compact label={`${race.name} splash`} />
-              )}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
-              <div className="absolute bottom-0 left-0 p-4">
-                <p className="text-[10px] tracking-wide text-accent uppercase">
-                  {statusLabel[race.status]}
-                </p>
-                <h2 className="text-xl md:text-2xl">{race.name}</h2>
+            <GlassPanel className="overflow-hidden transition-[border-color] group-hover:border-[rgba(30,182,212,0.55)]">
+              <div className="relative aspect-[16/9] w-full bg-plate">
+                {race.splash ? (
+                  <Image
+                    src={race.splash}
+                    alt=""
+                    fill
+                    className="object-cover transition-transform duration-300 group-hover:scale-105"
+                    sizes="(min-width: 768px) 40vw, 100vw"
+                  />
+                ) : race.portrait ? (
+                  <Image
+                    src={race.portrait}
+                    alt=""
+                    fill
+                    className="object-contain object-bottom"
+                    sizes="(min-width: 768px) 40vw, 100vw"
+                  />
+                ) : (
+                  <ArtSlot compact label={`${race.name} splash`} />
+                )}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+                <div className="absolute bottom-0 left-0 p-4">
+                  <WikiBadge>{statusLabel[race.status]}</WikiBadge>
+                  <h2 className="mt-2 text-xl md:text-2xl">{race.name}</h2>
+                </div>
               </div>
-            </div>
-            <p className="font-reading p-4 text-sm text-white/65">
-              {race.tagline}
-            </p>
+              <p className="font-reading p-4 text-sm text-white/65">
+                {race.tagline}
+              </p>
+            </GlassPanel>
           </Link>
         ))}
       </div>

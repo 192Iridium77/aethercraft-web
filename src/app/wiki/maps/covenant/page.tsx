@@ -1,4 +1,6 @@
 import Image from "next/image";
+import { GlassPanel } from "@/components/ui/GlassPanel";
+import { WikiBadge } from "@/components/ui/WikiBadge";
 import { Prose } from "@/components/wiki/Prose";
 import { WikiShell } from "@/components/wiki/WikiShell";
 import {
@@ -21,7 +23,7 @@ export default function CovenantLandsPage() {
       </Prose>
 
       <figure className="mt-10">
-        <div className="relative mx-auto aspect-square w-full max-w-xl overflow-hidden border border-white/10 bg-[#cbb892]">
+        <GlassPanel className="relative mx-auto aspect-square w-full max-w-xl overflow-hidden bg-[#cbb892]">
           <Image
             src="/wiki/maps/covenant.jpg"
             alt="Covenant campaign map"
@@ -29,7 +31,7 @@ export default function CovenantLandsPage() {
             className="object-contain"
             sizes="36rem"
           />
-        </div>
+        </GlassPanel>
       </figure>
 
       <nav className="mt-12" aria-label="Contents">
@@ -39,7 +41,7 @@ export default function CovenantLandsPage() {
         <ol className="mt-4 list-decimal space-y-2 pl-5 font-reading text-lg">
           {covenantSections.map((section) => (
             <li key={section.id}>
-              <a href={`#${section.id}`} className="text-accent hover:text-white">
+              <a href={`#${section.id}`} className="text-aether hover:text-white">
                 {section.title}
               </a>
             </li>
@@ -48,8 +50,8 @@ export default function CovenantLandsPage() {
       </nav>
 
       <section id="blackened-cracks" className="mt-16 scroll-mt-8">
-        <p className="mb-1 text-[10px] tracking-wide text-accent uppercase">
-          1. South-east shelf
+        <p className="mb-2">
+          <WikiBadge>1. South-east shelf</WikiBadge>
         </p>
         <h2 className="text-2xl md:text-4xl">Blackened Cracks</h2>
         <Prose>
@@ -57,7 +59,7 @@ export default function CovenantLandsPage() {
         </Prose>
 
         <figure className="mt-8">
-          <div className="relative aspect-video w-full overflow-hidden border border-white/10 bg-black">
+          <GlassPanel className="relative aspect-video w-full overflow-hidden bg-black">
             <Image
               src={blackenedCracksStudy.src}
               alt={blackenedCracksStudy.title}
@@ -65,7 +67,7 @@ export default function CovenantLandsPage() {
               className="object-contain"
               sizes="(min-width: 768px) 56rem, 100vw"
             />
-          </div>
+          </GlassPanel>
           <figcaption className="mt-3">
             <h3 className="text-xl">{blackenedCracksStudy.title}</h3>
             <p className="font-reading mt-1 text-sm text-white/60">
@@ -90,7 +92,7 @@ export default function CovenantLandsPage() {
               >
                 {group.crops.map((crop) => (
                   <figure key={crop.src}>
-                    <div className="overflow-hidden border border-white/10 bg-black">
+                    <GlassPanel diamonds={false} className="overflow-hidden bg-black">
                       <Image
                         src={crop.src}
                         alt={crop.title}
@@ -98,7 +100,7 @@ export default function CovenantLandsPage() {
                         height={crop.height}
                         className="h-auto w-full"
                       />
-                    </div>
+                    </GlassPanel>
                     <figcaption className="mt-2">
                       <p className="text-sm">{crop.title}</p>
                       <p className="font-reading mt-1 text-xs text-white/50">

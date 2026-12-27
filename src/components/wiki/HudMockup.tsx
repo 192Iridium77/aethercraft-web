@@ -1,5 +1,7 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
+import { GlassPanel } from "@/components/ui/GlassPanel";
+import { WikiBadge } from "@/components/ui/WikiBadge";
 import type { HudConcept, HudExperiment } from "@/content/wiki/hud";
 import { hudPalette } from "@/content/wiki/hud";
 
@@ -204,23 +206,21 @@ export function HudMockup({ experiment }: { experiment: HudExperiment }) {
     experiment.id === "sc2-split" ? "sc2-split" : "current";
 
   return (
-    <div className="overflow-hidden border border-white/10 bg-black/30">
+    <GlassPanel className="overflow-hidden">
       <div className="aspect-[16/10] w-full">
         {layout === "sc2-split" ? <Sc2SplitLayout /> : <CurrentLayout />}
       </div>
-      <div className="flex flex-col gap-3 border-t border-white/10 p-4">
+      <div className="flex flex-col gap-3 border-t border-[rgba(208,212,222,0.22)] p-4">
         <div className="flex flex-wrap items-center gap-2">
           <h3 className="text-lg">{experiment.title}</h3>
-          <span className="text-[10px] tracking-wide text-white/40 uppercase">
-            {experiment.status}
-          </span>
+          <WikiBadge tone="chrome">{experiment.status}</WikiBadge>
         </div>
         <p className="font-reading text-sm leading-relaxed text-white/70">
           {experiment.thesis}
         </p>
         <div className="grid gap-3 sm:grid-cols-2">
           <div>
-            <p className="mb-1 text-[10px] tracking-wide text-accent uppercase">
+            <p className="mb-1 font-reading text-[10px] tracking-[0.14em] text-aether uppercase">
               Keep
             </p>
             <ul className="font-reading list-disc space-y-1 pl-4 text-sm text-white/65">
@@ -230,7 +230,7 @@ export function HudMockup({ experiment }: { experiment: HudExperiment }) {
             </ul>
           </div>
           <div>
-            <p className="mb-1 text-[10px] tracking-wide text-accent uppercase">
+            <p className="mb-1 font-reading text-[10px] tracking-[0.14em] text-aether uppercase">
               Change
             </p>
             <ul className="font-reading list-disc space-y-1 pl-4 text-sm text-white/65">
@@ -244,13 +244,13 @@ export function HudMockup({ experiment }: { experiment: HudExperiment }) {
           Risk: {experiment.risk}
         </p>
       </div>
-    </div>
+    </GlassPanel>
   );
 }
 
 export function HudConceptCard({ concept }: { concept: HudConcept }) {
   return (
-    <article className="overflow-hidden border border-white/10 bg-black/30">
+    <GlassPanel as="article" className="overflow-hidden">
       <div className="relative aspect-video w-full bg-black">
         <Image
           src={concept.src}
@@ -260,10 +260,10 @@ export function HudConceptCard({ concept }: { concept: HudConcept }) {
           sizes="(min-width: 768px) 60vw, 100vw"
         />
       </div>
-      <div className="flex flex-col gap-2 border-t border-white/10 p-4">
+      <div className="flex flex-col gap-2 border-t border-[rgba(208,212,222,0.22)] p-4">
         <h3 className="text-lg">{concept.title}</h3>
         <p className="font-reading text-sm text-white/65">{concept.body}</p>
       </div>
-    </article>
+    </GlassPanel>
   );
 }

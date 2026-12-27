@@ -1,4 +1,6 @@
 import Image from "next/image";
+import { GlassPanel } from "@/components/ui/GlassPanel";
+import { WikiBadge } from "@/components/ui/WikiBadge";
 import { Prose } from "@/components/wiki/Prose";
 import { WikiShell } from "@/components/wiki/WikiShell";
 import {
@@ -23,19 +25,18 @@ export default function BuildingsPage() {
         <h2 className="mb-6 text-2xl md:text-4xl">Shared ladder</h2>
         <ol className="flex flex-col gap-3">
           {coreProgression.map((slot) => (
-            <li
-              key={slot.slot}
-              className="border border-white/10 bg-black/20 p-4"
-            >
-              <p className="text-[10px] tracking-wide text-accent uppercase">
-                {slot.order}. {slot.slot}
-              </p>
-              <p className="font-reading mt-2 text-sm leading-relaxed text-white/75">
-                {slot.trains}
-              </p>
-              <p className="font-reading mt-1 text-sm leading-relaxed text-white/50">
-                {slot.upgrades}
-              </p>
+            <li key={slot.slot}>
+              <GlassPanel className="p-4">
+                <WikiBadge>
+                  {slot.order}. {slot.slot}
+                </WikiBadge>
+                <p className="font-reading mt-2 text-sm leading-relaxed text-white/75">
+                  {slot.trains}
+                </p>
+                <p className="font-reading mt-1 text-sm leading-relaxed text-white/50">
+                  {slot.upgrades}
+                </p>
+              </GlassPanel>
             </li>
           ))}
         </ol>
@@ -51,8 +52,10 @@ export default function BuildingsPage() {
       <div className="mt-10 flex flex-col gap-16">
         {buildings.map((b) => (
           <article key={b.slug} id={b.slug} className="scroll-mt-8">
-            <p className="mb-1 text-[10px] tracking-wide text-accent uppercase">
-              {b.order}. {b.slot}
+            <p className="mb-2">
+              <WikiBadge>
+                {b.order}. {b.slot}
+              </WikiBadge>
             </p>
             <h2 className="mb-4 text-2xl md:text-4xl">{b.name}</h2>
             <div className="mb-4 grid grid-cols-1 gap-3 font-reading text-sm text-white/70 md:grid-cols-3">
@@ -71,7 +74,7 @@ export default function BuildingsPage() {
             </div>
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
               <figure>
-                <div className="relative aspect-square w-full overflow-hidden bg-black/40">
+                <GlassPanel className="relative aspect-square w-full overflow-hidden bg-plate">
                   <Image
                     src={b.legionImage}
                     alt={`${b.name} Legion concept`}
@@ -79,13 +82,13 @@ export default function BuildingsPage() {
                     className="object-cover"
                     sizes="(min-width: 768px) 40vw, 100vw"
                   />
-                </div>
+                </GlassPanel>
                 <figcaption className="mt-2 text-xs text-white/40">
                   Legion (neutral)
                 </figcaption>
               </figure>
               <figure>
-                <div className="relative aspect-square w-full overflow-hidden bg-black/40">
+                <GlassPanel className="relative aspect-square w-full overflow-hidden bg-plate">
                   <Image
                     src={b.demonicImage}
                     alt={`${b.name} Demonic concept`}
@@ -93,7 +96,7 @@ export default function BuildingsPage() {
                     className="object-cover"
                     sizes="(min-width: 768px) 40vw, 100vw"
                   />
-                </div>
+                </GlassPanel>
                 <figcaption className="mt-2 text-xs text-white/40">
                   Demonic concept
                 </figcaption>

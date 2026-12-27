@@ -33,10 +33,10 @@ export function HudPrototypeLive() {
                 key={opt.id}
                 type="button"
                 onClick={() => setPlayfieldId(opt.id)}
-                className={`overflow-hidden border text-left transition ${
+                className={`glass-panel overflow-hidden text-left transition ${
                   active
-                    ? "border-accent ring-1 ring-accent/50"
-                    : "border-white/15 hover:border-white/35"
+                    ? "glass-panel-lit"
+                    : "hover:border-[rgba(208,212,222,0.55)]"
                 }`}
               >
                 <div className="relative aspect-video bg-black">
@@ -49,7 +49,7 @@ export function HudPrototypeLive() {
                     unoptimized
                   />
                 </div>
-                <div className="border-t border-white/10 bg-black/50 px-2.5 py-2">
+                <div className="border-t border-[rgba(208,212,222,0.22)] bg-[rgba(12,14,24,0.7)] px-2.5 py-2">
                   <div className="text-sm">{opt.label}</div>
                   <div className="font-reading mt-0.5 text-[11px] text-white/50">
                     {opt.note}
@@ -67,7 +67,7 @@ export function HudPrototypeLive() {
           Braided continuous filaments, center bloom, axis line — closer to the
           crop. Still tuning.
         </p>
-        <div className="flex justify-center border border-white/10 bg-black/40 p-8">
+        <div className="glass-panel flex justify-center p-8">
           <div className="w-full max-w-xl overflow-visible px-8">
             <AetherDensity value={68} />
           </div>

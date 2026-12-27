@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { WikiCard } from "@/components/ui/WikiCard";
 import { WikiShell } from "@/components/wiki/WikiShell";
 import { Prose } from "@/components/wiki/Prose";
 
@@ -16,7 +16,7 @@ const sections = [
   {
     href: "/wiki/heroes",
     label: "Heroes",
-    body: "Hero races, five stats, and the class list. A later ideation pass is marked as not in code.",
+    body: "Hero races, five stats, and the class list. Character Creation Option A is locked. A later ideation pass is marked as not in code.",
   },
   {
     href: "/wiki/buildings",
@@ -31,12 +31,12 @@ const sections = [
   {
     href: "/wiki/interface",
     label: "Interface",
-    body: "Title screen shells, match HUD, build tray, cursor attempts, and chrome refs.",
+    body: "Title screen shells, Character Creation, Campaigns List, match HUD, build tray, cursor attempts, and chrome refs.",
   },
   {
     href: "/wiki/maps",
     label: "Maps",
-    body: "Campaign maps. The Covenant opens into its lands.",
+    body: "Campaign maps. The Covenant opens into its lands. Campaigns List is four cards plus a detail panel.",
   },
   {
     href: "/wiki/demos",
@@ -54,17 +54,19 @@ export default function WikiHomePage() {
           the browser. Not linked from the marketing site. Crawlers are told
           not to index.
         </p>
+        <p>
+          Wiki chrome follows the locked AetherCraft UI: void plate, dark slate
+          glass, silver hairline borders, cyan aether glow, and violet crystal
+          accents.
+        </p>
       </Prose>
       <ul className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2">
         {sections.map((s) => (
           <li key={s.href}>
-            <Link
-              href={s.href}
-              className="block border border-white/10 bg-black/20 p-5 transition-colors hover:border-accent/50"
-            >
+            <WikiCard href={s.href}>
               <h2 className="mb-2 text-xl md:text-2xl">{s.label}</h2>
               <p className="font-reading text-sm text-white/60">{s.body}</p>
-            </Link>
+            </WikiCard>
           </li>
         ))}
       </ul>

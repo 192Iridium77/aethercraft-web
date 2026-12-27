@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { WikiCard } from "@/components/ui/WikiCard";
 import { WikiShell } from "@/components/wiki/WikiShell";
 import { demoKindMeta } from "@/content/wiki/demos";
 
@@ -22,13 +22,10 @@ export default function DemosIndexPage() {
           const meta = demoKindMeta[kind];
           return (
             <li key={href}>
-              <Link
-                href={href}
-                className="block border border-white/10 bg-black/20 p-5 transition-colors hover:border-accent/40"
-              >
+              <WikiCard href={href}>
                 <h2 className="mb-2 text-xl">{meta.title}</h2>
                 <p className="font-reading text-sm text-white/60">{meta.intro}</p>
-              </Link>
+              </WikiCard>
             </li>
           );
         })}

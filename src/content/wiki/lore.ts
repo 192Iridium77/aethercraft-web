@@ -115,7 +115,7 @@ export const lorePage = {
         {
           href: "/wiki/heroes",
           label: "Heroes",
-          note: "The six hero races, the five stats, and the class list. A later ideation pass is labeled there and is not in code.",
+          note: "The six hero races, the five stats, and the class list. Character Creation Option A is locked: a centered 3D hero dais with split slate-glass panels. A later ideation pass is labeled there and is not in code.",
         },
       ],
     },
@@ -155,7 +155,7 @@ export const lorePage = {
         {
           href: "/wiki/maps",
           label: "Campaign maps",
-          note: "Covenant lands, the Astral plates, and the Ascendant moon-strait.",
+          note: "Covenant lands, the Astral plates, and the Ascendant moon-strait. The Campaigns List screen is locked as four campaign cards plus a right-hand detail panel.",
         },
         {
           href: "/wiki/buildings#ladder",

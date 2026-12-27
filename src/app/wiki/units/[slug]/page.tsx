@@ -31,7 +31,7 @@ export default async function UnitPage({ params }: Props) {
       <p className="mb-2 text-sm text-white/50">
         <Link
           href={`/wiki/races/${unit.race}`}
-          className="text-accent hover:text-white"
+          className="text-aether hover:text-white"
         >
           {race?.name ?? unit.race}
         </Link>
@@ -98,7 +98,7 @@ export default async function UnitPage({ params }: Props) {
           <p className="mt-4">
             <Link
               href="/wiki/demos/animations"
-              className="text-sm text-accent hover:text-white"
+              className="text-sm text-aether hover:text-white"
             >
               Animation demos →
             </Link>

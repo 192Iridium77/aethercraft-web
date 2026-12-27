@@ -1,4 +1,6 @@
 import Image from "next/image";
+import { GlassPanel } from "@/components/ui/GlassPanel";
+import { WikiBadge } from "@/components/ui/WikiBadge";
 import {
   cursorAttempts,
   cursorGlyphSrc,
@@ -168,7 +170,7 @@ function LockSlot() {
   const lock = cursorSetLocked;
   const attempt = cursorAttempts.find((item) => item.id === lock.attemptId);
   return (
-    <article className="border border-white/10 bg-black/30">
+    <GlassPanel as="article" className="overflow-hidden">
       <div
         className="flex aspect-video w-full flex-col items-center justify-center gap-4"
         style={{ background: p.voidBg }}
@@ -200,28 +202,28 @@ function LockSlot() {
           </>
         )}
       </div>
-      <div className="flex flex-col gap-2 border-t border-white/10 p-4">
+      <div className="flex flex-col gap-2 border-t border-[rgba(208,212,222,0.22)] p-4">
         <div className="flex flex-wrap items-center gap-2">
           <h3 className="text-lg">{lock.title}</h3>
-          <span className="text-[10px] tracking-wide text-white/40 uppercase">
+          <WikiBadge tone={lock.status === "locked" ? "aether" : "chrome"}>
             {lock.status}
-          </span>
+          </WikiBadge>
         </div>
         <p className="font-reading text-sm text-white/65">{lock.body}</p>
       </div>
-    </article>
+    </GlassPanel>
   );
 }
 
 function AttemptCard({ attempt }: { attempt: CursorAttempt }) {
   return (
-    <article className="border border-white/10 bg-black/30">
-      <div className="flex flex-col gap-2 border-b border-white/10 p-4">
+    <GlassPanel as="article" className="overflow-hidden">
+      <div className="flex flex-col gap-2 border-b border-[rgba(208,212,222,0.22)] p-4">
         <div className="flex flex-wrap items-center gap-2">
           <h3 className="text-lg">{attemptHeading(attempt)}</h3>
-          <span className="text-[10px] tracking-wide text-white/40 uppercase">
+          <WikiBadge tone={attempt.status === "locked" ? "aether" : "chrome"}>
             {attempt.status}
-          </span>
+          </WikiBadge>
         </div>
         <p className="font-reading text-sm text-white/65">{attempt.rationale}</p>
       </div>
@@ -240,7 +242,7 @@ function AttemptCard({ attempt }: { attempt: CursorAttempt }) {
           <ScaleRow attempt={attempt} pixels={32} ground="terrain" />
         </div>
       </div>
-      <div className="border-t border-white/10 p-4">
+      <div className="border-t border-[rgba(208,212,222,0.22)] p-4">
         <p className="font-reading mb-3 text-xs text-white/50">Overview sheet</p>
         <Image
           src={attempt.sheet}
@@ -248,10 +250,10 @@ function AttemptCard({ attempt }: { attempt: CursorAttempt }) {
           width={1400}
           height={920}
           sizes="(min-width: 768px) 56rem, 100vw"
-          className="h-auto w-full border border-white/10"
+          className="h-auto w-full border border-[rgba(208,212,222,0.28)]"
         />
       </div>
-    </article>
+    </GlassPanel>
   );
 }
 
