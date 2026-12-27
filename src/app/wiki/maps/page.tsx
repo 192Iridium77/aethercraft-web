@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { GlassPanel } from "@/components/ui/GlassPanel";
 import { WikiButton } from "@/components/ui/WikiButton";
+import { ArtSlot } from "@/components/wiki/ArtSlot";
 import { HudConceptCard } from "@/components/wiki/HudMockup";
 import { LeonardoGalleries } from "@/components/wiki/LeonardoGalleries";
 import { Prose } from "@/components/wiki/Prose";
@@ -9,6 +10,7 @@ import { WikiShell } from "@/components/wiki/WikiShell";
 import { campaignsListLocked } from "@/content/wiki/hud";
 import { mapBiomeSections } from "@/content/wiki/leonardo";
 import { campaignMaps } from "@/content/wiki/maps";
+import { zephariteLock } from "@/content/wiki/zepharite";
 
 export const metadata = {
   title: "Maps",
@@ -22,6 +24,12 @@ export default function MapsPage() {
         <p>
           Hand-drawn campaign maps. Parchment, ink, and a country an army can
           cross. The Covenant opens into its lands.
+        </p>
+        <p>
+          The Zepharite homeland lock of 27 December 2026 sits below the
+          campaign maps. Ochre Star-Sanctuary is the primary aesthetic.
+          Star-Song Billabong and Monsoon Sky-Escarpment are secondary regions
+          or time-of-day states.
         </p>
       </Prose>
 
@@ -83,6 +91,36 @@ export default function MapsPage() {
           );
         })}
       </div>
+
+      <section className="mt-16">
+        <h2 className="mb-4 text-2xl md:text-3xl">Zepharite homeland</h2>
+        <Prose>
+          <p>
+            Locked by {zephariteLock.lockedBy} on {zephariteLock.lockedOn}.
+            Primary homeland and unit palette: {zephariteLock.primaryName}.
+            The two secondary plates mark distinct regions or time-of-day
+            states on the Zepharite homeland map.
+          </p>
+        </Prose>
+        <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2">
+          {zephariteLock.plates.map((plate) => (
+            <div key={plate.name}>
+              <ArtSlot
+                label={plate.name}
+                note={`${plate.role}. ${plate.body} Source: ${plate.source}. Not yet copied into public/.`}
+              />
+            </div>
+          ))}
+        </div>
+        <p className="mt-6">
+          <Link
+            href="/wiki/races/zephyr"
+            className="text-sm text-aether transition-colors hover:text-white"
+          >
+            Zepharite race page →
+          </Link>
+        </p>
+      </section>
 
       <section className="mt-16">
         <h2 className="mb-4 text-2xl md:text-3xl">

@@ -15,7 +15,7 @@ const sections = [
   {
     href: "/wiki/races",
     label: "Races",
-    body: "Six peoples. Covenant, Astrals, Cepharion, and Luminarchs are filled. Ascendant and Zephyr rosters are still open.",
+    body: "Six peoples. Covenant, Astrals, Cepharion, and Luminarchs are filled. Ascendant and Zephyr rosters are still open. The Zepharite homeland and unit aesthetic is locked as Ochre Star-Sanctuary.",
   },
   {
     href: "/wiki/units",
@@ -45,7 +45,7 @@ const sections = [
   {
     href: "/wiki/maps",
     label: "Maps",
-    body: "Campaign maps. The Covenant opens into its lands. Campaigns List is four cards plus a detail panel.",
+    body: "Campaign maps. The Covenant opens into its lands. Zepharite homeland biomes follow the 27 December 2026 lock. Campaigns List is four cards plus a detail panel.",
   },
   {
     href: "/wiki/demos",

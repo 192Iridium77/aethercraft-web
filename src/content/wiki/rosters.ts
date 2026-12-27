@@ -61,7 +61,7 @@ export const unwrittenRosters: { slug: string; name: string; note: string }[] = 
   {
     slug: "zephyr",
     name: "The Zephyr",
-    note: "Identity, aesthetic, and the Zepharite hero spelling are canon. The fourteen ladder slots have no unit names yet.",
+    note: "Identity, the Zepharite hero spelling, and the Ochre Star-Sanctuary homeland and unit aesthetic locked on 27 December 2026 are canon. Hero models and the fourteen ladder slots are still in concept design. No unit names yet.",
   },
 ];
 
