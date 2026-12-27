@@ -5,8 +5,13 @@ import { GlassPanel } from "@/components/ui/GlassPanel";
 import { WikiBadge } from "@/components/ui/WikiBadge";
 import { ArtGallery } from "@/components/wiki/ArtGallery";
 import { ArtSlot } from "@/components/wiki/ArtSlot";
+import { LeonardoGalleries } from "@/components/wiki/LeonardoGalleries";
 import { Prose } from "@/components/wiki/Prose";
 import { WikiShell } from "@/components/wiki/WikiShell";
+import {
+  leonardoCountForRace,
+  raceLeonardoSections,
+} from "@/content/wiki/leonardo";
 import { getAllRaceSlugs, getRace, type Race } from "@/content/wiki/races";
 import { getUnitsForRace } from "@/content/wiki/units";
 
@@ -33,6 +38,7 @@ export default async function RacePage({ params }: Props) {
   const race = getRace(slug);
   if (!race) notFound();
   const units = getUnitsForRace(race.slug);
+  const leonardoSections = raceLeonardoSections[race.slug];
   const hasArt =
     Boolean(race.portrait) ||
     Boolean(race.gallery?.length) ||
@@ -148,6 +154,20 @@ export default async function RacePage({ params }: Props) {
               ))}
             </div>
           ) : null}
+        </section>
+      )}
+
+      {leonardoSections.length > 0 && (
+        <section className="mt-14">
+          <h2 className="mb-4 text-2xl md:text-4xl">
+            Leonardo collection
+          </h2>
+          <p className="mb-10 max-w-2xl font-reading text-sm leading-relaxed text-white/60">
+            {leonardoCountForRace(race.slug)} stills from the Leonardo.Ai
+            collection for this people. Concept art and sprite studies, not
+            locked in-engine screenshots.
+          </p>
+          <LeonardoGalleries sections={leonardoSections} />
         </section>
       )}
 
